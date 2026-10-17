@@ -1,0 +1,34 @@
+name: Capstone task
+description: A scoped task with a concrete output and acceptance criteria.
+title: "[Task] "
+body:
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose and research question
+      description: Explain why this task matters and identify any feedback item.
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable
+      description: Name the files or evidence this task will produce.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      value: "- [ ] Output exists and can be reproduced.\n- [ ] Limitations are documented.\n- [ ] Another member has reviewed the work."
+    validations:
+      required: true
+  - type: input
+    id: sprint
+    attributes:
+      label: Sprint and dependencies
+  - type: input
+    id: reviewer
+    attributes:
+      label: Proposed reviewer
+      description: Confirm the person's GitHub username before requesting review.
