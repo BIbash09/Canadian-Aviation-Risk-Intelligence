@@ -1,0 +1,58 @@
+[
+  {
+    "local_id": "W1-01",
+    "issue_number": 1,
+    "title": "[W1-01] Review scope and address proposal feedback",
+    "url": "https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/1",
+    "state_at_setup": "open"
+  },
+  {
+    "local_id": "W1-02",
+    "issue_number": 2,
+    "title": "[W1-02] Download official CADORS resources and register snapshots",
+    "url": "https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/2",
+    "state_at_setup": "open"
+  },
+  {
+    "local_id": "W1-03",
+    "issue_number": 3,
+    "title": "[W1-03] Profile table grain, keys and reporting coverage",
+    "url": "https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/3",
+    "state_at_setup": "open"
+  },
+  {
+    "local_id": "W1-04",
+    "issue_number": 4,
+    "title": "[W1-04] Specify accident-status target and predictor availability",
+    "url": "https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/4",
+    "state_at_setup": "open"
+  },
+  {
+    "local_id": "W1-05",
+    "issue_number": 5,
+    "title": "[W1-05] Assess aircraft movement denominator compatibility",
+    "url": "https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/5",
+    "state_at_setup": "open"
+  },
+  {
+    "local_id": "W1-06",
+    "issue_number": 6,
+    "title": "[W1-06] Verify the shared Python and dashboard environment",
+    "url": "https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/6",
+    "state_at_setup": "open"
+  },
+  {
+    "local_id": "W1-07",
+    "issue_number": 7,
+    "title": "[W1-07] Confirm teammate GitHub access and board workflow",
+    "url": "https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/7",
+    "state_at_setup": "open"
+  },
+  {
+    "local_id": "W1-08",
+    "issue_number": 8,
+    "title": "[W1-08] Complete Week 1 review and professor checkpoint",
+    "url": "https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/8",
+    "state_at_setup": "open"
+  }
+]

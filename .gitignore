@@ -1,0 +1,40 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets and machine configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Source downloads and generated analytical data
+data/raw/*
+!data/raw/.gitkeep
+data/metadata/*
+!data/metadata/.gitkeep
+data/interim/
+data/processed/
+data/profiles/
+*.sqlite
+*.sqlite3
+*.db
+
+# Local output and exports
+*.log
+tmp/
+outputs/
+*.pbix
+*.pbit
+
+# Commit selected small figures and Power BI documentation deliberately.
