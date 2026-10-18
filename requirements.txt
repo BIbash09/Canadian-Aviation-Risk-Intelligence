@@ -1,0 +1,7 @@
+# Initial profiling environment. Review an installed lockfile before team-wide use.
+pandas
+numpy
+matplotlib
+seaborn
+jupyterlab
+ipykernel
