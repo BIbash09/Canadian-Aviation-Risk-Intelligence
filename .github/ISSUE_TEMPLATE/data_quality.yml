@@ -1,0 +1,25 @@
+name: Data-quality finding
+description: Record a reproducible data-quality issue without exposing private data.
+title: "[Data quality] "
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source and evidence
+      description: Give snapshot, table, fields, grain, counts and reproduction steps.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Analytical consequence
+      description: Explain affected counts, joins, questions, targets or interpretation.
+    validations:
+      required: true
+  - type: textarea
+    id: treatment
+    attributes:
+      label: Proposed treatment and validation
+      description: Preserve raw data. Explain exclusions or corrections and how they will be checked.
+    validations:
+      required: true
