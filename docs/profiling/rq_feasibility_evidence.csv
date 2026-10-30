@@ -1,0 +1,18 @@
+rq,check,result,note
+All,Date range in the snapshot,1964-06-09 to 2026-10-05,Latest months may still be filling in
+All,Continuous yearly series starts,1992,4 reports carry older dates
+All,Complete years in the continuous series,1993 to 2025,Candidate study window
+All,Reports outside Canada,1.43%,country empty for 1.04%
+RQ1a,Distinct occurrence-category labels,37,See label_counts.csv
+RQ1a,Reports with two or more category labels,32.07%,Pairwise co-occurrence needs at least two labels
+RQ1a,Reports with an aornumber: first vs last complete year,0.0% vs 96.2%,A shift suggests a change in reporting sources (feedback F1)
+RQ1b,Labels mentioning birds or wildlife,"occurrence_category.occurrence_category_etxt: Bird (22,827 reports); occurrence_category.occurrence_category_etxt: Wildlife (2,781 reports); occurrence_event.event_name_enm: Bird presence (976 reports); occurrence_event.event_name_enm: Bird strike (521 reports); aircraft_event.event_name_enm: Bird strike (21,172 reports); aircraft_event.event_name_enm: Bird presence (74 reports)",Candidate seasonal series (proposal hypothesis H1)
+"RQ2a, RQ2b",Target labels in occurrencetypedescriptione,"Incident: 397,142; Accident: 10,026",Accident share 2.46% of all reports
+"RQ2a, RQ2b",Reports with exactly one aircraft (of all reports),65.15%,27.40% have no aircraft row; 7.44% have two or more
+"RQ2a, RQ2b",categorydescriptione empty among single-aircraft reports,1.54%,10 levels; candidate predictor
+"RQ2a, RQ2b",phasenamee empty among single-aircraft reports,0.13%,19 levels; candidate predictor
+"RQ2a, RQ2b",operatortypedescriptione empty among single-aircraft reports,2.7%,4 levels; candidate predictor
+"RQ2a, RQ2b",flight_rule_enm empty among single-aircraft reports,48.26%,6 levels; candidate predictor
+"RQ2a, RQ2b",dayornight empty among single-aircraft reports,15.66%,2 levels; candidate predictor
+"RQ2a, RQ2b",damagedescriptione empty among single-aircraft reports,0.04%,5 levels; outcome field: never a predictor
+"RQ1b, RQ3a, RQ3b, #5",aerodromeid filled,77.26%,"1,437 distinct aerodromes; top 30 hold 46.7% of aerodrome-linked reports"
