@@ -65,7 +65,8 @@ PostgreSQL is planned for validated integration. Confirm access to a Windows env
 | Path | Purpose |
 | --- | --- |
 | `data/` | Source instructions, manifest, and ignored local downloads |
-| `scripts/` | Small reproducible utilities; currently source-file registration |
+| `scripts/` | Small reproducible utilities: source-file registration and loading the snapshot into PostgreSQL |
+| `sql/` | PostgreSQL staging checks, core tables with keys, analytics datasets and reconciliation (see `docs/sql_integration.md`) |
 | `notebooks/` | Profiling conventions; notebooks follow after source inspection |
 | `docs/` | Scope, data quality, evaluation design, feedback and rubric evidence |
 | `agile/` | Backlog, sprint plan, decisions, risks, and definition of done |
