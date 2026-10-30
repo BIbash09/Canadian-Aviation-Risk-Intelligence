@@ -1,0 +1,312 @@
+source,label,rows,reports
+occurrence_category.occurrence_category_etxt,Other,140578,140578
+occurrence_category.occurrence_category_etxt,ATM/CNS,106250,106250
+occurrence_category.occurrence_category_etxt,System/component failure or malfunction [non-powerplant],56396,56396
+occurrence_category.occurrence_category_etxt,Aerodrome,40407,40407
+occurrence_category.occurrence_category_etxt,Undershoot/overshoot,33570,33570
+occurrence_category.occurrence_category_etxt,Navigation Errors,25073,25073
+occurrence_category.occurrence_category_etxt,Airprox/TCAS alert/loss of separation/(near) midair collisions,23462,23462
+occurrence_category.occurrence_category_etxt,Bird,22827,22827
+occurrence_category.occurrence_category_etxt,System/component failure or malfunction [powerplant],19262,19262
+occurrence_category.occurrence_category_etxt,Medical,13910,13910
+occurrence_category.occurrence_category_etxt,Security related,10687,10687
+occurrence_category.occurrence_category_etxt,Abrupt manoeuvre,10501,10501
+occurrence_category.occurrence_category_etxt,"Runway incursion - vehicle, aircraft or person",6586,6586
+occurrence_category.occurrence_category_etxt,Runway Incursion,6341,6341
+occurrence_category.occurrence_category_etxt,Turbulence encounter,5424,5424
+occurrence_category.occurrence_category_etxt,Fuel related,4733,4733
+occurrence_category.occurrence_category_etxt,Abnormal runway contact,3770,3770
+occurrence_category.occurrence_category_etxt,Loss of control - ground,3694,3694
+occurrence_category.occurrence_category_etxt,Fire/smoke (non-impact),3564,3564
+occurrence_category.occurrence_category_etxt,Runway excursion,3489,3489
+occurrence_category.occurrence_category_etxt,Unknown or undetermined,3121,3121
+occurrence_category.occurrence_category_etxt,Wind shear or thunderstorm,2970,2970
+occurrence_category.occurrence_category_etxt,Wildlife,2781,2781
+occurrence_category.occurrence_category_etxt,Runway incursion - animal,2732,2732
+occurrence_category.occurrence_category_etxt,Collision with obstacle(s) during take-off or landing whilst airborne.,2665,2665
+occurrence_category.occurrence_category_etxt,Controlled flight into or toward terrain,2206,2206
+occurrence_category.occurrence_category_etxt,Loss of control - inflight,1523,1523
+occurrence_category.occurrence_category_etxt,Ground collision,911,911
+occurrence_category.occurrence_category_etxt,Icing,712,712
+occurrence_category.occurrence_category_etxt,Evacuation,552,552
+occurrence_category.occurrence_category_etxt,Cabin safety events,431,431
+occurrence_category.occurrence_category_etxt,Ground handling,385,385
+occurrence_category.occurrence_category_etxt,External load related occurrences,254,254
+occurrence_category.occurrence_category_etxt,Low altitude operations,172,172
+occurrence_category.occurrence_category_etxt,Fire/smoke (post-impact),150,150
+occurrence_category.occurrence_category_etxt,Glider towing related events,30,30
+occurrence_category.occurrence_category_etxt,Unintended flight in IMC,15,15
+occurrence_event.event_name_enm,ATM - operations,61230,61230
+occurrence_event.event_name_enm,"Aerodrome, runway or taxiway shutdown",17693,17693
+occurrence_event.event_name_enm,Communication navigation surveillance/air traffic system,10809,10809
+occurrence_event.event_name_enm,ELT,9168,9168
+occurrence_event.event_name_enm,ATM - other,7587,7587
+occurrence_event.event_name_enm,FOD (foreign object debris),6991,6991
+occurrence_event.event_name_enm,ATM - inaccurate aeronautical information,6393,6393
+occurrence_event.event_name_enm,ATS operating irregularity,6354,6354
+occurrence_event.event_name_enm,Incursion - runway - animal,4938,4938
+occurrence_event.event_name_enm,ATM - NAVAIDS/radar,4679,4679
+occurrence_event.event_name_enm,Aerodrome - runway or taxiway surface condition,4465,4465
+occurrence_event.event_name_enm,Incursion - runway - vehicle,4161,4161
+occurrence_event.event_name_enm,Alleged Canadian Aviation Regulations (CARs) infraction,4121,4121
+occurrence_event.event_name_enm,Aerodrome - other,3943,3943
+occurrence_event.event_name_enm,Conflict - potential,3464,3464
+occurrence_event.event_name_enm,Aerodrome - visual aids,3412,3412
+occurrence_event.event_name_enm,Aerodrome - operations,2989,2989
+occurrence_event.event_name_enm,ATM - ILS irregularity,2963,2963
+occurrence_event.event_name_enm,Other operational incident,2607,2607
+occurrence_event.event_name_enm,Missed approach/Go-around,2562,2562
+occurrence_event.event_name_enm,ATM - weather observation systems,2522,2522
+occurrence_event.event_name_enm,Conflict - loss of separation,2408,2408
+occurrence_event.event_name_enm,Aerodrome - power failure,2015,2015
+occurrence_event.event_name_enm,Incursion - manoeuvring area,1942,1942
+occurrence_event.event_name_enm,TCAS alert,1693,1693
+occurrence_event.event_name_enm,Communication error,1271,1271
+occurrence_event.event_name_enm,Incursion - runway - pedestrian,1056,1056
+occurrence_event.event_name_enm,Bird presence,976,976
+occurrence_event.event_name_enm,Controlled airspace - unauthorized entry,945,945
+occurrence_event.event_name_enm,Incursion - runway - aircraft,849,849
+occurrence_event.event_name_enm,Public complaint,755,755
+occurrence_event.event_name_enm,"Weather balloon, meteor, rocket, CIRVIS/UFO",687,687
+occurrence_event.event_name_enm,Navigation error,553,553
+occurrence_event.event_name_enm,Bird strike,521,521
+occurrence_event.event_name_enm,Weather - other,517,517
+occurrence_event.event_name_enm,Security acts,514,514
+occurrence_event.event_name_enm,Weather - precipitation,475,475
+occurrence_event.event_name_enm,Conflict - near collision  (VFR or IFR),445,445
+occurrence_event.event_name_enm,Dangerous goods/hazardous materials,430,430
+occurrence_event.event_name_enm,Flight plan – activation,409,409
+occurrence_event.event_name_enm,Conflict - IFR & VFR,343,343
+occurrence_event.event_name_enm,Laser interference,341,341
+occurrence_event.event_name_enm,Aircraft navigation/communication equipment,278,278
+occurrence_event.event_name_enm,Rejected take-off,266,266
+occurrence_event.event_name_enm,Aerodrome - foreign authorities involved,262,262
+occurrence_event.event_name_enm,Wake turbulence/vortices,262,262
+occurrence_event.event_name_enm,Weather - visibility,251,251
+occurrence_event.event_name_enm,Diversion,230,230
+occurrence_event.event_name_enm,Fuel - spill,220,220
+occurrence_event.event_name_enm,Flight plan – information,152,152
+occurrence_event.event_name_enm,Declared emergency/priority,145,145
+occurrence_event.event_name_enm,Weather - clear air turbulence (CAT)/turbulence,143,143
+occurrence_event.event_name_enm,Parachute-related event,139,139
+occurrence_event.event_name_enm,Electrical problem,128,128
+occurrence_event.event_name_enm,Part or pieces separate from an aircraft,127,127
+occurrence_event.event_name_enm,Collision on ground,124,124
+occurrence_event.event_name_enm,Weather - lightning,123,123
+occurrence_event.event_name_enm,Class F airspace violation,121,121
+occurrence_event.event_name_enm,Aerodrome property - death/injury,104,104
+occurrence_event.event_name_enm,Engine - malfunction,96,96
+occurrence_event.event_name_enm,Blown tire/wheel failure,82,82
+occurrence_event.event_name_enm,Ground handling services,79,79
+occurrence_event.event_name_enm,Aerodrome noise,73,73
+occurrence_event.event_name_enm,Landing gear,72,72
+occurrence_event.event_name_enm,Navigation assistance,58,58
+occurrence_event.event_name_enm,Loss of control - on ground,51,51
+occurrence_event.event_name_enm,Medical emergency,46,46
+occurrence_event.event_name_enm,Weather - icing,44,44
+occurrence_event.event_name_enm,Runway excursion,44,44
+occurrence_event.event_name_enm,Collision with object,41,41
+occurrence_event.event_name_enm,Weather - wind,40,40
+occurrence_event.event_name_enm,SAR/comm search,40,40
+occurrence_event.event_name_enm,Engine failure,36,36
+occurrence_event.event_name_enm,Collision with terrain,34,34
+occurrence_event.event_name_enm,Aerodrome - labour action,32,32
+occurrence_event.event_name_enm,"Flight control systems (ailerons, rudder, rotors, flaps, main, tail)",31,31
+occurrence_event.event_name_enm,Natural disaster (environment),30,30
+occurrence_event.event_name_enm,Fire/smoke (warning),26,26
+occurrence_event.event_name_enm,Flight plan – route,26,26
+occurrence_event.event_name_enm,Weather - wind shear,25,25
+occurrence_event.event_name_enm,Door/canopy openings indications,25,25
+occurrence_event.event_name_enm,Precautionary landing,24,24
+occurrence_event.event_name_enm,Propeller/rotor strike,23,23
+occurrence_event.event_name_enm,Disruptive passenger,23,23
+occurrence_event.event_name_enm,Collision midair,23,23
+occurrence_event.event_name_enm,Hydraulic problem,23,23
+occurrence_event.event_name_enm,Missing aircraft,21,21
+occurrence_event.event_name_enm,Fuel - leak,20,20
+occurrence_event.event_name_enm,Engine shut down,16,16
+occurrence_event.event_name_enm,Loss of Global Navigation Satellite System (GNSS) or GNSS Anomalies,16,16
+occurrence_event.event_name_enm,Fire/major damage - facilities,15,15
+occurrence_event.event_name_enm,Forced landing,15,15
+occurrence_event.event_name_enm,Loss of control - inflight,15,15
+occurrence_event.event_name_enm,Blue ice,15,15
+occurrence_event.event_name_enm,Brakes - other,14,14
+occurrence_event.event_name_enm,Engine oil problem,14,14
+occurrence_event.event_name_enm,Flight instrument failure,13,13
+occurrence_event.event_name_enm,Brakes - frozen,12,12
+occurrence_event.event_name_enm,Overturn,11,11
+occurrence_event.event_name_enm,Decompression/pressurization,9,9
+occurrence_event.event_name_enm,Fuel - exhaustion,9,9
+occurrence_event.event_name_enm,Windshield/window (aircraft),7,7
+occurrence_event.event_name_enm,Fuel - dumping,7,7
+occurrence_event.event_name_enm,Crew incapacitation,7,7
+occurrence_event.event_name_enm,Brakes - overheated,7,7
+occurrence_event.event_name_enm,Brakes - failure,7,7
+occurrence_event.event_name_enm,Hard landing,6,6
+occurrence_event.event_name_enm,Fuel management,6,6
+occurrence_event.event_name_enm,Fire - engine,6,6
+occurrence_event.event_name_enm,Animal strike (or risk of collision with animal),6,6
+occurrence_event.event_name_enm,Smoke/fumes - aircraft,6,6
+occurrence_event.event_name_enm,Fuel - starvation,6,6
+occurrence_event.event_name_enm,Evacuation (aircraft),4,4
+occurrence_event.event_name_enm,Wire strike,4,4
+occurrence_event.event_name_enm,Fuel - contamination,4,4
+occurrence_event.event_name_enm,Mechanical/technical malfunction of aircraft - other,3,3
+occurrence_event.event_name_enm,Brakes,3,3
+occurrence_event.event_name_enm,Object dropped from aircraft,2,2
+occurrence_event.event_name_enm,Landing in proximity of the intended surface,2,2
+occurrence_event.event_name_enm,False warning - smoke or fire,2,2
+occurrence_event.event_name_enm,"Fire - aircraft (cockpit, cargo or passenger area)",2,2
+occurrence_event.event_name_enm,Collision on ground with aircraft,2,2
+occurrence_event.event_name_enm,Parked aircraft damage,2,2
+occurrence_event.event_name_enm,Nose over,2,2
+occurrence_event.event_name_enm,Aircraft incident - minor damage,1,1
+occurrence_event.event_name_enm,Airspeed Limitations - Deviation from CARs,1,1
+occurrence_event.event_name_enm,Airframe failure,1,1
+occurrence_event.event_name_enm,False indication warning,1,1
+occurrence_event.event_name_enm,Landing gear - incorrect configuration,1,1
+occurrence_event.event_name_enm,Roll over,1,1
+occurrence_event.event_name_enm,Tail strike,1,1
+aircraft_event.event_name_enm,Missed approach/Go-around,34803,34172
+aircraft_event.event_name_enm,Diversion,32901,32799
+aircraft_event.event_name_enm,Navigation error,23904,23813
+aircraft_event.event_name_enm,Alleged Canadian Aviation Regulations (CARs) infraction,21206,21206
+aircraft_event.event_name_enm,Bird strike,21202,21172
+aircraft_event.event_name_enm,Declared emergency/priority,17643,17640
+aircraft_event.event_name_enm,Communication error,15369,15209
+aircraft_event.event_name_enm,Landing gear,14732,14732
+aircraft_event.event_name_enm,Other operational incident,14696,14613
+aircraft_event.event_name_enm,Medical emergency,12422,12421
+aircraft_event.event_name_enm,Engine - malfunction,10877,10877
+aircraft_event.event_name_enm,Controlled airspace - unauthorized entry,10880,10697
+aircraft_event.event_name_enm,ELT,10503,10497
+aircraft_event.event_name_enm,Rejected take-off,10426,10421
+aircraft_event.event_name_enm,Aircraft navigation/communication equipment,10220,10180
+aircraft_event.event_name_enm,Conflict - potential,13864,9379
+aircraft_event.event_name_enm,Incursion - runway - aircraft,6953,6923
+aircraft_event.event_name_enm,Laser interference,6392,6245
+aircraft_event.event_name_enm,Electrical problem,5468,5468
+aircraft_event.event_name_enm,TCAS alert,5602,5453
+aircraft_event.event_name_enm,Mechanical/technical malfunction of aircraft - other,5421,5418
+aircraft_event.event_name_enm,"Flight control systems (ailerons, rudder, rotors, flaps, main, tail)",5313,5313
+aircraft_event.event_name_enm,Incursion - manoeuvring area,5279,5241
+aircraft_event.event_name_enm,Flight plan – activation,4795,4727
+aircraft_event.event_name_enm,Blown tire/wheel failure,4575,4575
+aircraft_event.event_name_enm,Engine failure,4365,4365
+aircraft_event.event_name_enm,Engine shut down,4162,4162
+aircraft_event.event_name_enm,Collision with terrain,3674,3673
+aircraft_event.event_name_enm,Runway excursion,3458,3457
+aircraft_event.event_name_enm,Hydraulic problem,3191,3191
+aircraft_event.event_name_enm,Smoke/fumes - aircraft,3088,3088
+aircraft_event.event_name_enm,Decompression/pressurization,2993,2993
+aircraft_event.event_name_enm,Weather - visibility,2982,2784
+aircraft_event.event_name_enm,Weather - clear air turbulence (CAT)/turbulence,2814,2754
+aircraft_event.event_name_enm,Door/canopy openings indications,2741,2741
+aircraft_event.event_name_enm,Engine oil problem,2673,2673
+aircraft_event.event_name_enm,Precautionary landing,2622,2622
+aircraft_event.event_name_enm,Loss of control - on ground,2612,2612
+aircraft_event.event_name_enm,Disruptive passenger,2547,2547
+aircraft_event.event_name_enm,Forced landing,2474,2474
+aircraft_event.event_name_enm,Collision with object,2370,2369
+aircraft_event.event_name_enm,Wake turbulence/vortices,2298,2290
+aircraft_event.event_name_enm,Conflict - loss of separation,3669,2193
+aircraft_event.event_name_enm,Weather - wind,1910,1841
+aircraft_event.event_name_enm,Propeller/rotor strike,1824,1823
+aircraft_event.event_name_enm,Class F airspace violation,1793,1746
+aircraft_event.event_name_enm,Weather - wind shear,1787,1724
+aircraft_event.event_name_enm,Weather - other,1749,1710
+aircraft_event.event_name_enm,Flight instrument failure,1679,1679
+aircraft_event.event_name_enm,Crew incapacitation,1642,1642
+aircraft_event.event_name_enm,Hard landing,1641,1641
+aircraft_event.event_name_enm,Navigation assistance,1555,1552
+aircraft_event.event_name_enm,Loss of control - inflight,1428,1427
+aircraft_event.event_name_enm,SAR/comm search,1340,1335
+aircraft_event.event_name_enm,Fire/smoke (warning),1293,1293
+aircraft_event.event_name_enm,Windshield/window (aircraft),1140,1140
+aircraft_event.event_name_enm,Flight plan – route,3758,1105
+aircraft_event.event_name_enm,Flight plan – information,1130,1056
+aircraft_event.event_name_enm,Take-off without clearance,1050,1041
+aircraft_event.event_name_enm,Overturn,1030,1030
+aircraft_event.event_name_enm,Fuel - dumping,901,901
+aircraft_event.event_name_enm,Public complaint,913,894
+aircraft_event.event_name_enm,Fuel - leak,877,876
+aircraft_event.event_name_enm,Part or pieces separate from an aircraft,869,869
+aircraft_event.event_name_enm,Loss of Global Navigation Satellite System (GNSS) or GNSS Anomalies,1994,737
+aircraft_event.event_name_enm,Nose over,714,714
+aircraft_event.event_name_enm,Security acts,715,708
+aircraft_event.event_name_enm,Evacuation (aircraft),704,703
+aircraft_event.event_name_enm,Airspeed Limitations - Deviation from CARs,700,696
+aircraft_event.event_name_enm,Weather - icing,663,660
+aircraft_event.event_name_enm,Conflict - IFR & VFR,1081,636
+aircraft_event.event_name_enm,Fuel - other,598,596
+aircraft_event.event_name_enm,Brakes - other,590,590
+aircraft_event.event_name_enm,Landing gear - incorrect configuration,588,588
+aircraft_event.event_name_enm,Fuel - spill,582,582
+aircraft_event.event_name_enm,Conflict - near collision  (VFR or IFR),860,565
+aircraft_event.event_name_enm,Collision on ground,626,561
+aircraft_event.event_name_enm,Animal strike (or risk of collision with animal),551,544
+aircraft_event.event_name_enm,Fuel management,513,513
+aircraft_event.event_name_enm,Fire - engine,506,506
+aircraft_event.event_name_enm,Missing aircraft,475,475
+aircraft_event.event_name_enm,False warning - smoke or fire,468,468
+aircraft_event.event_name_enm,IFR operations below minimum,512,454
+aircraft_event.event_name_enm,Wing strike,465,454
+aircraft_event.event_name_enm,Brakes - failure,437,437
+aircraft_event.event_name_enm,Fuel - low/declared minimum,412,407
+aircraft_event.event_name_enm,Fuel - exhaustion,406,406
+aircraft_event.event_name_enm,Wire strike,400,400
+aircraft_event.event_name_enm,Brakes - overheated,388,388
+aircraft_event.event_name_enm,"Fire - aircraft (cockpit, cargo or passenger area)",385,385
+aircraft_event.event_name_enm,Weather - lightning,381,373
+aircraft_event.event_name_enm,Weather - precipitation,343,338
+aircraft_event.event_name_enm,Airframe failure,302,302
+aircraft_event.event_name_enm,Roll over,302,302
+aircraft_event.event_name_enm,Brakes - frozen,290,290
+aircraft_event.event_name_enm,Fuel - starvation,289,289
+aircraft_event.event_name_enm,False indication warning,281,281
+aircraft_event.event_name_enm,External load,240,240
+aircraft_event.event_name_enm,Brakes,226,226
+aircraft_event.event_name_enm,Tail strike,206,206
+aircraft_event.event_name_enm,Landing in proximity of the intended surface,161,160
+aircraft_event.event_name_enm,Parachute-related event,155,155
+aircraft_event.event_name_enm,Aerodrome noise,145,144
+aircraft_event.event_name_enm,Fuel - contamination,121,120
+aircraft_event.event_name_enm,Parked aircraft damage,105,98
+aircraft_event.event_name_enm,Object dropped from aircraft,96,96
+aircraft_event.event_name_enm,Aircraft incident - minor damage,90,90
+aircraft_event.event_name_enm,GPWS/TAWS alert,86,84
+aircraft_event.event_name_enm,Incursion - runway - animal,76,76
+aircraft_event.event_name_enm,Collision on ground with aircraft,93,75
+aircraft_event.event_name_enm,Bird presence,74,74
+aircraft_event.event_name_enm,Ground handling services,69,69
+aircraft_event.event_name_enm,Aerodrome - other,69,69
+aircraft_event.event_name_enm,FOD (foreign object debris),61,61
+aircraft_event.event_name_enm,Fuel - incorrect fuel,49,49
+aircraft_event.event_name_enm,Transmission problem,43,43
+aircraft_event.event_name_enm,Collision midair,60,40
+aircraft_event.event_name_enm,Communication navigation surveillance/air traffic system,40,39
+aircraft_event.event_name_enm,"Aerodrome, runway or taxiway shutdown",33,33
+aircraft_event.event_name_enm,Dangerous goods/hazardous materials,32,32
+aircraft_event.event_name_enm,"Weather balloon, meteor, rocket, CIRVIS/UFO",25,25
+aircraft_event.event_name_enm,Incursion - runway - vehicle,20,20
+aircraft_event.event_name_enm,Regulatory - other infraction,18,18
+aircraft_event.event_name_enm,ATM - other,17,16
+aircraft_event.event_name_enm,Natural disaster (environment),11,11
+aircraft_event.event_name_enm,Incursion - runway - pedestrian,11,11
+aircraft_event.event_name_enm,Aerodrome - visual aids,10,10
+aircraft_event.event_name_enm,ATM - inaccurate aeronautical information,10,10
+aircraft_event.event_name_enm,ATM - ILS irregularity,9,9
+aircraft_event.event_name_enm,Aircraft incident - conflict - unsafe operation,8,8
+aircraft_event.event_name_enm,Blue ice,8,8
+aircraft_event.event_name_enm,Aircraft incident - fuel - other,7,7
+aircraft_event.event_name_enm,Aerodrome - runway or taxiway surface condition,7,7
+aircraft_event.event_name_enm,Collision on ground with person,6,6
+aircraft_event.event_name_enm,ATS operating irregularity,7,5
+aircraft_event.event_name_enm,ATM - operations,5,5
+aircraft_event.event_name_enm,Accident - crash,4,4
+aircraft_event.event_name_enm,Regulatory - weather infraction,4,4
+aircraft_event.event_name_enm,Aerodrome - power failure,2,2
+aircraft_event.event_name_enm,Aerodrome property - death/injury,2,2
+aircraft_event.event_name_enm,ATM - weather observation systems,1,1
+aircraft_event.event_name_enm,ATM - NAVAIDS/radar,1,1
+aircraft_event.event_name_enm,Dangerous cargo problems (on board),1,1

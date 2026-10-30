@@ -1,0 +1,61 @@
+table,column,rows,empty_pct,distinct_values,most_common
+occurrence_information,cadorsnumber,407168,0.0,407168,2004C2314 (1); 2005Q0247 (1); 2005Q0248 (1)
+occurrence_information,occurrencetypedescriptione,407168,0.0,2,"Incident (397,142); Accident (10,026)"
+occurrence_information,occurrencetypedescriptionf,407168,0.0,2,"Incident (397,142); Accident (10,026)"
+occurrence_information,occurrencedate,407168,0.0,12282,2023-07-14 (104); 2023-07-28 (103); 2023-08-13 (102)
+occurrence_information,occurrencetime,407168,1.38,1440,"0000 Z (8,532); 2359 Z (5,955); 1200 Z (3,439)"
+occurrence_information,dayornight,407168,13.14,2,"Day (288,926); Night (64,759)"
+occurrence_information,fatalities,407168,0.0,18,"0E-18 (405,920); 1.000000000000000000 (716); 2.000000000000000000 (331)"
+occurrence_information,injuries,407168,0.0,24,"0E-18 (404,159); 1.000000000000000000 (2,025); 2.000000000000000000 (642)"
+occurrence_information,aerodromeid,407168,22.74,1437,"CYYZ (20,147); CYVR (13,038); CYYC (12,932)"
+occurrence_information,aerodromelocation,407168,22.89,1320,"TORONTO / LESTER B. PEARSON INTL ON (CYY (20,147); VANCOUVER INTL BC (CYVR) (13,038); CALGARY INTL AB (CYYC) (12,932)"
+occurrence_information,occurrencelocation,407168,1.29,68321,"TORONTO / LESTER B. PEARSON INTL ON (CYY (12,862); VANCOUVER INTL BC (CYVR) (7,928); CALGARY INTL AB (CYYC) (7,802)"
+occurrence_information,subdivision_enm,407168,2.16,97,"Quebec (86,317); Ontario (82,008); British Columbia (66,452)"
+occurrence_information,subdivision_fnm,407168,2.16,98,"Québec (86,317); Ontario (82,008); Colombie-Britannique (66,452)"
+occurrence_information,tc_region_enm,407168,0.0,9,"Prairie and Northern Region (129,656); Quebec Region (86,335); Ontario Region (82,385)"
+occurrence_information,tc_region_fnm,407168,0.0,9,"Région des Prairies et du Nord (129,656); Région du Québec (86,335); Région de l'Ontario (82,385)"
+occurrence_information,country_enm,407168,1.04,123,"Canada (397,124); the United States of America (4,462); the United Kingdom of Great Britain and  (148)"
+occurrence_information,country_fnm,407168,1.04,123,"Canada (397,124); les États-Unis d'Amérique (4,462); le Royaume-Uni de Grande-Bretagne et d'I (148)"
+occurrence_information,worldareanamee,407168,0.01,13,"North America (401,921); Gander Oceanic (3,987); Europe (496)"
+occurrence_information,worldareanamef,407168,0.01,13,"Amérique du Nord (401,921); Océanique de Gander (3,987); Europe (496)"
+occurrence_information,aornumber,407168,11.5,317176,200352-V1 (68); 126764-V1 (28); 311765-V1 (23)
+occurrence_information,occurrence_class_type_elbl,407168,92.22,12,"Class 5 (30,707); Class 3 (736); Class 4 (142)"
+occurrence_information,occurrence_class_type_flbl,407168,92.22,12,"Classe 5 (30,707); Classe 3 (736); Classe 4 (142)"
+occurrence_information,tsboccurrencenumber,407168,92.24,31529,A00Q0173 (3); A02P0040 (3); A11W0099 (3)
+occurrence_category,cadorsnumber,562134,0.0,407136,2005C0168 (7); 2009O2538 (7); 2002P1366 (7)
+occurrence_category,occurrence_category_etxt,562134,0.0,37,"Other (140,578); ATM/CNS (106,250); System/component failure or malfunction  (56,396)"
+occurrence_category,occurrence_category_ftxt,562134,0.0,37,"Autre (140,578); ATM/CNS (106,250); Panne ou mauvais fonctionnement d'un cir (56,396)"
+occurrence_event,cadorsnumber,196743,0.0,161294,1998O0264 (9); 2005O1581 (9); 2004O1851 (8)
+occurrence_event,event_name_enm,196743,0.0,131,"ATM - operations (61,230); Aerodrome, runway or taxiway shutdown (17,693); Communication navigation surveillance/ai (10,809)"
+occurrence_event,event_name_fnm,196743,0.0,131,"ATM - opérations (61,230); Fermeture d'aérodrome, piste ou voie de  (17,693); Système de communications/navigation/sur (10,809)"
+aircraft_information,cadorsnumber,331621,0.0,295591,2025A1253 (48); 2025A1721 (34); 2024C7000 (27)
+aircraft_information,aircraftnumber,331621,0.0,331621,521473.000000000000000000 (1); 529703.000000000000000000 (1); 90414.000000000000000000 (1)
+aircraft_information,flight_rule_enm,331621,46.51,6,"IFR (117,841); VFR (49,623); Unknown (9,585)"
+aircraft_information,flight_rule_fnm,331621,46.51,6,"IFR (117,841); VFR (49,623); Inconnu (9,585)"
+aircraft_information,categorydescriptione,331621,1.56,10,"Aeroplane (307,238); Helicopter (13,410); Unmanned Aircraft (2,579)"
+aircraft_information,categorydescriptionf,331621,1.56,10,"Avion (307,238); Hélicoptère (13,410); Aéronef sans pilote (2,579)"
+aircraft_information,country_enm,331621,5.13,152,"Canada (262,526); the United States of America (35,364); the United Kingdom of Great Britain and  (2,317)"
+aircraft_information,country_fnm,331621,5.13,152,"Canada (262,526); les États-Unis d'Amérique (35,364); le Royaume-Uni de Grande-Bretagne et d'I (2,317)"
+aircraft_information,aircraft_make_name_nm,331621,1.32,1077,"CESSNA (55,119); BOEING (54,324); DEHAVILLAND (28,409)"
+aircraft_information,aircraft_model_name_nm,331621,3.18,5026,"DHC-8-402 (13,041); 172M (6,205); DHC 8 102 (5,676)"
+aircraft_information,aircraftyearbuilt,331621,40.72,103,"1979.000000000000000000 (8,136); 1978.000000000000000000 (7,009); 1977.000000000000000000 (6,670)"
+aircraft_information,homebuiltaircraft,331621,0.0,2,"No (326,229); Yes (5,392)"
+aircraft_information,engine_manufacturer_name_nm,331621,43.43,218,"AVCO LYCOMING (51,258); PRATT & WHITNEY-CAN (42,354); TELEDYNE CONTINENTAL (24,016)"
+aircraft_information,engine_model_name_nm,331621,45.24,2001,"PW150A (11,156); O-320-E2D (7,461); O-235-L2C (4,656)"
+aircraft_information,enginetypedescriptione,331621,10.23,7,"Turbo fan (107,774); Reciprocating (94,333); Turbo prop (78,977)"
+aircraft_information,enginetypedescriptionf,331621,10.23,7,"Turbo soufflante (107,774); Piston (94,333); Turbo hélice (78,977)"
+aircraft_information,geartypedescriptione,331621,12.57,8,"Land (284,000); Sea (3,317); Amphibian (1,792)"
+aircraft_information,geartypedescriptionf,331621,12.57,8,"Terrestre (284,000); Marin (3,317); Amphibie (1,792)"
+aircraft_information,phasenamee,331621,0.16,19,"Approach (78,960); Cruise (67,922); Takeoff (39,000)"
+aircraft_information,phasenamef,331621,0.16,19,"Approche (78,960); Croisière (67,922); Décollage (39,000)"
+aircraft_information,damagedescriptione,331621,0.07,5,"No Damage (277,186); Unknown (44,117); Substantial (5,622)"
+aircraft_information,damagedescriptionf,331621,0.07,5,"Aucun (277,186); Inconnu (44,117); Substantiel (5,622)"
+aircraft_information,operatortypedescriptione,331621,2.65,4,"Commercial (244,286); Private (60,329); State (10,668)"
+aircraft_information,operatortypedescriptionf,331621,2.65,4,"Commercial (244,286); Privée (60,329); État (10,668)"
+aircraft_information,operation_sector_elbl,331621,48.6,11,"705 (66,059); Unknown (35,261); 701 (21,952)"
+aircraft_information,operation_sector_flbl,331621,48.6,11,"705 (66,059); Inconnu (35,261); 701 (21,952)"
+aircraft_event,cadorsnumber,432533,0.0,275250,2025A1253 (48); 2025A1721 (34); 2024C7000 (27)
+aircraft_event,aircraftnumber,432533,0.0,291288,578077 (9); 613783 (9); 733332 (9)
+aircraft_event,event_seq_num,432533,0.0,48,"1 (270,570); 2 (114,803); 3 (33,442)"
+aircraft_event,event_name_enm,432533,0.0,143,"Missed approach/Go-around (34,803); Diversion (32,901); Navigation error (23,904)"
+aircraft_event,event_name_fnm,432533,0.0,143,"Approche interrompue/Remise des gaz (34,803); Déviation (32,901); Erreur de navigation (23,904)"

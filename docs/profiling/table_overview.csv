@@ -1,0 +1,6 @@
+table,file_name,rows,columns_profiled,identifying_columns_dropped,empty_cell_pct,cells_with_stray_spaces,exact_duplicate_rows
+occurrence_information,CADORS_Occurrence_Information.csv,407168,23,0,15.48,0,0
+occurrence_category,CADORS_Occurrence_Category.csv,562134,3,0,0.0,0,0
+occurrence_event,CADORS_Occurrence_Event_Information.csv,196743,3,0,0.0,0,0
+aircraft_information,CADORS_Aircraft_Information.csv,331621,26,5,14.96,0,0
+aircraft_event,CADORS_Aircraft_Event_Information.csv,432533,5,0,0.0,0,0
