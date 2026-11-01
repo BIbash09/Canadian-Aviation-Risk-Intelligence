@@ -1,0 +1,6 @@
+table,candidate_key,rows,rows_with_empty_key_part,repeated_key_rows,of_which_exact_duplicate_rows,key_is_unique
+occurrence_information,cadorsnumber,407168,0,0,0,True
+occurrence_category,cadorsnumber + occurrence_category_etxt,562134,0,0,0,True
+occurrence_event,cadorsnumber + event_name_enm,196743,0,0,0,True
+aircraft_information,aircraftnumber,331621,0,0,0,True
+aircraft_event,aircraftnumber + event_seq_num,432533,0,0,0,True

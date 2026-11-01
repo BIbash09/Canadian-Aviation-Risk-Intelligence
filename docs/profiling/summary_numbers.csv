@@ -1,0 +1,21 @@
+measure,value
+reports (distinct cadorsnumber),"407,168"
+date range,1964-06-09 to 2026-10-05
+continuous yearly series starts,1992
+reports dated before the continuous series,4
+complete years in the continuous series,1993 to 2025
+accidents (occurrencetypedescriptione = Accident),"10,026"
+accident share of all reports,2.46%
+reports with at least one fatality,"1,248"
+mean category labels per report,1.381
+reports with no aircraft row (of all reports),27.40%
+reports with exactly one aircraft (of all reports),65.15%
+reports with two or more aircraft (of all reports),7.44%
+reports with two or more aircraft (of reports with aircraft rows),10.25%
+aerodromeid empty,22.74%
+distinct aerodromes,"1,437"
+reports outside Canada,1.43%
+country of occurrence empty,1.04%
+aircraftnumber values written as decimals (aircraft_information),"331,621"
+aircraft events whose report differs from their aircraft's report,0
+orphan rows in any child table,0

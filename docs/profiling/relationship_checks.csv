@@ -1,0 +1,6 @@
+child_table,link,parent_table,child_rows,orphan_rows,orphan_pct
+occurrence_category,cadorsnumber,occurrence_information,562134,0,0.0
+occurrence_event,cadorsnumber,occurrence_information,196743,0,0.0
+aircraft_information,cadorsnumber,occurrence_information,331621,0,0.0
+aircraft_event,cadorsnumber,occurrence_information,432533,0,0.0
+aircraft_event,aircraftnumber,aircraft_information,432533,0,0.0
