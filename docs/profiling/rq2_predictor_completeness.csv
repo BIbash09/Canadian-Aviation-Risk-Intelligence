@@ -1,0 +1,7 @@
+column,role,single_aircraft_reports,empty_pct,levels
+categorydescriptione,candidate predictor,265286,1.54,10
+phasenamee,candidate predictor,265286,0.13,19
+operatortypedescriptione,candidate predictor,265286,2.7,4
+flight_rule_enm,candidate predictor,265286,48.26,6
+dayornight,candidate predictor,265286,15.66,2
+damagedescriptione,outcome field: never a predictor,265286,0.04,5
