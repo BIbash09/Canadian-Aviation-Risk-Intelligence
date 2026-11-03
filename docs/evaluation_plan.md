@@ -12,6 +12,85 @@ Use earlier observations for training, a subsequent period for tuning and thresh
 
 Compare a dummy baseline with logistic regression. Report accident prevalence, precision, recall, F1, confusion matrix, clearly defined average precision or PR-AUC, and calibration if probabilities are interpreted. Add uncertainty and sensitivity checks appropriate to the dependence structure. Association estimates do not establish causes.
 
+## Target and features (issue #4)
+
+**Status:** proposed on 2026-10-29 from the registered snapshot, for Milan to confirm or change. Evidence: `notebooks/01_data_profiling.ipynb` (`docs/profiling/`) and the PostgreSQL tables in `sql/` (issue #13). Each confirmed choice goes into `agile/decision_log.md`.
+
+### Target
+
+- **Field:** `occurrencetypedescriptione` (`core.occurrence.occurrence_type`). It holds exactly two labels, Accident (10,026 reports) and Incident (397,142); there are no blanks or unknowns, so no status exclusions are needed.
+- **Consistency check:** all 1,248 reports with at least one fatality are labelled Accident. TP 4044 (s. 4.1) defines a fatal injury as making an occurrence an accident.
+- **Not a target:** `occurrence_class_type_elbl` (TSB class) is empty for 92.2% of reports and is assigned later by the TSB. It is excluded as a target and as a predictor.
+- **Prevalence:** 2.46% of all reports. It falls over time: 10.95% of reports in 1993–2000, 3.09% in 2001–2010, 1.67% in 2011–2018, 1.26% in 2019–2021, 0.98% in 2022–2023 and 0.85% in 2024–2025 (complete years). Any model must allow for this time effect, and evaluation must keep the real prevalence of each period.
+
+### Unit of analysis (proposal: option A)
+
+| Option | Reports | Accidents | Comment |
+|---|---|---|---|
+| **A. Reports with exactly one aircraft** | 265,286 | 9,777 (97.5% of all accidents) | One row per occurrence; aircraft attributes are unambiguous |
+| B. All reports with aircraft rows | 295,591 | 9,975 | Needs a rule to combine several aircraft (for example "any aircraft in phase X") |
+| C. All reports | 407,168 | 10,026 | 111,577 reports have no aircraft row (51 accidents), so aircraft predictors are missing |
+
+Reports with two or more aircraft (30,305; accident share 0.65%) are described separately under option A; reports without an aircraft row have an accident share of 0.05%.
+
+### Decision point and feature availability (proposal)
+
+**Decision point:** when the report is filed in CADORS. The snapshot holds the latest version of each report, not the version known at filing (frozen-snapshot limitation below). RQ2b is therefore limited to retrospective discrimination using conditions that exist before or at the start of the occurrence.
+
+| Feature | Source | Known before the outcome? | Proposed use |
+|---|---|---|---|
+| `aircraft_category` | aircraft | yes | candidate predictor (10 levels; 1.54% empty among option A reports) |
+| `flight_phase` | aircraft | yes | candidate predictor (19 levels; 0.13% empty) |
+| `operator_type` | aircraft | yes | candidate predictor (4 levels; 2.70% empty) |
+| `flight_rule` | aircraft | yes | candidate predictor with an explicit "missing" level (48.26% empty) |
+| `day_or_night` | occurrence | yes | candidate predictor with an explicit "missing" level (15.66% empty) |
+| Month of year, `tc_region`, aerodrome recorded (yes/no) | occurrence | yes | context predictors |
+| Year | occurrence | yes | trend term (prevalence falls over time) |
+| Context category labels (for example ATM/CNS, Bird, Medical, Turbulence encounter) | category | at filing | candidate predictors, after the team reviews the list |
+| Outcome-describing category and event labels (table below) | category, events | describe the outcome | **exclude from RQ2b**; describe only |
+| `damage`, `fatalities`, `injuries`, `tsb_class`, `tsb_occurrence_number` | aircraft, occurrence | no (outcome or later investigation) | **exclude** |
+
+### Outcome-revealing labels (evidence for the exclusions)
+
+Share of reports recorded as accidents among reports that carry each label (complete years 1993–2025):
+
+| Label | Source | Reports | Accident share |
+|---|---|---|---|
+| Fire/smoke (post-impact) | category | 147 | 98.6% |
+| Controlled flight into or toward terrain | category | 2,203 | 94.5% |
+| Collision with terrain | aircraft event | 3,631 | 94.5% |
+| Loss of control - inflight | category | 1,519 | 78.6% |
+| Hard landing | aircraft event | 1,624 | 71.8% |
+| Loss of control - ground | category | 3,688 | 64.8% |
+| Abnormal runway contact | category | 3,749 | 61.3% |
+| Collision with obstacle(s) during take-off or landing whilst airborne | category | 2,653 | 60.0% |
+| Collision with object | aircraft event | 2,359 | 52.5% |
+| Forced landing | aircraft event | 2,457 | 46.8% |
+| Ground collision | category | 908 | 40.9% |
+| Runway excursion | category | 3,444 | 35.2% |
+| Damage: Destroyed / Substantial / Minor / No Damage | aircraft (option A reports) | 713 / 5,384 / 3,392 / 206,953 | 97.6% / 94.9% / 7.1% / 0.1% |
+
+These labels describe what happened rather than the conditions before it, so a classifier using them would mostly re-read the label. Two labels need a team decision: "Low altitude operations" (63.9%) and "Unknown or undetermined" (34.6%).
+
+### Chronological splits (proposal)
+
+Single-aircraft reports (option A), complete years only. 1993–2000 is described but not modelled, because reporting practice changed around 2000–2001 (finding F-10).
+
+| Split | Years | Reports | Accidents | Accident share |
+|---|---|---|---|---|
+| Train | 2001–2018 | 155,823 | 5,242 | 3.36% |
+| Validation (tuning and threshold) | 2019–2021 | 27,462 | 573 | 2.09% |
+| Test (used once, at the end) | 2022–2025 | 48,832 | 761 | 1.56% |
+
+- **Baseline:** a dummy classifier that predicts the training prevalence. Its PR-AUC equals the test prevalence (1.56%), which is the bar a model must clear.
+- **Model:** logistic regression on the confirmed predictors; Firth or grouped categories if sparse cells cause separation.
+- **Metrics:** PR-AUC, precision, recall and F1 at a threshold chosen on validation, a confusion matrix, and calibration on the test period.
+- **Caveat:** validation includes 2020 (the COVID-19 drop in reports, 12,683 against 19,261 in 2019); check the threshold's sensitivity to leaving 2020 out.
+
+### Question for the professor (if the team agrees)
+
+The snapshot does not record what was known when each report was filed. Is it acceptable to limit RQ2b to retrospective discrimination using pre-occurrence conditions, with outcome-describing labels excluded?
+
 ## Seasonal counts and monitoring
 
 Define eligible airports, categories, observed months and minimum historical coverage. Compare a simple seasonal baseline with a justified count model. Check overdispersion before selecting negative binomial regression. Include compatible exposure only where numerator and denominator definitions match.
