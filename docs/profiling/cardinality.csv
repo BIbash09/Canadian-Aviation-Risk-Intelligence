@@ -1,0 +1,5 @@
+relationship,reports,pct_with_0,pct_with_1,pct_with_2_or_more,child_rows_attached,mean,max
+categories per report,407168,0.01,67.92,32.07,562134,1.381,7
+occurrence events per report,407168,60.39,33.07,6.55,196743,0.483,9
+aircraft per report,407168,27.4,65.15,7.44,331621,0.814,48
+aircraft events per report,407168,32.4,39.98,27.62,432533,1.062,48

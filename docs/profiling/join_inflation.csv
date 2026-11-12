@@ -1,0 +1,4 @@
+join,rows_returned,reports,rows_per_report
+reports + categories,562166,407168,1.38
+reports + categories + events,635720,407168,1.56
+reports + categories + events + aircraft,732911,407168,1.8

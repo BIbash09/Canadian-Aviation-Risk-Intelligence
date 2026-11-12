@@ -1,0 +1,14 @@
+source,label,rows,reports
+occurrence_category.occurrence_category_etxt,Bird,22827,22827
+occurrence_category.occurrence_category_etxt,Wildlife,2781,2781
+occurrence_category.occurrence_category_etxt,Runway incursion - animal,2732,2732
+occurrence_event.event_name_enm,Incursion - runway - animal,4938,4938
+occurrence_event.event_name_enm,Bird presence,976,976
+occurrence_event.event_name_enm,Bird strike,521,521
+occurrence_event.event_name_enm,Laser interference,341,341
+occurrence_event.event_name_enm,Animal strike (or risk of collision with animal),6,6
+aircraft_event.event_name_enm,Bird strike,21202,21172
+aircraft_event.event_name_enm,Laser interference,6392,6245
+aircraft_event.event_name_enm,Animal strike (or risk of collision with animal),551,544
+aircraft_event.event_name_enm,Incursion - runway - animal,76,76
+aircraft_event.event_name_enm,Bird presence,74,74
