@@ -23,10 +23,24 @@ These planning IDs now link to live GitHub issues #1-#8. No task is marked compl
 
 ## Review record - to complete after the review actually occurs
 
+*The two work items below were pre-filled from the GitHub history on 2026-10-29. The review meeting has not happened yet; Atish completes the other fields after it.*
+
 - Actual review date:
 - Participants:
 - Completed work and links:
-- Unfinished work and reasons:
+  - [PR #9](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/9): repository setup and Week 1 planning (Bibash, Oct 16); merged by Atish on Oct 17 with a comment; no formal approval recorded.
+  - [PR #11](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/11): CADORS snapshot (downloaded Oct 15) registered in `data/source_manifest.csv` (Bibash, Oct 23); merged by Bishal on Oct 24; no formal review recorded.
+  - [PR #10](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/10): first profiling notebook and documents (Bishal, Oct 24); merged by Bibash on Oct 26; reviews requested from Milan and Atish were not completed. It ran on a different download than the registered snapshot; corrected in PR #16.
+- Unfinished work and reasons (as of Oct 29):
+  - #3 profiling on the registered snapshot: PR #16 awaiting Bishal's run and Milan's reproduction.
+  - #12 removal of identifying notebook outputs: PR #15 awaiting review.
+  - #13 PostgreSQL integration: PR #17 awaiting Milan's rerun.
+  - #4 target and features: PR #18 is a proposal for Milan to confirm.
+  - #5 movement-data compatibility: not started.
+  - #6 environment: PostgreSQL and Power BI access not yet confirmed by every member.
+  - #7 access and board: all four members can be assigned; milestones created and issues assigned on Oct 29; the native Project board is not yet created.
+  - #8 review meeting and professor checkpoint: pending.
+  - PRs #15 to #18 were prepared with an AI assistant (Claude) on Oct 29 at the team's request; each awaits review by the team before merging.
 - Decisions made:
 - Reviewer feedback:
 - Professor questions / response:
