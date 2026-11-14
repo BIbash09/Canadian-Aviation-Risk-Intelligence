@@ -6,7 +6,20 @@ Patterns, accident-status classification, and unusual reporting levels in Canada
 
 ## Project status
 
-Initial repository setup, prepared on **October 16, 2026 (America/Toronto)**. Eight [Week 1 issues](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues) are live. The setup files are submitted for teammate review before merging. Data acquisition, schema verification, modelling, and dashboard development are pending. This repository does not contain analytical findings or completed peer reviews.
+Status as of **November 14, 2026**. GitHub issues and pull requests are authoritative; this summary only points to them.
+
+| Area | Status | Evidence |
+| --- | --- | --- |
+| Scope, feedback response, Week 1 review | Done | Issues #1, #7, #8; PR #19 |
+| Source snapshot (five CADORS files, downloaded 2026-10-15) | Registered with SHA-256 checksums | [data/source_manifest.csv](data/source_manifest.csv); issue #2 |
+| Profiling of table grain, keys and coverage | Done; the notebook on `main` was replaced by PR #21 and a restore of the PR #16 version is pending | Issue #3; [docs/profiling/](docs/profiling/) |
+| RQ2 target and predictor timing | Proposed | Issue #4; PR #18 |
+| SQL integration (staging, core, analytics) | Merged in PR #17 without a recorded review; teammate rerun and three team decisions still open | Issue #13; [docs/sql_integration.md](docs/sql_integration.md) |
+| Dashboard | Four-page wireframe only | Issue #14; [docs/dashboard_wireframe.md](docs/dashboard_wireframe.md) |
+| EDA (RQ1), classification (RQ2), monitoring (RQ3) | Not started | — |
+| Dashboard build, report, presentation | Not started | — |
+
+The repository does not yet contain analytical findings.
 
 See the [product backlog](agile/product_backlog.md) and [setup status](docs/setup_status.md) for completed setup work and remaining actions.
 

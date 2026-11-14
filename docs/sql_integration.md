@@ -16,7 +16,10 @@ The registered snapshot is loaded into PostgreSQL in three layers, and every lay
      sudo mkdir -p /etc/paths.d && echo /Applications/Postgres.app/Contents/Versions/latest/bin | sudo tee /etc/paths.d/postgresapp
      ```
      Open a new terminal afterwards.
-   - **Windows:** use the EDB installer, then use "SQL Shell (psql)", or add PostgreSQL's `bin` folder to `PATH`.
+   - **Windows:** run `winget install PostgreSQL.PostgreSQL.16` (or use the EDB installer) and note the password you choose for the `postgres` user. In each new PowerShell terminal, put PostgreSQL's `bin` folder on `PATH`:
+     ```powershell
+     $env:Path += ";C:\Program Files\PostgreSQL\16\bin"
+     ```
 2. **Install the driver and create the database:**
    ```bash
    pip install psycopg2-binary
@@ -33,7 +36,13 @@ The registered snapshot is loaded into PostgreSQL in three layers, and every lay
    ```
 5. **If PostgreSQL needs a user name or password** (common on Windows), set `CADORS_DSN` and pass the same details to `psql`. For example:
    - Mac: `export CADORS_DSN="dbname=cadors host=localhost user=postgres"`
-   - Windows: `set CADORS_DSN=...`
+   - Windows (PowerShell): the Command Prompt form `set CADORS_DSN=...` has no effect in PowerShell. Use instead:
+     ```powershell
+     $env:CADORS_DSN = "dbname=cadors host=localhost user=postgres"
+     $env:PGPASSWORD = "your-password"     # this terminal only; read by both the loader and psql
+     createdb -U postgres cadors
+     psql -U postgres -d cadors -f sql/01_staging_checks.sql   # add -U postgres to every psql command in step 4
+     ```
 
    Never commit a password.
 
