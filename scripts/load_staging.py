@@ -60,16 +60,39 @@ def sha256(path: Path, chunk: int = 1 << 20) -> str:
 
 def check_snapshot() -> None:
     """Stop unless data/raw/ holds exactly the registered files."""
-    with (ROOT / "data" / "source_manifest.csv").open(encoding="utf-8", newline="") as handle:
+    manifest_path = ROOT / "data" / "source_manifest.csv"
+    with manifest_path.open(encoding="utf-8", newline="") as handle:
         registered = {Path(row["filename"]).name: row["sha256"] for row in csv.DictReader(handle)}
+
+    raw_files = {path.name for path in RAW.iterdir() if path.is_file() and path.name != ".gitkeep"}
+    extra_files = sorted(raw_files - set(registered))
+    if extra_files:
+        sys.exit(
+            "Unexpected files in data/raw/ not listed in data/source_manifest.csv:\n  "
+            + "\n  ".join(extra_files)
+            + "\nRemove them or re-register the snapshot before running the loader."
+        )
+
+    mismatches: list[str] = []
     for file_name in TABLES.values():
         path = RAW / file_name
         if not path.exists():
             sys.exit(f"Missing {path.relative_to(ROOT)}: copy the registered snapshot into data/raw/ first.")
         if file_name not in registered:
             sys.exit(f"{file_name} is not registered in data/source_manifest.csv.")
-        if sha256(path) != registered[file_name]:
-            sys.exit(f"{file_name} differs from the registered snapshot (SHA-256 mismatch). Re-copy it unchanged.")
+        actual_sha = sha256(path)
+        if actual_sha != registered[file_name]:
+            mismatches.append(
+                f"{file_name}: expected {registered[file_name]} but found {actual_sha}"
+            )
+
+    if mismatches:
+        sys.exit(
+            "Snapshot check failed. The files in data/raw/ do not match data/source_manifest.csv:\n  "
+            + "\n  ".join(mismatches)
+            + "\nRe-copy the official snapshot unchanged, or update the manifest only after a verified new source snapshot."
+        )
+
     print("Snapshot check: all five files match data/source_manifest.csv")
 
 
