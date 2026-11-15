@@ -31,11 +31,21 @@ The registered snapshot is loaded into PostgreSQL in three layers, and every lay
    psql -d cadors -v ON_ERROR_STOP=1 -f sql/03_analytics.sql
    psql -d cadors -f sql/04_reconciliation.sql
    ```
-5. **If PostgreSQL needs a user name or password** (common on Windows), set `CADORS_DSN` and pass the same details to `psql`. For example:
-   - Mac: `export CADORS_DSN="dbname=cadors host=localhost user=postgres"`
-   - Windows: `set CADORS_DSN=...`
+5. **If PostgreSQL needs a user name or password** (common on Windows), first verify the login:
+   ```powershell
+   psql "host=localhost port=5432 dbname=postgres user=postgres" -W
+   ```
+   Enter the password when prompted. Use `postgres` without a trailing period as the username. If authentication fails, use the password configured for that PostgreSQL role or reset it through an administrator account in pgAdmin; the loader cannot recover or reset a database password.
 
-   Never commit a password.
+   For the loader, set the DSN in PowerShell (replace `postgres` only if you use a different database role):
+   ```powershell
+   $env:CADORS_DSN = "dbname=cadors host=localhost port=5432 user=postgres"
+   ```
+   To avoid placing a password in shell history or the DSN, save it in PostgreSQL's password file at `%APPDATA%\postgresql\pgpass.conf`, using this format:
+   ```text
+   localhost:5432:*:postgres:YOUR_PASSWORD
+   ```
+   Then run `createdb -h localhost -p 5432 -U postgres cadors` and the loader from the same PowerShell session. Never commit the password file or a password.
 
 All scripts can be rerun: each one drops and rebuilds its own tables.
 
