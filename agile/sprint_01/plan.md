@@ -23,14 +23,20 @@ These planning IDs now link to live GitHub issues #1-#8. No task is marked compl
 
 ## Review record - to complete after the review actually occurs
 
-*The two work items below were pre-filled from the GitHub history on 2026-10-29. The review meeting has not happened yet; Atish completes the other fields after it.*
+*The two work items below were pre-filled from the GitHub history on 2026-10-29. The review meeting was held on 2026-11-14; Atish completed the remaining fields after it. Merge dates below are from the repository history (America/Toronto).*
 
-- Actual review date:
-- Participants:
+- Actual review date: 2026-11-14 (video call, 7:00 pm), covering Weeks 1–3. No separate reviews were held in Weeks 2 and 3.
+- Participants: Atish Gurung (chair), Bibash Gautam, Bishal Dahal, Milan Lamsal.
 - Completed work and links:
   - [PR #9](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/9): repository setup and Week 1 planning (Bibash, Oct 16); merged by Atish on Oct 17 with a comment; no formal approval recorded.
   - [PR #11](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/11): CADORS snapshot (downloaded Oct 15) registered in `data/source_manifest.csv` (Bibash, Oct 23); merged by Bishal on Oct 24; no formal review recorded.
   - [PR #10](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/10): first profiling notebook and documents (Bishal, Oct 24); merged by Bibash on Oct 26; reviews requested from Milan and Atish were not completed. It ran on a different download than the registered snapshot; corrected in PR #16.
+  - [PR #15](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/15): removed identifying notebook outputs (#12); merged by Bishal on Oct 30.
+  - [PR #16](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/16): profiling on the registered snapshot (#3); merged by Bibash on Oct 31.
+  - [PR #20](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/20): four-page dashboard specification (#14); merged by Bibash on Oct 31.
+  - [PR #18](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/18): RQ2 target, unit of analysis, features and time splits (#4); merged by Bishal on Nov 3.
+  - [PR #19](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/19): pre-filled this review record (#8); merged by Atish on Nov 13 before the review fields were filled; completed here.
+  - [PR #17](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/17): PostgreSQL staging, core and analytics tables with reconciliation (#13); merged by Bishal on Nov 13.
 - Unfinished work and reasons (as of Oct 29):
   - #3 profiling on the registered snapshot: PR #16 awaiting Bishal's run and Milan's reproduction.
   - #12 removal of identifying notebook outputs: PR #15 awaiting review.
@@ -41,15 +47,24 @@ These planning IDs now link to live GitHub issues #1-#8. No task is marked compl
   - #7 access and board: all four members can be assigned; milestones created and issues assigned on Oct 29; the native Project board is not yet created.
   - #8 review meeting and professor checkpoint: pending.
   - PRs #15 to #18 were prepared with an AI assistant (Claude) on Oct 29 at the team's request; each awaits review by the team before merging.
-- Decisions made:
+- Status on Nov 14:
+  - #3 profiling: PR #16 merged, but [PR #21](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/21) (merged Nov 12) replaced the notebook with a version that cannot run; a restore pull request from `fix/restore-profiling-notebook` is awaiting review.
+  - #12, #13 and #4: done through PRs #15, #17 and #18.
+  - #5 movement-data compatibility: not started; Bibash starts it on Nov 14.
+  - #8 review meeting held on Nov 14; professor checkpoint still pending.
+- Decisions made: five analysis decisions, recorded in `agile/decision_log.md` (2026-11-14):
+  1. Window: describe complete years 1993–2025; fit models on 2001–2025.
+  2. Population: models use reports that occurred in Canada.
+  3. Seasonality series: the occurrence category "Bird".
+  4. RQ2: keep the design merged in PR #18; the labels "Low altitude operations" and "Unknown or undetermined" are open, and Milan decides them by Nov 15.
+  5. RQ3: a month with no reports counts as 0, starting from the airport–category pair's first report.
 - Reviewer feedback:
-- Professor questions / response:
-- Sprint 2 carryover:
+- Sprint 2 carryover: restore the working profiling notebook (#3); movement data (#5); RQ2 label decision and evaluation freeze record (#4); professor checkpoint (#8).
 
 ## Exit checklist
 
 - [ ] Team agrees on the scope and three principal research questions.
-- [x] Repository is accessible to the connected owner account; issues #1-#8 exist.
+- [ ] Repository is accessible to the connected owner account; issues #1-#8 exist.
 - [ ] All members have access and the native Project board is configured.
 - [ ] All four members can clone and work on a branch.
 - [ ] Python setup is verified and a reviewed lockfile is available.
