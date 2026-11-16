@@ -105,4 +105,21 @@ Later revisions may appear in a historical snapshot. Without historical versions
 
 ## Freeze record
 
-Before final evaluation, record the source snapshot, population, split dates, target, eligible features, baseline, preprocessing, model specification, metrics, threshold rule, exclusions and reviewer in an issue/PR. Do not revise choices after viewing test results without documenting the change and its consequence.
+**Status:** RQ2 half drafted on 2026-11-16, before any model is fitted. The RQ3 half follows. Any later change is recorded in `agile/decision_log.md` with its reason and consequence.
+
+**Source:** the CADORS snapshot registered on 2026-10-15 (`data/source_manifest.csv`), loaded with `sql/` (issue #13).
+
+### RQ2: accident-status classification
+
+| # | Item | Frozen choice |
+|---|---|---|
+| 1 | Unit of analysis | Reports with exactly one aircraft (option A above), one row per report. |
+| 2 | Population | Reports that occurred in Canada (decision 2), complete years 2001–2025 (decision 1). |
+| 3 | Target | `is_accident`: `occurrencetypedescriptione` is Accident. |
+| 4 | Splits | Train 2001–2018; validation 2019–2021; test 2022–2025. The test years are scored once, at the end. The split counts above are before the Canada filter and will be recomputed after it. |
+| 5 | Predictors | `aircraft_category`, `flight_phase`, `operator_type`, `flight_rule` and `day_or_night` (each with an explicit "missing" level), month of year, `tc_region`, aerodrome recorded (yes/no), and year as a trend term. Context category labels: [to be agreed by the team before the freeze is merged]. |
+| 5 | Excluded fields | `damage`, `fatalities`, `injuries`, `tsb_class` and `tsb_occurrence_number`; every outcome-describing category and event label in the table above; "Low altitude operations" and "Unknown or undetermined" (decision 6). |
+| 6 | Baseline | A dummy model that predicts the training class shares. Its PR-AUC equals the test prevalence, the bar a model must clear. |
+| 7 | Model | Logistic regression, fitted on the training years: odds ratios with 95% intervals for association, and predicted probabilities for classification. Grouped levels or Firth correction if sparse cells cause separation. |
+| 8 | Threshold | Chosen on the validation years only (2019–2021), as the threshold that maximises F1, and not changed after the test years are scored. |
+| 9 | Metrics | On the test years: PR-AUC, precision, recall, F1, confusion matrix and calibration. |
