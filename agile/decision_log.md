@@ -10,3 +10,8 @@ Entries are documented working choices, not invented meeting minutes or professo
 | 2026-10-16 | Keep raw downloads outside Git and use checksums | Reproducibility and changing source snapshots | Setup convention |
 | 2026-10-16 | Leave schema, study years and model thresholds undecided until profiling | No source tables inspected yet | Feasibility gate |
 | 2026-10-16 | Use BIbash09/Canadian-Aviation-Risk-Intelligence and preserve the existing MIT licence | User supplied the new repository; access and licence verified | Repository accessible; setup PR pending review |
+| 2026-11-14 | Describe complete years 1993–2025; model 2001–2025 | F-10 reporting change in 2000–2001; 2026 is partial | Agreed by Atish, Bibash, Bishal, Milan |
+| 2026-11-14 | Models use reports that occurred in Canada | Airports and movement data are Canadian (F-04) | Agreed by Atish, Bibash, Bishal, Milan |
+| 2026-11-14 | Seasonality series: the "Bird" category | One label per report, so it counts reports, not aircraft | Agreed by Atish, Bibash, Bishal, Milan |
+| 2026-11-14 | Keep the RQ2 design in PR #18; labels "Low altitude operations" and "Unknown or undetermined" still open | Design already documented; Milan decides the labels by Nov 15 | Agreed by Atish, Bibash, Bishal, Milan |
+| 2026-11-14 | RQ3: a month with no reports counts as 0 from the airport–category pair's first report | A count model must see the zeros | Agreed by Atish, Bibash, Bishal, Milan |
