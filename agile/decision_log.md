@@ -15,3 +15,5 @@ Entries are documented working choices, not invented meeting minutes or professo
 | 2026-11-14 | Seasonality series: the "Bird" category | One label per report, so it counts reports, not aircraft | Agreed by Atish, Bibash, Bishal, Milan |
 | 2026-11-14 | Keep the RQ2 design in PR #18; labels "Low altitude operations" and "Unknown or undetermined" still open | Design already documented; Milan decides the labels by Nov 15 | Agreed by Atish, Bibash, Bishal, Milan |
 | 2026-11-14 | RQ3: a month with no reports counts as 0 from the airport–category pair's first report | A count model must see the zeros | Agreed by Atish, Bibash, Bishal, Milan |
+| 2026-11-15 | Use only the five CADORS files registered on Oct 15; no aircraft-movement data | Public movement tables cover only airports with NAV CANADA services and other selected airports, and 22.74% of reports have no aerodrome | Decided by Bibash |
+| 2026-11-16 | RQ2: "Low altitude operations" and "Unknown or undetermined" are not used as predictors | [Reason to be added by Milan] | Decided by Milan |
