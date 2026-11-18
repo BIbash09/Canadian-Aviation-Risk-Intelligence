@@ -104,22 +104,34 @@ Without independent anomaly labels, a measured true false-positive rate is unava
 Later revisions may appear in a historical snapshot. Without historical versions or reliable availability timestamps, retrospective backtesting cannot prove what a real-time analyst would have known then. State this alongside every early-warning interpretation.
 
 ## Freeze record
+**Status:** drafted on 2026-11-17, before any model is fitted. Reviewer: Bishal. Any later change is recorded in `agile/decision_log.md` with its reason and consequence.
 
-**Status:** RQ2 half drafted on 2026-11-16, before any model is fitted. The RQ3 half follows. Any later change is recorded in `agile/decision_log.md` with its reason and consequence.
-
-**Source:** the CADORS snapshot registered on 2026-10-15 (`data/source_manifest.csv`), loaded with `sql/` (issue #13).
+**Source:** the CADORS snapshot registered on 2026-10-15 (`data/source_manifest.csv`), the project's only dataset (decision log, 2026-11-15), loaded with `sql/` (issue #13). Counts are reports, never rates or risk.
 
 ### RQ2: accident-status classification
 
 | # | Item | Frozen choice |
 |---|---|---|
 | 1 | Unit of analysis | Reports with exactly one aircraft (option A above), one row per report. |
-| 2 | Population | Reports that occurred in Canada (decision 2), complete years 2001–2025 (decision 1). |
+| 2 | Population | Reports that occurred in Canada, complete years 2001–2025 (decision log, 2026-11-14). |
 | 3 | Target | `is_accident`: `occurrencetypedescriptione` is Accident. |
 | 4 | Splits | Train 2001–2018; validation 2019–2021; test 2022–2025. The test years are scored once, at the end. The split counts above are before the Canada filter and will be recomputed after it. |
 | 5 | Predictors | `aircraft_category`, `flight_phase`, `operator_type`, `flight_rule` and `day_or_night` (each with an explicit "missing" level), month of year, `tc_region`, aerodrome recorded (yes/no), and year as a trend term. Context category labels: [to be agreed by the team before the freeze is merged]. |
-| 5 | Excluded fields | `damage`, `fatalities`, `injuries`, `tsb_class` and `tsb_occurrence_number`; every outcome-describing category and event label in the table above; "Low altitude operations" and "Unknown or undetermined" (decision 6). |
-| 6 | Baseline | A dummy model that predicts the training class shares. Its PR-AUC equals the test prevalence, the bar a model must clear. |
-| 7 | Model | Logistic regression, fitted on the training years: odds ratios with 95% intervals for association, and predicted probabilities for classification. Grouped levels or Firth correction if sparse cells cause separation. |
-| 8 | Threshold | Chosen on the validation years only (2019–2021), as the threshold that maximises F1, and not changed after the test years are scored. |
-| 9 | Metrics | On the test years: PR-AUC, precision, recall, F1, confusion matrix and calibration. |
+| 6 | Excluded fields | `damage`, `fatalities`, `injuries`, `tsb_class` and `tsb_occurrence_number`; every outcome-describing category and event label in the table above; "Low altitude operations" and "Unknown or undetermined" (decision log, 2026-11-16). |
+| 7 | Baseline | A dummy model that predicts the training class shares. Its PR-AUC equals the test prevalence, the bar a model must clear. |
+| 8 | Model | Logistic regression, fitted on the training years: odds ratios with 95% intervals for association, and predicted probabilities for classification. Grouped levels or Firth correction if sparse cells cause separation. |
+| 9 | Threshold | Chosen on the validation years only (2019–2021), as the threshold that maximises F1, and not changed after the test years are scored. |
+| 10 | Metrics | On the test years: PR-AUC, precision, recall, F1, confusion matrix and calibration. |
+
+### RQ3: unusual airport-category months
+
+| # | Item | Frozen choice |
+|---|---|---|
+| 1 | Unit and source | `analytics.rq3_panel` (`sql/05_rq3_panel.sql`): monthly reports per aerodrome × category, reports in Canada at a recorded aerodrome, 2001–2025. A month with no reports counts as 0 from the pair's first report (decision log, 2026-11-14). Reports without an aerodrome are outside RQ3. |
+| 2 | Eligible series | At least 12 reports in 2001–2018. The number of eligible pairs, and how many would pass at 36 and 60 reports, is recorded once the panel is built. |
+| 3 | Benchmark | The mean of the same calendar month in the previous three years. |
+| 4 | Count model | Poisson with month-of-year effects and a trend; negative binomial only if the overdispersion check on the training months calls for it. |
+| 5 | Alert rule | A month is flagged when its count is above the upper prediction limit, never a confidence interval for the mean. The level (95% or 99%) is chosen on the tuning years. |
+| 6 | Evaluation | Rolling, never shuffled: for each year, fit on all earlier months and predict that year's 12 months. The limit is chosen on 2019–2021 and 2022–2025 is scored once, as for RQ2. Sensitivity check: the limit rechosen with 2020 left out. |
+| 7 | Metrics | Interval coverage, alerts per month, persistence (repeated flags for the same pair), sparse-series effects, and sensitivity to the window and the limit. |
+| 8 | Ground truth | None exists, so report the alert burden and a reviewed sample of flags, not a false-positive rate. The frozen-snapshot limitation above applies to every flag. |
