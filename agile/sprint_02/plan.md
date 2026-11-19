@@ -40,28 +40,28 @@ Each task is a GitHub issue with its purpose, deliverable, acceptance criteria a
 
 | ID | Task | Owner | Reviewer | Due | Depends on |
 | --- | --- | --- | --- | --- | --- |
-| W6-01 | Build the RQ2 and RQ3 modelling tables | Bibash | Milan | Nov 21 | W6-03 for the RQ2 context labels |
-| W6-02 | Update the scope documents to the fixed dataset | Bibash | Atish | Nov 20 | - |
-| W6-03 | Agree the RQ2 context labels and complete the freeze record | Milan | Bishal | Nov 20 | - |
-| W6-04 | Fix the validation false alarms (F-09) | Bishal | Bibash | Nov 20 | - |
-| #6 | Merge the lockfile (PR #29) and confirm Power BI access | Atish | Bibash | Nov 20 | - |
-| W6-05 | Update the status documents | Atish | Milan | Nov 22 | W6-02 |
-| W7-01 | RQ1a exploratory analysis notebook | Bishal | Bibash | Nov 23 | - |
-| W7-02 | RQ1b seasonality model for Bird reports | Bishal | Milan | Nov 25 | W6-01 |
-| W7-03 | RQ2 accident-status classification | Milan | Bishal | Nov 25 | W6-01, W6-03 |
-| W7-04 | RQ3 monitoring model and rolling evaluation | Bibash | Milan | Nov 25 | W6-01 |
-| W7-05 | Four-page Power BI dashboard | Atish | Bibash | Nov 27 | W7-04 for page 3 |
-| W7-06 | Report sections: data preparation and RQ3 | Bibash | Bishal | Nov 27 | W6-01, W7-04 |
-| W7-07 | Report section: RQ1 patterns and seasonality | Bishal | Atish | Nov 27 | W7-01, W7-02 |
-| W7-08 | Report sections: RQ2 and evaluation | Milan | Atish | Nov 27 | W7-03 |
-| W7-09 | Report sections: introduction, dashboard and project lifecycle | Atish | Milan | Nov 27 | W7-05 |
-| W8-01 | Recommendation memo and conclusion | Milan | Atish | Nov 28 | W7-06 to W7-09 |
-| W8-02 | Reproducibility check from a fresh clone | Bibash | Bishal | Nov 28 | Week 7 analyses merged |
-| W8-03 | Assemble and edit the final report | Bishal | Milan | Nov 29 | W7-06 to W7-09, W8-01 |
-| W8-04 | Final presentation slides | Atish | Bishal | Nov 29 | W7-05, W8-03 draft |
-| W8-05 | Close Sprint 2 and release v1.0 | Bibash | Atish | Nov 30 | All other tasks |
+| [W6-01](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/33) | Build the RQ2 and RQ3 modelling tables | Bibash | Milan | Nov 21 | W6-03 for the RQ2 context labels |
+| [W6-02](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/34) | Update the scope documents to the fixed dataset | Bibash | Atish | Nov 20 | - |
+| [W6-03](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/35) | Agree the RQ2 context labels and complete the freeze record | Milan | Bishal | Nov 20 | - |
+| [W6-04](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/36) | Fix the validation false alarms (F-09) | Bishal | Bibash | Nov 20 | - |
+| [#6](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/6) | Merge the lockfile (PR #29) and confirm Power BI access | Atish | Bibash | Nov 20 | - |
+| [W6-05](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/37) | Update the status documents | Atish | Milan | Nov 22 | W6-02 |
+| [W7-01](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/38) | RQ1a exploratory analysis notebook | Bishal | Bibash | Nov 23 | - |
+| [W7-02](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/39) | RQ1b seasonality model for Bird reports | Bishal | Milan | Nov 25 | W6-01 |
+| [W7-03](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/40) | RQ2 accident-status classification | Milan | Bishal | Nov 25 | W6-01, W6-03 |
+| [W7-04](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/41) | RQ3 monitoring model and rolling evaluation | Bibash | Milan | Nov 25 | W6-01 |
+| [W7-05](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/42) | Four-page Power BI dashboard | Atish | Bibash | Nov 27 | W7-04 for page 3 |
+| [W7-06](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/43) | Report sections: data preparation and RQ3 | Bibash | Bishal | Nov 27 | W6-01, W7-04 |
+| [W7-07](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/44) | Report section: RQ1 patterns and seasonality | Bishal | Atish | Nov 27 | W7-01, W7-02 |
+| [W7-08](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/45) | Report sections: RQ2 and evaluation | Milan | Atish | Nov 27 | W7-03 |
+| [W7-09](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/46) | Report sections: introduction, dashboard and project lifecycle | Atish | Milan | Nov 27 | W7-05 |
+| [W8-01](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/47) | Recommendation memo and conclusion | Milan | Atish | Nov 28 | W7-06 to W7-09 |
+| [W8-02](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/48) | Reproducibility check from a fresh clone | Bibash | Bishal | Nov 28 | Week 7 analyses merged |
+| [W8-03](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/49) | Assemble and edit the final report | Bishal | Milan | Nov 29 | W7-06 to W7-09, W8-01 |
+| [W8-04](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/50) | Final presentation slides | Atish | Bishal | Nov 29 | W7-05, W8-03 draft |
+| [W8-05](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/51) | Close Sprint 2 and release v1.0 | Bibash | Atish | Nov 30 | All other tasks |
 
-RQ3 moves from Milan's lead area to Bibash so that one person does not carry both models; Milan reviews it. Issue numbers are added to this table once the issues exist.
+RQ3 moves from Milan's lead area to Bibash so that one person does not carry both models; Milan reviews it. Each ID links to its GitHub issue (#33 to #51, created on November 19).
 
 ## Report structure
 
