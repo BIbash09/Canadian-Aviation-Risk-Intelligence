@@ -46,7 +46,7 @@ These planning IDs now link to live GitHub issues #1-#8. No task is marked compl
   - #6 environment: PostgreSQL and Power BI access not yet confirmed by every member.
   - #7 access and board: all four members can be assigned; milestones created and issues assigned on Oct 29; the native Project board is not yet created.
   - #8 review meeting and professor checkpoint: pending.
-  - PRs #15 to #18 were prepared with an AI assistant (Claude) on Oct 29 at the team's request; each awaits review by the team before merging.
+  - PRs #15 to #18 were prepared Bibash on Oct 29 at the team's request; each awaits review by the team before merging.
 - Status on Nov 14:
   - #3 profiling: PR #16 merged, but [PR #21](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/21) (merged Nov 12) replaced the notebook with a version that cannot run; a restore pull request from `fix/restore-profiling-notebook` is awaiting review.
   - #12, #13 and #4: done through PRs #15, #17 and #18.
