@@ -1,0 +1,533 @@
+{
+  "repository": "BIbash09/Canadian-Aviation-Risk-Intelligence",
+  "sprint": "Sprint 2, November 19-30, 2026 (agile/sprint_02/plan.md)",
+  "people": {
+    "Bibash": "BIbash09",
+    "Bishal": "bishaldahal171-lab",
+    "Milan": "Milan2170",
+    "Atish": "Atish997"
+  },
+  "milestones": [
+    {
+      "title": "Week 6 (Nov 16–22)",
+      "due": "2026-11-22",
+      "description": "Sprint 2: modelling tables, RQ2 context labels, documents that match the fixed dataset, shared environment."
+    },
+    {
+      "title": "Week 7 (Nov 23–27)",
+      "due": "2026-11-27",
+      "description": "Sprint 2: RQ1-RQ3 analyses, Power BI dashboard and report section drafts."
+    },
+    {
+      "title": "Week 8 (Nov 28–30)",
+      "due": "2026-11-30",
+      "description": "Sprint 2: final report, slides, recommendation memo, reproducibility check and release v1.0."
+    }
+  ],
+  "labels": [
+    {
+      "name": "data",
+      "color": "0E8A16",
+      "description": "Data preparation, SQL and validation"
+    },
+    {
+      "name": "analysis",
+      "color": "1D76DB",
+      "description": "Analysis notebooks and models"
+    },
+    {
+      "name": "dashboard",
+      "color": "FBCA04",
+      "description": "Power BI dashboard"
+    },
+    {
+      "name": "report",
+      "color": "5319E7",
+      "description": "Final report, slides and memo"
+    }
+  ],
+  "existing_issues": [
+    {
+      "number": 6,
+      "milestone": "Week 6 (Nov 16–22)",
+      "note": "Merge the lockfile (PR #29) and confirm Power BI access; owner Atish, reviewer Bibash, due Nov 20"
+    }
+  ],
+  "issues": [
+    {
+      "id": "W6-01",
+      "title": "Build the RQ2 and RQ3 modelling tables",
+      "owner": "Bibash",
+      "reviewer": "Milan",
+      "milestone": "Week 6 (Nov 16–22)",
+      "due": "2026-11-21",
+      "labels": [
+        "data"
+      ],
+      "covers": "RQ2, RQ3 · feedback F3, F4",
+      "depends_on": "W6-03 for the RQ2 context labels; the RQ3 panel can be merged first",
+      "purpose": "RQ2 and RQ3 each need one modelling table, built in SQL so that the notebooks and the dashboard use the same rows. `sql/03_analytics.sql` keeps only months with reports, but the decision of 2026-11-14 counts a month with no reports as 0 from each pair's first report.",
+      "deliverable": [
+        "`sql/05_rq3_panel.sql` building `analytics.rq3_panel`: monthly reports per aerodrome × category for reports in Canada at a recorded aerodrome, 2001–2025, with zero months from each pair's first report.",
+        "`sql/06_rq2_reports.sql` building `analytics.rq2_reports`: one row per report with exactly one aircraft, in Canada, 2001–2025, with `is_accident`, the frozen predictors (each with an explicit missing level), the agreed context labels and a `split` column (train, validation, test).",
+        "`docs/sql_integration.md` describing both tables, the run order and their checks."
+      ],
+      "acceptance": [
+        "The panel's report total equals the category labels in scope, and no series has a gap before December 2025.",
+        "Each report appears once in `analytics.rq2_reports`, and no excluded field (damage, fatalities, injuries, TSB class or number, outcome-describing labels) is in it.",
+        "Reports and accidents per split, after the Canada filter, are recorded in freeze item 4 of `docs/evaluation_plan.md`.",
+        "The number of eligible RQ3 pairs at 12, 36 and 60 reports in 2001–2018 is recorded in freeze item 2.",
+        "Both scripts run with `psql -v ON_ERROR_STOP=1` after `sql/01` to `sql/04` on a fresh database.",
+        "Milan has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W6-02",
+      "title": "Update the scope documents to the fixed dataset",
+      "owner": "Bibash",
+      "reviewer": "Atish",
+      "milestone": "Week 6 (Nov 16–22)",
+      "due": "2026-11-20",
+      "labels": [
+        "documentation"
+      ],
+      "covers": "RQ1b · feedback F1",
+      "depends_on": "none",
+      "purpose": "On 2026-11-15 the team decided to use only the five CADORS files registered on 2026-10-15, with no aircraft-movement data (decision log). Several documents still plan movement denominators, exposure terms or Statistics Canada tables, so the repository contradicts itself.",
+      "deliverable": [
+        "Edits to `README.md` (sources), `docs/project_scope.md`, `docs/research_question_feasibility.md`, `docs/feedback_response.md`, `docs/evaluation_plan.md`, `docs/data_quality_initial.md`, `agile/risk_register.md`, `data/README.md` and `docs/setup_status.md`."
+      ],
+      "acceptance": [
+        "No document except `agile/decision_log.md` plans to use movement data or Table 23-10-0303-01, and each changed line cites the decision of 2026-11-15.",
+        "RQ1b is described as seasonality net of airport differences.",
+        "Data-quality items decided on 2026-11-14 or 2026-11-15 are marked closed with the decision date.",
+        "Atish has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W6-03",
+      "title": "Agree the RQ2 context labels and complete the freeze record",
+      "owner": "Milan",
+      "reviewer": "Bishal",
+      "milestone": "Week 6 (Nov 16–22)",
+      "due": "2026-11-20",
+      "labels": [
+        "documentation"
+      ],
+      "covers": "RQ2 · feedback F2, F6",
+      "depends_on": "none",
+      "purpose": "Freeze item 5 in `docs/evaluation_plan.md` still reads \"to be agreed by the team before the freeze is merged\" for the context category labels. `sql/06` and the RQ2 model cannot be finished until this list is fixed.",
+      "deliverable": [
+        "Freeze item 5 completed in `docs/evaluation_plan.md`, and its first line updated to say that the RQ2 and RQ3 choices are frozen.",
+        "A decision row in `agile/decision_log.md`."
+      ],
+      "acceptance": [
+        "Each listed label describes a condition at or before the start of the occurrence, with its report count and accident share (single-aircraft reports in Canada, 2001–2025).",
+        "Labels left out are named with the reason: outcome-describing, too rare or ambiguous.",
+        "The decision row gives the date, the basis and who decided.",
+        "Bibash has the final list for `sql/06`.",
+        "Bishal has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W6-04",
+      "title": "Fix the validation false alarms (F-09)",
+      "owner": "Bishal",
+      "reviewer": "Bibash",
+      "milestone": "Week 6 (Nov 16–22)",
+      "due": "2026-11-20",
+      "labels": [
+        "data"
+      ],
+      "covers": "data validation · feedback F4",
+      "depends_on": "none",
+      "purpose": "`docs/validation_results.md` reports 432,533 aircraft events with no matching aircraft and 809 repeated keys. Both are false alarms: `scripts/validate_cadors.py` compares `aircraftnumber` as text, so `521473.0` never equals `521473` (finding F-09), and it tests the aircraft-event key with `cadorsnumber` instead of `aircraftnumber`. Its file search is also case-sensitive, so on macOS it can miss files with capital letters in their names. If a file shows DIFFERS, use the registered copy from Bibash, not a new download.",
+      "deliverable": [
+        "`scripts/validate_cadors.py` comparing IDs as whole numbers, testing the documented keys and matching file names in any letter case.",
+        "`docs/validation_results.md` rerun on the registered snapshot."
+      ],
+      "acceptance": [
+        "Five MATCH lines against `data/source_manifest.csv`.",
+        "0 unmatched aircraft-event rows in section 6 and 0 repeats on the documented-keys line.",
+        "Finding F-09 in `docs/data_quality_initial.md` points to the fixed script.",
+        "Bibash has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W6-05",
+      "title": "Update the status documents",
+      "owner": "Atish",
+      "reviewer": "Milan",
+      "milestone": "Week 6 (Nov 16–22)",
+      "due": "2026-11-22",
+      "labels": [
+        "documentation"
+      ],
+      "covers": "analytics lifecycle · feedback F5",
+      "depends_on": "W6-02 (both change `README.md`)",
+      "purpose": "The README status table dates from November 15, `docs/rubric_checklist.md` still shows the initial scaffold, and the Sprint 1 exit checklist is unticked. These records are the evidence for the analytics-lifecycle criterion.",
+      "deliverable": [
+        "`README.md`: status table as of the merge date, a timeline row showing the November 30 finish, and a link to `agile/sprint_02/plan.md` under Start here.",
+        "`docs/rubric_checklist.md`: current evidence and the remaining gap for each criterion.",
+        "`agile/sprint_01/plan.md`: exit checklist and Reviewer feedback."
+      ],
+      "acceptance": [
+        "Each README status row links its issue or pull request.",
+        "Each ticked Sprint 1 box has its evidence in brackets, for example (#7, Nov 16); boxes without evidence stay unticked.",
+        "Reviewer feedback records what reviewers actually said on Nov 14, or \"none recorded\".",
+        "Each rubric row names its evidence and the gap that remains.",
+        "Milan has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W7-01",
+      "title": "RQ1a exploratory analysis notebook",
+      "owner": "Bishal",
+      "reviewer": "Bibash",
+      "milestone": "Week 7 (Nov 23–27)",
+      "due": "2026-11-23",
+      "labels": [
+        "analysis"
+      ],
+      "covers": "RQ1a · feedback F1, F5",
+      "depends_on": "none",
+      "purpose": "RQ1a asks how reports vary by time, place and category. There is no EDA notebook yet: PR #24 added the validation script.",
+      "deliverable": [
+        "`notebooks/02_eda_rq1a.ipynb`, reading `analytics.occurrence` and `core.occurrence_category`.",
+        "Figures `reports/figures/rq1a_*.png` and aggregate tables `reports/tables/rq1a_*.csv`."
+      ],
+      "acceptance": [
+        "Reports per year for 1993–2025 with 2026 marked partial, reports per month, and the month-of-year profile.",
+        "Reports by Transport Canada region, by category (top 15) and for the 15 busiest aerodromes, as counts only.",
+        "Accident share per year.",
+        "Category co-occurrence: pairs with at least 100 reports and lift above 1, with support and lift.",
+        "Totals match `sql/04_reconciliation.sql`: 407,168 reports, and 23,383 in 2025.",
+        "Restart and run all completes, and no aircraft registration, flight number, operator or owner value is displayed.",
+        "Bibash has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W7-02",
+      "title": "RQ1b seasonality model for Bird reports",
+      "owner": "Bishal",
+      "reviewer": "Milan",
+      "milestone": "Week 7 (Nov 23–27)",
+      "due": "2026-11-25",
+      "labels": [
+        "analysis"
+      ],
+      "covers": "RQ1b · feedback F1",
+      "depends_on": "W6-01",
+      "purpose": "RQ1b asks whether seasonality remains after accounting for airport differences. The series is the category \"Bird\" (decision of 2026-11-14), taken from the RQ3 panel.",
+      "deliverable": [
+        "`notebooks/03_rq1b_seasonality.ipynb`.",
+        "`reports/tables/rq1b_month_effects.csv` and figures `reports/figures/rq1b_*.png`."
+      ],
+      "acceptance": [
+        "Data: the Bird rows of `analytics.rq3_panel` (reports in Canada at a recorded aerodrome, 2001–2025).",
+        "Poisson model with month-of-year, aerodrome and year terms; overdispersion checked with the Pearson statistic, and negative binomial used only if needed.",
+        "Month effects shown as ratios of expected reports against January with 95% intervals, plus a likelihood-ratio test of the month terms.",
+        "A residual check and two sensitivity runs: without 2020, and the national monthly series without aerodrome terms.",
+        "The interpretation covers reported counts only, with no causal or risk claim.",
+        "Milan has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W7-03",
+      "title": "RQ2 accident-status classification",
+      "owner": "Milan",
+      "reviewer": "Bishal",
+      "milestone": "Week 7 (Nov 23–27)",
+      "due": "2026-11-25",
+      "labels": [
+        "analysis"
+      ],
+      "covers": "RQ2a, RQ2b · feedback F2, F6",
+      "depends_on": "W6-01, W6-03",
+      "purpose": "RQ2 asks which pre-occurrence characteristics are associated with recorded accident status (RQ2a) and how well they classify later reports (RQ2b). Every choice is frozen in `docs/evaluation_plan.md` (PR #30).",
+      "deliverable": [
+        "`notebooks/04_rq2_classification.ipynb`.",
+        "`reports/tables/rq2_odds_ratios.csv` and `reports/tables/rq2_test_metrics.csv`.",
+        "`reports/figures/rq2_pr_curve.png` and `reports/figures/rq2_calibration.png`."
+      ],
+      "acceptance": [
+        "Uses `analytics.rq2_reports` and the frozen splits; any preprocessing is fitted on the training years only.",
+        "Dummy baseline and logistic regression, with odds ratios and 95% intervals for RQ2a; grouped levels or Firth correction if separation occurs.",
+        "The threshold that maximises F1 is chosen on 2019–2021, then the test years are scored once: PR-AUC, precision, recall, F1, confusion matrix and calibration.",
+        "Sensitivity: the threshold rechosen with 2020 left out.",
+        "The date the test years were scored is recorded in `agile/decision_log.md`.",
+        "Results are described as association and retrospective classification, never as causes.",
+        "Bishal has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W7-04",
+      "title": "RQ3 monitoring model and rolling evaluation",
+      "owner": "Bibash",
+      "reviewer": "Milan",
+      "milestone": "Week 7 (Nov 23–27)",
+      "due": "2026-11-25",
+      "labels": [
+        "analysis"
+      ],
+      "covers": "RQ3a, RQ3b · feedback F3, F6",
+      "depends_on": "W6-01",
+      "purpose": "RQ3 asks which airport-category months are unusually high, and how stable and manageable the flags are. Every choice is frozen in `docs/evaluation_plan.md` (PR #30).",
+      "deliverable": [
+        "`notebooks/05_rq3_monitoring.ipynb`.",
+        "Table `analytics.rq3_flags` in PostgreSQL for the dashboard: observed reports, expected reports, upper limit and flag per aerodrome, category and month.",
+        "`reports/tables/rq3_alert_summary.csv` and figures `reports/figures/rq3_*.png`."
+      ],
+      "acceptance": [
+        "Eligible series have at least 12 reports in 2001–2018; the benchmark is the mean of the same calendar month in the previous three years.",
+        "Poisson with month-of-year effects and a trend; negative binomial only if overdispersion in the training months calls for it.",
+        "A month is flagged above the upper prediction limit; 95% or 99% is chosen on 2019–2021, and 2022–2025 is scored once.",
+        "Rolling yearly evaluation, never shuffled, reporting interval coverage, alerts per month, persistence and sparse-series effects, with a sensitivity run leaving 2020 out.",
+        "A reviewed sample of 20 flags with a plausibility note each; no false-positive rate is claimed.",
+        "Flags read \"warrants review\", and the frozen-snapshot limitation is stated.",
+        "Milan has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W7-05",
+      "title": "Four-page Power BI dashboard",
+      "owner": "Atish",
+      "reviewer": "Bibash",
+      "milestone": "Week 7 (Nov 23–27)",
+      "due": "2026-11-27",
+      "labels": [
+        "dashboard"
+      ],
+      "covers": "RQ1a, RQ1b, RQ3 · feedback F1, F5",
+      "depends_on": "W7-04 for page 3",
+      "purpose": "Build the four pages specified in `docs/dashboard_wireframe.md` (issue #14), so the results can be explored and shown in the presentation.",
+      "deliverable": [
+        "The Power BI file, shared in the team folder (`.pbix` files stay out of Git).",
+        "`powerbi/README.md`: connection, measures and the reconciliation table.",
+        "Screenshots `powerbi/screenshots/page1_overview.png` to `powerbi/screenshots/page4_data_quality.png`."
+      ],
+      "acceptance": [
+        "Pages 1, 2 and 4 as specified; page 3 reads `analytics.rq3_flags` from W7-04.",
+        "Every measure counts distinct reports, and the card totals match SQL (407,168 reports; 23,383 in 2025) in the reconciliation table.",
+        "Each page shows the snapshot date and says that counts reflect reporting volume, not risk; no airport, aircraft or operator is called unsafe.",
+        "Bibash has reviewed the screenshots and the reconciliation."
+      ]
+    },
+    {
+      "id": "W7-06",
+      "title": "Report sections: data preparation and RQ3",
+      "owner": "Bibash",
+      "reviewer": "Bishal",
+      "milestone": "Week 7 (Nov 23–27)",
+      "due": "2026-11-27",
+      "labels": [
+        "report"
+      ],
+      "covers": "rubric: data collection and preparation; analytical methods; interpretation",
+      "depends_on": "W6-01, W7-04",
+      "purpose": "Draft the data section and the RQ3 section from merged evidence, for assembly in W8-03.",
+      "deliverable": [
+        "`reports/sections/02_data_preparation.md`.",
+        "`reports/sections/05_rq3_monitoring.md`."
+      ],
+      "acceptance": [
+        "Data: source and licence, snapshot and checksums, profiling findings, integration and keys, validation, and exclusions with their counts.",
+        "RQ3: the method and why it fits, the evaluation results, and the limitations.",
+        "Every number matches a merged notebook or table; figures and tables are numbered and referred to in the text.",
+        "Bishal has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W7-07",
+      "title": "Report section: RQ1 patterns and seasonality",
+      "owner": "Bishal",
+      "reviewer": "Atish",
+      "milestone": "Week 7 (Nov 23–27)",
+      "due": "2026-11-27",
+      "labels": [
+        "report"
+      ],
+      "covers": "RQ1 · rubric: analytical methods; interpretation",
+      "depends_on": "W7-01, W7-02",
+      "purpose": "Draft the RQ1a and RQ1b section from merged evidence, for assembly in W8-03.",
+      "deliverable": [
+        "`reports/sections/03_rq1_patterns_and_seasonality.md`."
+      ],
+      "acceptance": [
+        "The methods and why they fit: EDA, category co-occurrence and the seasonal count model.",
+        "Results with numbers from `reports/tables/` and the key figures.",
+        "The interpretation is about reported counts, with uncertainty and limitations.",
+        "Every number matches a merged notebook or table; figures and tables are numbered and referred to in the text.",
+        "Atish has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W7-08",
+      "title": "Report sections: RQ2 and evaluation",
+      "owner": "Milan",
+      "reviewer": "Atish",
+      "milestone": "Week 7 (Nov 23–27)",
+      "due": "2026-11-27",
+      "labels": [
+        "report"
+      ],
+      "covers": "RQ2 · rubric: analytical methods; interpretation",
+      "depends_on": "W7-03",
+      "purpose": "Draft the RQ2 section and the evaluation and limitations section that covers RQ1-RQ3, for assembly in W8-03.",
+      "deliverable": [
+        "`reports/sections/04_rq2_classification.md`.",
+        "`reports/sections/06_evaluation_and_limitations.md`."
+      ],
+      "acceptance": [
+        "RQ2: the target, leakage controls, method and why it fits, and results against the baseline.",
+        "Evaluation: uncertainty and sensitivity for RQ1-RQ3.",
+        "Limitations: preliminary reports, the frozen snapshot, no movement data, and the 2000-2001 reporting change.",
+        "Every number matches a merged notebook or table.",
+        "Atish has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W7-09",
+      "title": "Report sections: introduction, dashboard and project lifecycle",
+      "owner": "Atish",
+      "reviewer": "Milan",
+      "milestone": "Week 7 (Nov 23–27)",
+      "due": "2026-11-27",
+      "labels": [
+        "report"
+      ],
+      "covers": "rubric: problem analysis and context; data visualization and communication; analytics lifecycle",
+      "depends_on": "W7-05",
+      "purpose": "Draft the opening section and the dashboard and lifecycle sections, for assembly in W8-03.",
+      "deliverable": [
+        "`reports/sections/01_introduction.md`.",
+        "`reports/sections/07_dashboard.md`.",
+        "`reports/sections/08_project_lifecycle.md`."
+      ],
+      "acceptance": [
+        "Introduction: the decision supported, intended users, research questions and scope boundaries.",
+        "Dashboard: each page with its screenshot, question and reconciliation.",
+        "Lifecycle: sprints, milestones, issues, pull requests, reviews, decisions and check-ins, with links.",
+        "Milan has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W8-01",
+      "title": "Recommendation memo and conclusion",
+      "owner": "Milan",
+      "reviewer": "Atish",
+      "milestone": "Week 8 (Nov 28–30)",
+      "due": "2026-11-28",
+      "labels": [
+        "report"
+      ],
+      "covers": "rubric: interpretation and insights · feedback F6",
+      "depends_on": "W7-06 to W7-09",
+      "purpose": "Turn the results into recommendations an aviation safety analyst could act on, and write the report's closing section.",
+      "deliverable": [
+        "`reports/recommendation_memo.md`, at most two pages.",
+        "`reports/sections/09_recommendations_and_conclusion.md`."
+      ],
+      "acceptance": [
+        "Each recommendation is tied to a result and states its limitation.",
+        "The memo says who could use the classifier and the review flags, and how.",
+        "No claim about underlying risk or about any named airport, aircraft or operator.",
+        "Atish has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W8-02",
+      "title": "Reproducibility check from a fresh clone",
+      "owner": "Bibash",
+      "reviewer": "Bishal",
+      "milestone": "Week 8 (Nov 28–30)",
+      "due": "2026-11-28",
+      "labels": [
+        "data"
+      ],
+      "covers": "rubric: data collection and preparation; analytics lifecycle",
+      "depends_on": "all Week 7 analyses merged",
+      "purpose": "Show that a teammate can reproduce every result from the repository and the registered snapshot, as the completion criteria in `docs/project_scope.md` require.",
+      "deliverable": [
+        "`docs/reproducibility.md`."
+      ],
+      "acceptance": [
+        "Steps from a fresh clone: environment from `requirements-lock.txt`, snapshot checked against `data/source_manifest.csv`, `scripts/load_staging.py`, `sql/01` to `sql/06`, then notebooks `01` to `05` restarted and run in order.",
+        "Key numbers match the report: report totals, RQ2 test metrics and RQ3 alert counts; any difference is explained.",
+        "Platform and run time are recorded, and Bishal repeats the run on Windows.",
+        "Bishal has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W8-03",
+      "title": "Assemble and edit the final report",
+      "owner": "Bishal",
+      "reviewer": "Milan",
+      "milestone": "Week 8 (Nov 28–30)",
+      "due": "2026-11-29",
+      "labels": [
+        "report"
+      ],
+      "covers": "rubric: professional structure and technical writing",
+      "depends_on": "W7-06 to W7-09, W8-01",
+      "purpose": "Combine the section drafts into one coherent report in APA 7th edition.",
+      "deliverable": [
+        "`reports/final_report.pdf` and its `.docx` source in `reports/`."
+      ],
+      "acceptance": [
+        "Sections 01 to 09 in order, with a title page, abstract, table of contents and APA 7 references; every source is verified.",
+        "Terms are consistent (reports, accident status, warrants review); figures and tables are numbered and referred to in the text.",
+        "Each rubric criterion in `docs/rubric_checklist.md` points to the section that answers it.",
+        "The team has read the draft at the Nov 29 check-in, and Milan has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W8-04",
+      "title": "Final presentation slides",
+      "owner": "Atish",
+      "reviewer": "Bishal",
+      "milestone": "Week 8 (Nov 28–30)",
+      "due": "2026-11-29",
+      "labels": [
+        "report"
+      ],
+      "covers": "rubric: data visualization and communication",
+      "depends_on": "W7-05, the W8-03 draft",
+      "purpose": "Prepare the final presentation from the report.",
+      "deliverable": [
+        "`reports/presentation.pdf` and its `.pptx` source."
+      ],
+      "acceptance": [
+        "About 12 slides: problem, data, one result slide per research question, dashboard, recommendations and limitations.",
+        "Every number matches the report, and each member presents a part.",
+        "Rehearsed at the Nov 29 check-in.",
+        "Bishal has reviewed the pull request."
+      ]
+    },
+    {
+      "id": "W8-05",
+      "title": "Close Sprint 2 and release v1.0",
+      "owner": "Bibash",
+      "reviewer": "Atish",
+      "milestone": "Week 8 (Nov 28–30)",
+      "due": "2026-11-30",
+      "labels": [
+        "documentation"
+      ],
+      "covers": "rubric: analytics lifecycle",
+      "depends_on": "all other Sprint 2 tasks",
+      "purpose": "Record the sprint and leave the repository complete and tidy on November 30.",
+      "deliverable": [
+        "The check-in record in `agile/sprint_02/plan.md`.",
+        "`README.md` final status and reproduction steps, and the final evidence links in `docs/rubric_checklist.md`.",
+        "GitHub release v1.0."
+      ],
+      "acceptance": [
+        "Every Sprint 2 issue is closed by its reviewed pull request, and no pull request is left open.",
+        "Merged task branches are deleted.",
+        "Release v1.0 lists the deliverables and the snapshot date.",
+        "Atish has reviewed the pull request."
+      ]
+    }
+  ]
+}
