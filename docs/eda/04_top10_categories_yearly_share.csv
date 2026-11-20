@@ -1,0 +1,329 @@
+year,category_label,category_reports,year_reports,share_of_year_pct
+1993,Other,777,3083,25.2
+1993,System/component failure or malfunction [non-powerplant],770,3083,24.98
+1993,System/component failure or malfunction [powerplant],599,3083,19.43
+1993,ATM/CNS,349,3083,11.32
+1993,Airprox/TCAS alert/loss of separation/(near) midair collisions,189,3083,6.13
+1993,Aerodrome,173,3083,5.61
+1993,Bird,87,3083,2.82
+1993,Undershoot/overshoot,67,3083,2.17
+1993,Medical,32,3083,1.04
+1994,System/component failure or malfunction [non-powerplant],697,2971,23.46
+1994,Other,567,2971,19.08
+1994,System/component failure or malfunction [powerplant],566,2971,19.05
+1994,ATM/CNS,331,2971,11.14
+1994,Airprox/TCAS alert/loss of separation/(near) midair collisions,192,2971,6.46
+1994,Aerodrome,117,2971,3.94
+1994,Bird,101,2971,3.4
+1994,Medical,41,2971,1.38
+1994,Undershoot/overshoot,15,2971,0.5
+1995,System/component failure or malfunction [non-powerplant],737,3037,24.27
+1995,Other,676,3037,22.26
+1995,System/component failure or malfunction [powerplant],611,3037,20.12
+1995,ATM/CNS,301,3037,9.91
+1995,Airprox/TCAS alert/loss of separation/(near) midair collisions,233,3037,7.67
+1995,Bird,95,3037,3.13
+1995,Aerodrome,82,3037,2.7
+1995,Medical,57,3037,1.88
+1995,Undershoot/overshoot,12,3037,0.4
+1995,Navigation Errors,2,3037,0.07
+1996,System/component failure or malfunction [non-powerplant],721,3123,23.09
+1996,Other,656,3123,21.01
+1996,System/component failure or malfunction [powerplant],568,3123,18.19
+1996,ATM/CNS,367,3123,11.75
+1996,Airprox/TCAS alert/loss of separation/(near) midair collisions,237,3123,7.59
+1996,Aerodrome,127,3123,4.07
+1996,Bird,116,3123,3.71
+1996,Medical,81,3123,2.59
+1996,Undershoot/overshoot,7,3123,0.22
+1996,Navigation Errors,2,3123,0.06
+1997,System/component failure or malfunction [non-powerplant],887,3561,24.91
+1997,Other,796,3561,22.35
+1997,System/component failure or malfunction [powerplant],544,3561,15.28
+1997,Airprox/TCAS alert/loss of separation/(near) midair collisions,429,3561,12.05
+1997,ATM/CNS,402,3561,11.29
+1997,Aerodrome,164,3561,4.61
+1997,Bird,156,3561,4.38
+1997,Medical,110,3561,3.09
+1997,Undershoot/overshoot,6,3561,0.17
+1997,Navigation Errors,2,3561,0.06
+1998,Other,1342,4051,33.13
+1998,System/component failure or malfunction [non-powerplant],1013,4051,25.01
+1998,System/component failure or malfunction [powerplant],629,4051,15.53
+1998,Airprox/TCAS alert/loss of separation/(near) midair collisions,414,4051,10.22
+1998,ATM/CNS,379,4051,9.36
+1998,Bird,201,4051,4.96
+1998,Aerodrome,181,4051,4.47
+1998,Medical,146,4051,3.6
+1998,Undershoot/overshoot,17,4051,0.42
+1998,Navigation Errors,2,4051,0.05
+1999,Other,1711,4412,38.78
+1999,System/component failure or malfunction [non-powerplant],960,4412,21.76
+1999,System/component failure or malfunction [powerplant],627,4412,14.21
+1999,Airprox/TCAS alert/loss of separation/(near) midair collisions,564,4412,12.78
+1999,ATM/CNS,380,4412,8.61
+1999,Bird,220,4412,4.99
+1999,Aerodrome,208,4412,4.71
+1999,Medical,173,4412,3.92
+1999,Undershoot/overshoot,17,4412,0.39
+1999,Navigation Errors,1,4412,0.02
+2000,Other,2228,4927,45.22
+2000,System/component failure or malfunction [non-powerplant],1058,4927,21.47
+2000,Airprox/TCAS alert/loss of separation/(near) midair collisions,644,4927,13.07
+2000,System/component failure or malfunction [powerplant],630,4927,12.79
+2000,ATM/CNS,469,4927,9.52
+2000,Bird,237,4927,4.81
+2000,Aerodrome,222,4927,4.51
+2000,Medical,220,4927,4.47
+2000,Undershoot/overshoot,40,4927,0.81
+2000,Navigation Errors,8,4927,0.16
+2001,Other,3116,6125,50.87
+2001,System/component failure or malfunction [non-powerplant],1261,6125,20.59
+2001,ATM/CNS,1008,6125,16.46
+2001,Airprox/TCAS alert/loss of separation/(near) midair collisions,791,6125,12.91
+2001,System/component failure or malfunction [powerplant],691,6125,11.28
+2001,Aerodrome,453,6125,7.4
+2001,Bird,399,6125,6.51
+2001,Medical,259,6125,4.23
+2001,Undershoot/overshoot,250,6125,4.08
+2001,Navigation Errors,61,6125,1.0
+2002,Other,3529,7180,49.15
+2002,System/component failure or malfunction [non-powerplant],1334,7180,18.58
+2002,ATM/CNS,1286,7180,17.91
+2002,Airprox/TCAS alert/loss of separation/(near) midair collisions,814,7180,11.34
+2002,System/component failure or malfunction [powerplant],720,7180,10.03
+2002,Aerodrome,569,7180,7.92
+2002,Bird,466,7180,6.49
+2002,Medical,289,7180,4.03
+2002,Undershoot/overshoot,257,7180,3.58
+2002,Navigation Errors,120,7180,1.67
+2003,Other,3530,7155,49.34
+2003,System/component failure or malfunction [non-powerplant],1442,7155,20.15
+2003,ATM/CNS,1243,7155,17.37
+2003,System/component failure or malfunction [powerplant],687,7155,9.6
+2003,Airprox/TCAS alert/loss of separation/(near) midair collisions,684,7155,9.56
+2003,Aerodrome,631,7155,8.82
+2003,Bird,530,7155,7.41
+2003,Undershoot/overshoot,314,7155,4.39
+2003,Medical,278,7155,3.89
+2003,Navigation Errors,82,7155,1.15
+2004,Other,5036,9853,51.11
+2004,ATM/CNS,2391,9853,24.27
+2004,System/component failure or malfunction [non-powerplant],1652,9853,16.77
+2004,Airprox/TCAS alert/loss of separation/(near) midair collisions,983,9853,9.98
+2004,Aerodrome,966,9853,9.8
+2004,System/component failure or malfunction [powerplant],705,9853,7.16
+2004,Bird,678,9853,6.88
+2004,Medical,346,9853,3.51
+2004,Undershoot/overshoot,335,9853,3.4
+2004,Navigation Errors,199,9853,2.02
+2005,Other,5178,10840,47.77
+2005,ATM/CNS,3110,10840,28.69
+2005,System/component failure or malfunction [non-powerplant],1652,10840,15.24
+2005,Airprox/TCAS alert/loss of separation/(near) midair collisions,1170,10840,10.79
+2005,Aerodrome,1023,10840,9.44
+2005,System/component failure or malfunction [powerplant],740,10840,6.83
+2005,Bird,653,10840,6.02
+2005,Medical,415,10840,3.83
+2005,Undershoot/overshoot,396,10840,3.65
+2005,Navigation Errors,216,10840,1.99
+2006,Other,5711,11837,48.25
+2006,ATM/CNS,3031,11837,25.61
+2006,System/component failure or malfunction [non-powerplant],1884,11837,15.92
+2006,Aerodrome,1229,11837,10.38
+2006,Airprox/TCAS alert/loss of separation/(near) midair collisions,1024,11837,8.65
+2006,Bird,811,11837,6.85
+2006,System/component failure or malfunction [powerplant],749,11837,6.33
+2006,Medical,493,11837,4.16
+2006,Undershoot/overshoot,492,11837,4.16
+2006,Navigation Errors,269,11837,2.27
+2007,Other,6378,13234,48.19
+2007,ATM/CNS,3891,13234,29.4
+2007,System/component failure or malfunction [non-powerplant],2150,13234,16.25
+2007,Aerodrome,1182,13234,8.93
+2007,Airprox/TCAS alert/loss of separation/(near) midair collisions,1134,13234,8.57
+2007,Undershoot/overshoot,834,13234,6.3
+2007,Bird,793,13234,5.99
+2007,System/component failure or malfunction [powerplant],729,13234,5.51
+2007,Medical,516,13234,3.9
+2007,Navigation Errors,390,13234,2.95
+2008,Other,6783,14564,46.57
+2008,ATM/CNS,4393,14564,30.16
+2008,System/component failure or malfunction [non-powerplant],2439,14564,16.75
+2008,Aerodrome,1294,14564,8.88
+2008,Airprox/TCAS alert/loss of separation/(near) midair collisions,1243,14564,8.53
+2008,Undershoot/overshoot,1126,14564,7.73
+2008,Bird,782,14564,5.37
+2008,System/component failure or malfunction [powerplant],737,14564,5.06
+2008,Medical,567,14564,3.89
+2008,Navigation Errors,422,14564,2.9
+2009,Other,5840,12351,47.28
+2009,ATM/CNS,3865,12351,31.29
+2009,System/component failure or malfunction [non-powerplant],1923,12351,15.57
+2009,Aerodrome,1156,12351,9.36
+2009,Airprox/TCAS alert/loss of separation/(near) midair collisions,1131,12351,9.16
+2009,Undershoot/overshoot,996,12351,8.06
+2009,Bird,746,12351,6.04
+2009,System/component failure or malfunction [powerplant],647,12351,5.24
+2009,Medical,514,12351,4.16
+2009,Navigation Errors,355,12351,2.87
+2010,Other,5637,13851,40.7
+2010,ATM/CNS,4124,13851,29.77
+2010,System/component failure or malfunction [non-powerplant],1858,13851,13.41
+2010,Aerodrome,1370,13851,9.89
+2010,Undershoot/overshoot,1358,13851,9.8
+2010,Airprox/TCAS alert/loss of separation/(near) midair collisions,1074,13851,7.75
+2010,Bird,961,13851,6.94
+2010,System/component failure or malfunction [powerplant],638,13851,4.61
+2010,Medical,503,13851,3.63
+2010,Navigation Errors,475,13851,3.43
+2011,Other,4927,14736,33.44
+2011,ATM/CNS,4309,14736,29.24
+2011,System/component failure or malfunction [non-powerplant],2210,14736,15.0
+2011,Undershoot/overshoot,1598,14736,10.84
+2011,Aerodrome,1502,14736,10.19
+2011,Bird,1008,14736,6.84
+2011,Airprox/TCAS alert/loss of separation/(near) midair collisions,974,14736,6.61
+2011,Navigation Errors,658,14736,4.47
+2011,System/component failure or malfunction [powerplant],599,14736,4.06
+2011,Medical,519,14736,3.52
+2012,Other,5031,15402,32.66
+2012,ATM/CNS,4499,15402,29.21
+2012,System/component failure or malfunction [non-powerplant],2083,15402,13.52
+2012,Undershoot/overshoot,1669,15402,10.84
+2012,Aerodrome,1436,15402,9.32
+2012,Bird,1136,15402,7.38
+2012,Airprox/TCAS alert/loss of separation/(near) midair collisions,985,15402,6.4
+2012,Navigation Errors,666,15402,4.32
+2012,System/component failure or malfunction [powerplant],567,15402,3.68
+2012,Medical,504,15402,3.27
+2013,Other,4560,15331,29.74
+2013,ATM/CNS,3385,15331,22.08
+2013,System/component failure or malfunction [non-powerplant],2221,15331,14.49
+2013,Aerodrome,1902,15331,12.41
+2013,Undershoot/overshoot,1765,15331,11.51
+2013,Bird,1092,15331,7.12
+2013,Navigation Errors,919,15331,5.99
+2013,Airprox/TCAS alert/loss of separation/(near) midair collisions,659,15331,4.3
+2013,System/component failure or malfunction [powerplant],534,15331,3.48
+2013,Medical,529,15331,3.45
+2014,Other,4357,14256,30.56
+2014,ATM/CNS,2616,14256,18.35
+2014,System/component failure or malfunction [non-powerplant],2094,14256,14.69
+2014,Undershoot/overshoot,1769,14256,12.41
+2014,Aerodrome,1705,14256,11.96
+2014,Bird,1036,14256,7.27
+2014,Navigation Errors,1035,14256,7.26
+2014,System/component failure or malfunction [powerplant],561,14256,3.94
+2014,Medical,508,14256,3.56
+2014,Airprox/TCAS alert/loss of separation/(near) midair collisions,467,14256,3.28
+2015,Other,5098,14791,34.47
+2015,ATM/CNS,2334,14791,15.78
+2015,System/component failure or malfunction [non-powerplant],1997,14791,13.5
+2015,Undershoot/overshoot,1674,14791,11.32
+2015,Aerodrome,1632,14791,11.03
+2015,Navigation Errors,1132,14791,7.65
+2015,Bird,1000,14791,6.76
+2015,Medical,486,14791,3.29
+2015,Airprox/TCAS alert/loss of separation/(near) midair collisions,475,14791,3.21
+2015,System/component failure or malfunction [powerplant],471,14791,3.18
+2016,Other,4940,14868,33.23
+2016,ATM/CNS,2897,14868,19.48
+2016,Undershoot/overshoot,1920,14868,12.91
+2016,System/component failure or malfunction [non-powerplant],1772,14868,11.92
+2016,Aerodrome,1467,14868,9.87
+2016,Navigation Errors,1238,14868,8.33
+2016,Bird,1047,14868,7.04
+2016,Airprox/TCAS alert/loss of separation/(near) midair collisions,655,14868,4.41
+2016,Medical,532,14868,3.58
+2016,System/component failure or malfunction [powerplant],489,14868,3.29
+2017,Other,5153,17477,29.48
+2017,ATM/CNS,4197,17477,24.01
+2017,Undershoot/overshoot,2139,17477,12.24
+2017,System/component failure or malfunction [non-powerplant],1970,17477,11.27
+2017,Navigation Errors,1799,17477,10.29
+2017,Aerodrome,1797,17477,10.28
+2017,Bird,1016,17477,5.81
+2017,Airprox/TCAS alert/loss of separation/(near) midair collisions,619,17477,3.54
+2017,Medical,597,17477,3.42
+2017,System/component failure or malfunction [powerplant],439,17477,2.51
+2018,Other,5471,17775,30.78
+2018,ATM/CNS,3984,17775,22.41
+2018,Undershoot/overshoot,2323,17775,13.07
+2018,System/component failure or malfunction [non-powerplant],2104,17775,11.84
+2018,Navigation Errors,1951,17775,10.98
+2018,Aerodrome,1812,17775,10.19
+2018,Bird,947,17775,5.33
+2018,Airprox/TCAS alert/loss of separation/(near) midair collisions,708,17775,3.98
+2018,Medical,694,17775,3.9
+2018,System/component failure or malfunction [powerplant],446,17775,2.51
+2019,Other,5517,19261,28.64
+2019,ATM/CNS,4281,19261,22.23
+2019,Aerodrome,2325,19261,12.07
+2019,Navigation Errors,2325,19261,12.07
+2019,Undershoot/overshoot,2302,19261,11.95
+2019,System/component failure or malfunction [non-powerplant],2133,19261,11.07
+2019,Bird,1079,19261,5.6
+2019,Airprox/TCAS alert/loss of separation/(near) midair collisions,734,19261,3.81
+2019,Medical,629,19261,3.27
+2019,System/component failure or malfunction [powerplant],497,19261,2.58
+2020,ATM/CNS,4442,12683,35.02
+2020,Other,3322,12683,26.19
+2020,System/component failure or malfunction [non-powerplant],1503,12683,11.85
+2020,Aerodrome,1442,12683,11.37
+2020,Navigation Errors,1152,12683,9.08
+2020,Undershoot/overshoot,1039,12683,8.19
+2020,Bird,484,12683,3.82
+2020,System/component failure or malfunction [powerplant],344,12683,2.71
+2020,Airprox/TCAS alert/loss of separation/(near) midair collisions,332,12683,2.62
+2020,Medical,198,12683,1.56
+2021,ATM/CNS,5423,14949,36.28
+2021,Other,3903,14949,26.11
+2021,System/component failure or malfunction [non-powerplant],1689,14949,11.3
+2021,Aerodrome,1630,14949,10.9
+2021,Navigation Errors,1311,14949,8.77
+2021,Undershoot/overshoot,995,14949,6.66
+2021,Bird,635,14949,4.25
+2021,Airprox/TCAS alert/loss of separation/(near) midair collisions,481,14949,3.22
+2021,System/component failure or malfunction [powerplant],439,14949,2.94
+2021,Medical,238,14949,1.59
+2022,ATM/CNS,6425,18702,34.35
+2022,Other,4722,18702,25.25
+2022,Aerodrome,2031,18702,10.86
+2022,System/component failure or malfunction [non-powerplant],1883,18702,10.07
+2022,Undershoot/overshoot,1869,18702,9.99
+2022,Navigation Errors,1501,18702,8.03
+2022,Bird,885,18702,4.73
+2022,Airprox/TCAS alert/loss of separation/(near) midair collisions,591,18702,3.16
+2022,Medical,535,18702,2.86
+2022,System/component failure or malfunction [powerplant],465,18702,2.49
+2023,ATM/CNS,6616,21208,31.2
+2023,Other,5334,21208,25.15
+2023,Undershoot/overshoot,2220,21208,10.47
+2023,System/component failure or malfunction [non-powerplant],2207,21208,10.41
+2023,Aerodrome,2186,21208,10.31
+2023,Navigation Errors,1895,21208,8.94
+2023,Bird,998,21208,4.71
+2023,Medical,822,21208,3.88
+2023,Airprox/TCAS alert/loss of separation/(near) midair collisions,696,21208,3.28
+2023,System/component failure or malfunction [powerplant],469,21208,2.21
+2024,ATM/CNS,7882,23214,33.95
+2024,Other,5951,23214,25.64
+2024,Aerodrome,2392,23214,10.3
+2024,Undershoot/overshoot,2371,23214,10.21
+2024,System/component failure or malfunction [non-powerplant],2281,23214,9.83
+2024,Navigation Errors,1870,23214,8.06
+2024,Bird,967,23214,4.17
+2024,Medical,845,23214,3.64
+2024,Airprox/TCAS alert/loss of separation/(near) midair collisions,721,23214,3.11
+2024,System/component failure or malfunction [powerplant],476,23214,2.05
+2025,Other,7581,23383,32.42
+2025,ATM/CNS,7567,23383,32.36
+2025,Aerodrome,2526,23383,10.8
+2025,System/component failure or malfunction [non-powerplant],2413,23383,10.32
+2025,Navigation Errors,1955,23383,8.36
+2025,Undershoot/overshoot,1377,23383,5.89
+2025,Bird,979,23383,4.19
+2025,Airprox/TCAS alert/loss of separation/(near) midair collisions,880,23383,3.76
+2025,Medical,815,23383,3.49
+2025,System/component failure or malfunction [powerplant],427,23383,1.83

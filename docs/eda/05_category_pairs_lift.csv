@@ -1,0 +1,73 @@
+cat_a,cat_b,pair_reports,cat_a_reports,cat_b_reports,lift
+Controlled flight into or toward terrain,Loss of control - inflight,439,2203,1519,51.713
+Evacuation,Fire/smoke (non-impact),229,549,3506,46.898
+Loss of control - ground,Runway excursion,1159,3688,3444,35.97
+Collision with obstacle(s) during take-off or landing whilst airborne.,Ground collision,135,2653,908,22.091
+Abnormal runway contact,Loss of control - ground,657,3749,3688,18.731
+Collision with obstacle(s) during take-off or landing whilst airborne.,Loss of control - inflight,181,2653,1519,17.705
+Abnormal runway contact,Loss of control - inflight,238,3749,1519,16.474
+Collision with obstacle(s) during take-off or landing whilst airborne.,Loss of control - ground,405,2653,3688,16.317
+Abnormal runway contact,Runway excursion,497,3749,3444,15.173
+Controlled flight into or toward terrain,Loss of control - ground,288,2203,3688,13.973
+Ground collision,Loss of control - ground,118,908,3688,13.89
+Collision with obstacle(s) during take-off or landing whilst airborne.,Runway excursion,316,2653,3444,13.633
+Loss of control - inflight,Unknown or undetermined,156,1519,2990,13.539
+Abnormal runway contact,Collision with obstacle(s) during take-off or landing whilst airborne.,274,3749,2653,10.859
+Collision with obstacle(s) during take-off or landing whilst airborne.,Controlled flight into or toward terrain,160,2653,2203,10.791
+Abnormal runway contact,Controlled flight into or toward terrain,209,3749,2203,9.975
+Loss of control - ground,Loss of control - inflight,138,3688,1519,9.71
+Loss of control - inflight,Turbulence encounter,165,1519,5178,8.269
+Undershoot/overshoot,Wind shear or thunderstorm,1576,33569,2828,6.544
+Abnormal runway contact,Unknown or undetermined,145,3749,2990,5.099
+Loss of control - ground,Unknown or undetermined,134,3688,2990,4.79
+Abrupt manoeuvre,Unknown or undetermined,259,10206,2990,3.346
+Aerodrome,Bird,7185,38932,22341,3.256
+Loss of control - ground,Turbulence encounter,152,3688,5178,3.138
+Abrupt manoeuvre,System/component failure or malfunction [powerplant],1533,10206,19040,3.11
+Fire/smoke (non-impact),System/component failure or malfunction [powerplant],507,3506,19040,2.994
+Fuel related,System/component failure or malfunction [powerplant],644,4672,19040,2.854
+Controlled flight into or toward terrain,System/component failure or malfunction [powerplant],286,2203,19040,2.688
+Aerodrome,Evacuation,144,38932,549,2.656
+Evacuation,System/component failure or malfunction [non-powerplant],203,549,54998,2.65
+Airprox/TCAS alert/loss of separation/(near) midair collisions,"Runway incursion - vehicle, aircraft or person",909,22927,6586,2.373
+Abrupt manoeuvre,Runway incursion - animal,167,10206,2732,2.361
+Aerodrome,Runway excursion,798,38932,3444,2.346
+Collision with obstacle(s) during take-off or landing whilst airborne.,System/component failure or malfunction [powerplant],293,2653,19040,2.286
+Undershoot/overshoot,Wildlife,484,33569,2668,2.13
+Abrupt manoeuvre,Wildlife,147,10206,2668,2.128
+Abrupt manoeuvre,System/component failure or malfunction [non-powerplant],2879,10206,54998,2.022
+Icing,Other,465,695,135358,1.948
+Navigation Errors,Runway Incursion,702,24013,6006,1.919
+Fire/smoke (non-impact),Other,2302,3506,135358,1.912
+Abnormal runway contact,Aerodrome,689,3749,38932,1.861
+Abnormal runway contact,System/component failure or malfunction [powerplant],337,3749,19040,1.861
+Airprox/TCAS alert/loss of separation/(near) midair collisions,Navigation Errors,2595,22927,24013,1.858
+Aerodrome,Wind shear or thunderstorm,497,38932,2828,1.779
+Fire/smoke (non-impact),System/component failure or malfunction [non-powerplant],868,3506,54998,1.774
+Fuel related,Other,2791,4672,135358,1.74
+Turbulence encounter,Undershoot/overshoot,759,5178,33569,1.721
+Fuel related,Medical,275,4672,13491,1.72
+Runway Incursion,Undershoot/overshoot,855,6006,33569,1.672
+System/component failure or malfunction [powerplant],Unknown or undetermined,236,19040,2990,1.634
+Other,System/component failure or malfunction [powerplant],10616,135358,19040,1.624
+Abnormal runway contact,System/component failure or malfunction [non-powerplant],849,3749,54998,1.623
+Evacuation,Other,303,549,135358,1.607
+Aerodrome,Loss of control - ground,565,38932,3688,1.551
+Icing,System/component failure or malfunction [non-powerplant],150,695,54998,1.547
+Loss of control - inflight,System/component failure or malfunction [powerplant],110,1519,19040,1.499
+Abrupt manoeuvre,Runway excursion,133,10206,3444,1.492
+Runway incursion - animal,Undershoot/overshoot,342,2732,33569,1.47
+Other,Unknown or undetermined,1501,135358,2990,1.462
+Loss of control - ground,System/component failure or malfunction [powerplant],258,3688,19040,1.448
+Other,"Runway incursion - vehicle, aircraft or person",3138,135358,6586,1.388
+Aerodrome,Wildlife,360,38932,2668,1.366
+Aerodrome,Ground collision,120,38932,908,1.338
+Medical,Other,5978,13491,135358,1.29
+Abrupt manoeuvre,Bird,727,10206,22341,1.257
+System/component failure or malfunction [non-powerplant],Undershoot/overshoot,5837,54998,33569,1.246
+Other,System/component failure or malfunction [non-powerplant],22876,135358,54998,1.211
+Runway excursion,System/component failure or malfunction [non-powerplant],578,3444,54998,1.203
+Aerodrome,Runway Incursion,696,38932,6006,1.173
+ATM/CNS,Airprox/TCAS alert/loss of separation/(near) midair collisions,6584,102177,22927,1.108
+Loss of control - ground,System/component failure or malfunction [non-powerplant],565,3688,54998,1.098
+Bird,Wildlife,153,22341,2668,1.012
