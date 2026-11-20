@@ -134,17 +134,27 @@ def identifying_combo(df, key_col):
     return best_combo, best_dups
 
 
+def as_id_text(series):
+    """IDs as text; whole-number decimals such as 521473.0 become 521473 (finding F-09)."""
+    numbers = pd.to_numeric(series, errors="coerce")
+    if numbers.notna().all() and (numbers == numbers.round()).all():
+        return numbers.round().astype("int64").astype(str)
+    return series.astype(str)
+
+
 def aircraft_event_orphans(air_info, air_event, key_col):
     """Aircraft-event rows whose (cadorsnumber, shared column) pair matches no aircraft row."""
     common = [c for c in air_event.columns if c in air_info.columns and norm(c) != norm(key_col)]
     results = []
     for c in common:
-        parent = air_info[[key_col, c]].dropna().astype(str).drop_duplicates()
-        child = air_event[[key_col, c]].dropna().astype(str)
+        parent = air_info[[key_col, c]].dropna()
+        parent = pd.DataFrame({key_col: parent[key_col].astype(str), c: as_id_text(parent[c])}).drop_duplicates()
+        child = air_event[[key_col, c]].dropna()
+        child = pd.DataFrame({key_col: child[key_col].astype(str), c: as_id_text(child[c])})
         merged = child.merge(parent, on=[key_col, c], how="left", indicator=True)
         results.append((int((merged["_merge"] == "left_only").sum()), c))
     results.sort()
-    emit("## 6. Aircraft-event records with no matching aircraft (composite key test)")
+    emit("## 6. Aircraft-event records with no matching aircraft (IDs compared as whole numbers, finding F-09)")
     for orphans, c in results[:5]:
         emit("- via (" + key_col + ", " + c + "): " + f"{orphans:,}" + " unmatched aircraft-event rows")
     return results[0] if results else (None, None)
@@ -188,7 +198,7 @@ def main():
     emit("## 2-5. Table checks")
     tables = {}
     for name, hint in TABLES.items():
-        matches = sorted(raw_dir.glob("*" + hint + "*.csv"))
+        matches = sorted(f for f in raw_dir.glob("*.csv") if hint in f.name.lower())
         if not matches:
             emit("MISSING CSV for " + name)
             continue
@@ -211,10 +221,17 @@ def main():
     emit("## 4-5. Identifying columns and orphans per child table")
     for name, df in children.items():
         combo, residual = identifying_combo(df, key_cols[name])
-        emit("- " + name + ": identifying columns = " + str(combo) + " (residual duplicate rows: " + f"{residual:,}" + ")")
+        emit("- " + name + ": best key starting with cadorsnumber = " + str(combo) + " (residual duplicate rows: " + f"{residual:,}" + ")")
         k = df[key_cols[name]].dropna().astype(str)
         emit("  child rows with no matching occurrence: " + f"{int((~k.isin(occ_keys)).sum()):,}")
 
+    air, aev = tables["aircraft_information"], tables["aircraft_event"]
+    air_id = as_id_text(air[find_col(air, "aircraftnumber")])
+    aev_key = pd.DataFrame({"aircraftnumber": as_id_text(aev[find_col(aev, "aircraftnumber")]),
+                            "event_seq_num": aev[find_col(aev, "event_seq_num")].astype(str)})
+    emit("- documented keys, aircraftnumber as a whole number (finding F-09): aircraft_information "
+         + "aircraftnumber repeats " + f"{int(air_id.duplicated().sum()):,}"
+         + "; aircraft_event (aircraftnumber, event_seq_num) repeats " + f"{int(aev_key.duplicated().sum()):,}")
     aircraft_event_orphans(tables["aircraft_information"], tables["aircraft_event"], key_cols["aircraft_information"])
     merge_test(occ[occ_key], len(occ), children, key_cols)
 
