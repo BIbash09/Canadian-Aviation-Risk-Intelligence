@@ -26,3 +26,13 @@ Local documentation links and issue registry checked. Source-manifest utility ch
 6. Download the official data and begin issue #2. The source manifest remains header-only until actual downloads are registered.
 
 GitHub issue states are authoritative. No analytical tasks, reviews, data downloads or meetings are represented as completed.
+
+## Status on 2026-11-20
+
+1. Teammate usernames and access: confirmed; every member has opened at least one pull request.
+2. Setup pull request: merged (PR #9).
+3. Native GitHub Project: "Group 5 capstone board", created on 2026-11-16 (issue #7).
+4. Peer review: a team convention. Branch rules on this private repository need GitHub Pro or a public repository.
+5. Python lockfile: merged on 2026-11-21 (PR #29, issue #6).
+6. Data: the five CADORS files registered on 2026-10-15 (issue #2) are the project's only dataset.
+7. Sprint 2 (Nov 19-30): plan and issues #33 to #51 (PR #52).
