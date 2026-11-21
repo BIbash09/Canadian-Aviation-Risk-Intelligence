@@ -7,6 +7,7 @@ The registered snapshot is loaded into PostgreSQL in three layers, and every lay
 | `staging` | The five CSV files exactly as published, every column as text (identifying fields included; never exported) | `scripts/load_staging.py` |
 | `core` | Typed tables with primary and foreign keys; English columns only; identifying fields left out | `sql/02_core.sql` |
 | `analytics` | One row per report (`analytics.occurrence`) and the aerodrome × category × month panel (`analytics.airport_category_month`) | `sql/03_analytics.sql` |
+| `analytics` (RQ3) | The aerodrome × category × month panel with zero months: reports in Canada, 2001–2025 (`analytics.rq3_panel`) | `sql/05_rq3_panel.sql` |
 
 ## How to run (about one minute)
 
@@ -30,6 +31,7 @@ The registered snapshot is loaded into PostgreSQL in three layers, and every lay
    psql -d cadors -v ON_ERROR_STOP=1 -f sql/02_core.sql
    psql -d cadors -v ON_ERROR_STOP=1 -f sql/03_analytics.sql
    psql -d cadors -f sql/04_reconciliation.sql
+   psql -d cadors -v ON_ERROR_STOP=1 -f sql/05_rq3_panel.sql
    ```
 5. **If PostgreSQL needs a user name or password** (common on Windows), first verify the login:
    ```powershell
@@ -86,8 +88,8 @@ All scripts can be rerun: each one drops and rebuilds its own tables.
 - **Outcome fields:** `fatalities`, `injuries`, `damage` and `tsb_class` are kept for description and must never be used as RQ2 predictors (issue #4).
 - **Panel:** `analytics.airport_category_month` counts each report once per category label it carries, so totals over categories count some reports more than once. Use `analytics.occurrence` for report totals.
 
-## Decisions still to make (record them in `agile/decision_log.md`)
+## Decisions made on 2026-11-14 (`agile/decision_log.md`)
 
-1. **Months with no reports:** the panel holds only months with at least one report. Decide whether a missing month is an observed zero (for example, for an aerodrome–category pair from its first report onwards) or not observed, before any RQ3 model.
-2. **Study window:** complete years 1993–2025, or 2001–2025 because of the 2000–2001 reporting change (finding F-10). `analytics.occurrence.in_complete_year` marks 1993–2025.
-3. **Study population:** all reports, or reports in Canada only (`in_canada`; 1.43% of reports are outside Canada and the country is empty for 1.04%).
+1. **Months with no reports:** a month with no reports counts as 0 from the aerodrome–category pair's first report. `sql/05_rq3_panel.sql` builds `analytics.rq3_panel` this way and checks that its report total equals the category labels in scope.
+2. **Study window:** describe the complete years 1993–2025; fit models on 2001–2025 because of the 2000–2001 reporting change (finding F-10).
+3. **Study population:** models use reports that occurred in Canada (`in_canada`).
