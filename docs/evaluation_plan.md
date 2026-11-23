@@ -1,6 +1,6 @@
 # Evaluation plan - decisions to freeze after profiling
 
-No split dates, thresholds, source fields or scores have been chosen yet.
+The choices below were proposed from profiling and frozen on 2026-11-20 before any model was fitted; see "Freeze record" at the end.
 
 ## Accident-status analysis
 
@@ -14,7 +14,7 @@ Compare a dummy baseline with logistic regression. Report accident prevalence, p
 
 ## Target and features (issue #4)
 
-**Status:** proposed on 2026-10-29 from the registered snapshot, for Milan to confirm or change. Evidence: `notebooks/01_data_profiling.ipynb` (`docs/profiling/`) and the PostgreSQL tables in `sql/` (issue #13). Each confirmed choice goes into `agile/decision_log.md`.
+**Status:** proposed on 2026-10-29 from the registered snapshot and confirmed by Milan in the freeze record below (2026-11-20). Evidence: `notebooks/01_data_profiling.ipynb` (`docs/profiling/`) and the PostgreSQL tables in `sql/` (issue #13). Each confirmed choice is in `agile/decision_log.md`.
 
 ### Target
 
@@ -104,7 +104,7 @@ Without independent anomaly labels, a measured true false-positive rate is unava
 Later revisions may appear in a historical snapshot. Without historical versions or reliable availability timestamps, retrospective backtesting cannot prove what a real-time analyst would have known then. State this alongside every early-warning interpretation.
 
 ## Freeze record
-**Status:** drafted on 2026-11-17, before any model is fitted. Reviewer: Bishal. Any later change is recorded in `agile/decision_log.md` with its reason and consequence.
+**Status:** frozen on 2026-11-20, before any model is fitted; the RQ2 context labels were agreed in issue #35. Reviewer: Bishal. Any later change is recorded in `agile/decision_log.md` with its reason and consequence.
 
 **Source:** the CADORS snapshot registered on 2026-10-15 (`data/source_manifest.csv`), the project's only dataset (decision log, 2026-11-15), loaded with `sql/` (issue #13). Counts are reports, never rates or risk.
 
@@ -116,8 +116,8 @@ Later revisions may appear in a historical snapshot. Without historical versions
 | 2 | Population | Reports that occurred in Canada, complete years 2001–2025 (decision log, 2026-11-14). |
 | 3 | Target | `is_accident`: `occurrencetypedescriptione` is Accident. |
 | 4 | Splits | Train 2001–2018; validation 2019–2021; test 2022–2025. The test years are scored once, at the end. The split counts above are before the Canada filter and will be recomputed after it. |
-| 5 | Predictors | `aircraft_category`, `flight_phase`, `operator_type`, `flight_rule` and `day_or_night` (each with an explicit "missing" level), month of year, `tc_region`, aerodrome recorded (yes/no), and year as a trend term. Context category labels: [to be agreed by the team before the freeze is merged]. |
-| 6 | Excluded fields | `damage`, `fatalities`, `injuries`, `tsb_class` and `tsb_occurrence_number`; every outcome-describing category and event label in the table above; "Low altitude operations" and "Unknown or undetermined" (decision log, 2026-11-16). |
+| 5 | Predictors | `aircraft_category`, `flight_phase`, `operator_type`, `flight_rule` and `day_or_night` (each with an explicit "missing" level), month of year, `tc_region`, aerodrome recorded (yes/no), and year as a trend term. Context category labels (decision log, 2026-11-20), one yes/no indicator each: ATM/CNS; Airprox/TCAS alert/loss of separation/(near) midair collisions; Navigation Errors; Aerodrome; Runway incursion - vehicle, aircraft or person; Runway Incursion; Bird; Wildlife; Runway incursion - animal; Turbulence encounter; Wind shear or thunderstorm; Icing; System/component failure or malfunction [non-powerplant]; System/component failure or malfunction [powerplant]; Fuel related; Fire/smoke (non-impact); Medical; Security related; Cabin safety events; Ground handling; External load related occurrences. |
+| 6 | Excluded fields | `damage`, `fatalities`, `injuries`, `tsb_class` and `tsb_occurrence_number`; every outcome-describing category and event label in the table above; "Low altitude operations" and "Unknown or undetermined" (decision log, 2026-11-16); "Other", "Undershoot/overshoot", "Abrupt manoeuvre" and "Evacuation" as ambiguous, and "Glider towing related events" and "Unintended flight in IMC" as too rare (decision log, 2026-11-20). |
 | 7 | Baseline | A dummy model that predicts the training class shares. Its PR-AUC equals the test prevalence, the bar a model must clear. |
 | 8 | Model | Logistic regression, fitted on the training years: odds ratios with 95% intervals for association, and predicted probabilities for classification. Grouped levels or Firth correction if sparse cells cause separation. |
 | 9 | Threshold | Chosen on the validation years only (2019–2021), as the threshold that maximises F1, and not changed after the test years are scored. |
