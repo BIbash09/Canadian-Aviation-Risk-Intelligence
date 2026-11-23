@@ -1,17 +1,5 @@
 -- sql/05_rq3_panel.sql  (RQ3 modelling table)
--- Monthly report counts per aerodrome x category, with explicit zero months.
---     psql -d cadors -v ON_ERROR_STOP=1 -f sql/05_rq3_panel.sql
---
--- Decisions used (agile/decision_log.md):
--- * models use reports that occurred in Canada, in the complete years 2001-2025;
--- * a month with no reports counts as 0 from the aerodrome-category pair's first report.
---
--- Rules
--- * A pair enters the panel only if it has at least one report in 2001-2025.
--- * Its series starts at its first report month, but not before January 2001,
---   and runs without gaps to December 2025.
--- * Counts are distinct reports. A report with two category labels counts once in each category,
---   so summing over categories counts some reports twice; use analytics.occurrence for totals.
+
 
 BEGIN;
 
@@ -93,3 +81,17 @@ FROM (SELECT aerodrome_id, category, SUM(reports) AS n
       FROM analytics.rq3_panel
       WHERE year BETWEEN 2001 AND 2018
       GROUP BY aerodrome_id, category) s;
+
+
+\echo '5. Every report is counted once: excluded by step, then kept (the parts must add up to all reports)'
+SELECT COUNT(*)                                                                      AS all_reports,
+       COUNT(*) FILTER (WHERE year < 2001)                                           AS before_2001,
+       COUNT(*) FILTER (WHERE year > 2025)                                           AS after_2025,
+       COUNT(*) FILTER (WHERE year BETWEEN 2001 AND 2025 AND in_canada IS NOT TRUE)  AS outside_canada_or_unknown,
+       COUNT(*) FILTER (WHERE year BETWEEN 2001 AND 2025 AND in_canada
+                          AND aerodrome_id IS NULL)                                  AS no_aerodrome,
+       COUNT(*) FILTER (WHERE year BETWEEN 2001 AND 2025 AND in_canada
+                          AND aerodrome_id IS NOT NULL AND n_categories = 0)         AS no_category_label,
+       COUNT(*) FILTER (WHERE year BETWEEN 2001 AND 2025 AND in_canada
+                          AND aerodrome_id IS NOT NULL AND n_categories > 0)         AS reports_in_panel
+FROM analytics.occurrence;
