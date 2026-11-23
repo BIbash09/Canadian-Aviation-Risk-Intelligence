@@ -15,7 +15,7 @@ Intended users are aviation occurrence analysts, airport safety analysts and res
 | ID | Question | Planned method | Validation |
 | --- | --- | --- | --- |
 | RQ1a | How do reports vary by time, location and category? | Distinct occurrence counts, category proportions and EDA | Reconcile totals and incomplete periods |
-| RQ1b | Does seasonality remain after accounting for airport differences and compatible activity exposure? | Poisson benchmark; negative binomial only if supported by dispersion | Residuals, uncertainty, exposure coverage and sensitivity |
+| RQ1b | Does seasonality remain after accounting for airport differences? | Poisson benchmark; negative binomial only if supported by dispersion | Residuals, uncertainty and sensitivity |
 | RQ2a | Which eligible characteristics are associated with recorded accident status? | Logistic regression | Sparse groups, separation, confidence intervals and non-causal interpretation |
 | RQ2b | How well do eligible features classify later reported occurrences? | Dummy baseline versus logistic regression | Chronological holdout, precision-recall, calibration and confusion matrix |
 | RQ3a | Which airport-category-months exceed historical seasonal expectations? | Seasonal benchmark and count-model prediction limits | Rolling evaluation and coverage checks |
@@ -31,7 +31,7 @@ Limited pairwise category co-occurrence can support RQ1. Keep standalone forecas
 - Retain one occurrence per classification row, with a documented multi-aircraft strategy.
 - Define the intended classification point and feature availability. If timing cannot be established, limit claims to retrospective analysis.
 - Exclude unknown statuses from a binary target unless a justified alternative is agreed; report exclusions.
-- Assess compatibility of movement denominators. Never normalize mismatched populations.
+- Use no movement denominator: counts are reports, never rates or risk (decision of 2026-11-15).
 - Use zero monthly counts only when the period was genuinely observed.
 
 ## Boundaries

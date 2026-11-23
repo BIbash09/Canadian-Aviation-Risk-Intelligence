@@ -121,7 +121,6 @@ The submitted plan uses eight weekly sprints from October 12 to December 4, 2026
 
 - [Transport Canada CADORS catalogue](https://open.canada.ca/data/en/dataset/a348c1d1-2392-4595-b5e2-c6a244a7e87f)
 - [Transport Canada CADORS manual](https://tc.canada.ca/en/aviation/aviation-publications/civil-aviation-daily-occurrence-reporting-system-cadors-manual-tp-4044)
-- [Statistics Canada aircraft movements, Table 23-10-0303-01](https://www150.statcan.gc.ca/n1/en/catalogue/2310030301) - conditional denominator source; coverage must match.
 - [Open Government Licence - Canada](https://open.canada.ca/en/open-government-licence-canada) - confirm the licence on each downloaded resource.
 
 University instructions, the submitted proposal, the supplied seven-criterion rubric, and the instructor's six feedback points govern the project. The rubric totals 70 points; the [rubric checklist](docs/rubric_checklist.md) tracks evidence rather than promising marks.

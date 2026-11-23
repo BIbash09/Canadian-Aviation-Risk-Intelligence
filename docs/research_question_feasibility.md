@@ -8,7 +8,7 @@ Verdicts: **Yes** = data can answer as scoped; **Change** = answerable only with
 | RQ | Question (short) | Verdict | One-line reason |
 |----|------------------|---------|-----------------|
 | RQ1a | Reports by time, place, category | **Yes** | Dated, aerodrome-coded, multi-category records; continuous yearly series from 1992, complete years 1993–2025 |
-| RQ1b | Seasonality net of airport/exposure | **Change** | Seasonality yes; exposure normalization depends on issue #5 (movements compatibility) |
+| RQ1b | Seasonality net of airport differences | **Change** | Seasonality yes; no exposure term, because movement data is not used (decision of 2026-11-15) |
 | RQ2a | Characteristics associated with accident status | **Change** | Target exists (2.46% accidents); retrospective association only |
 | RQ2b | Classify later reported occurrences | **Change** | Chronological holdout fine; category/event features need leakage review (issue #4) |
 | RQ3a | Airport-category-months above expectation | **Yes** | Monthly panel feasible on occurrence information plus categories; zeros vs missing must be defined |
@@ -19,10 +19,10 @@ Verdicts: **Yes** = data can answer as scoped; **Change** = answerable only with
 - Evidence: occurrence dates run from 1964-06-09 to 2026-10-05, but the yearly series is continuous only from 1992 (4 reports carry older dates); complete years are 1993–2025, and 2026 is partial (10 months). Region (`tc_region_enm`) is filled for every report; 99.99% of reports carry at least one category label (mean 1.38 labels per report, 37 distinct labels).
 - Conditions: (1) counts only ever from occurrence information (child joins multiply rows: a careless four-table join returns 1.80 rows per report); (2) partial final year excluded or flagged; (3) 22.74% of reports lack an aerodrome and 1.43% occurred outside Canada (country empty for 1.04%): define the study-population gate from `project_scope.md` before ranking places; (4) strong reporting growth over time (3,083 reports in 1993; 23,383 in 2025) means levels are not comparable across decades without care; (5) reporting practice changed around 2000–2001: `aornumber` is empty for 100% of 1993 reports and filled for 96.2% of 2025 reports, and `aerodromeid` drops from 54.9% empty in 2000 to 13.5% in 2001.
 
-## RQ1b: Seasonality with exposure = Change
+## RQ1b: Seasonality net of airport differences = Change
 
 - Seasonality itself is answerable: every occurrence date parses (0 unparsed), which supports monthly counts, Poisson/negative-binomial benchmarks, and H1 (monthly bird-strike counts differ by month). Candidate series: category "Bird" (22,827 reports) and aircraft event "Bird strike" (21,172 reports); the team chooses one and logs the choice.
-- The "compatible activity exposure" half is conditional on issue #5 (Statistics Canada Table 23-10-0303-01): airport coverage, monthly completeness and movement definitions must match before any per-10,000-movements rate. Until then, report raw counts plus airport fixed effects, never rates.
+- Exposure: movement data is not used (decision of 2026-11-15, issue #5), because public movement tables cover only airports with NAV CANADA services and other selected airports, and 22.74% of reports have no aerodrome. Report raw counts plus airport fixed effects, never rates.
 
 ## RQ2a: Association with accident status = Change
 

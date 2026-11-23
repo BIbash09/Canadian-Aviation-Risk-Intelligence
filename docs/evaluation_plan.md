@@ -93,7 +93,7 @@ The snapshot does not record what was known when each report was filed. Is it ac
 
 ## Seasonal counts and monitoring
 
-Define eligible airports, categories, observed months and minimum historical coverage. Compare a simple seasonal baseline with a justified count model. Check overdispersion before selecting negative binomial regression. Include compatible exposure only where numerator and denominator definitions match.
+Define eligible airports, categories, observed months and minimum historical coverage. Compare a simple seasonal baseline with a justified count model. Check overdispersion before selecting negative binomial regression. Use no exposure term: movement data is not used (decision of 2026-11-15).
 
 Use rolling historical evaluation, not randomly shuffled months. Select thresholds using pre-test data. Use prediction limits for counts, not confidence intervals for their mean. Report interval coverage, alerts per month, persistence, sparse-series effects and sensitivity to the chosen window and threshold.
 

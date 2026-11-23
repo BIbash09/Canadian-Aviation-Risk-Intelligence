@@ -6,11 +6,11 @@ Download from the [official CADORS catalogue](https://open.canada.ca/data/en/dat
 
 Place unchanged downloads in `data/raw/` and metadata in `data/metadata/`. These directories are ignored except for their `.gitkeep` files. Do not resave CSVs through Excel. Do not guess an unavailable download URL or replace an official source silently.
 
-The optional movement source is [Statistics Canada Table 23-10-0303-01](https://www150.statcan.gc.ca/n1/en/catalogue/2310030301). Validate airport coverage, definitions, monthly coverage, geographic attribution, and units before calculating reported occurrences per 10,000 movements. Unmatched and missing denominators are not zeros.
+Movement data is not used. The project analyses report counts from the registered CADORS snapshot only and never presents them as rates (decision of 2026-11-15 in `agile/decision_log.md`).
 
 ## Register each actual download
 
-`source_manifest.csv` is initially header-only. There are no downloaded datasets in the starter repository.
+`source_manifest.csv` registers the five CADORS files downloaded on 2026-10-15, with their SHA-256 and size. They are the project's only dataset (decision of 2026-11-15).
 
 Run `python scripts/source_manifest.py --help`. Supply the actual relative file path, resource name, resource URL, licence, and original download timestamp with a timezone. The utility hashes the local bytes and records file size. It does not download data, infer download dates, or verify source authenticity.
 
@@ -20,7 +20,7 @@ Repeat a registration with identical provenance safely; the tool will report tha
 
 Complete a grain and key assessment for every table before merging. An occurrence with several categories and several aircraft can multiply under a direct join. Maintain normalized child tables or aggregate them deliberately before constructing an occurrence-level dataset.
 
-Store generated data under ignored `data/interim/`, `data/processed/` or `data/profiles/`. Commit code and concise reviewed summaries. Dates, identifiers, status codes, join keys, and study years remain to be verified.
+Store generated data under ignored `data/interim/`, `data/processed/` or `data/profiles/`. Commit code and concise reviewed summaries. Dates, identifiers, status codes and join keys are verified in `notebooks/01_data_profiling.ipynb` and `docs/sql_integration.md`; the study years are recorded in `agile/decision_log.md`.
 
 ## Licence and attribution
 
