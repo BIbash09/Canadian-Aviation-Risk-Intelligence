@@ -10,21 +10,21 @@ Before fitting the models, we documented our evaluation choices in `docs/evaluat
 |---|---|---|---|
 | RQ1a: Reporting patterns by year, month, region and category | Counts and proportions | Check that each breakdown adds up to the total number of reports | Not required for complete counts of the observed dataset |
 | RQ1b: Seasonal patterns in bird occurrences after accounting for airport differences | Poisson regression, or negative binomial regression if overdispersion is detected | Assess model fit and residuals | Monthly effects with 95% confidence intervals: [TBD] |
-| RQ2: Accident report classification | Logistic regression compared with a dummy baseline | Chronological split; evaluate the 2022–2025 test period once | Odds ratios with 95% confidence intervals and classification metrics: [TBD] |
+| RQ2: Accident report classification | Logistic regression compared with a dummy baseline | Chronological split; evaluate the 2022–2025 test period once | Odds ratios with 95% confidence intervals; test PR-AUC 0.276 vs 0.016 for the baseline, F1 0.303 (section 4) |
 | RQ3: Unusual airport-category months | Seasonal benchmark and count model with prediction limits | Predict each year using only earlier months | Prediction interval coverage and number of alerts per month: [TBD] |
 
 ## 6.2 Sensitivity analysis and additional checks
 
 We included several additional checks to understand whether our findings depend heavily on particular years, model assumptions or the amount of available data.
 
-- **RQ2 – Impact of 2020:** The number of reports declined from 19,261 in 2019 to 12,683 in 2020. We assess whether removing 2020 from the validation period changes the selected classification threshold. Result: [TBD].
+- **RQ2 – Impact of 2020:** The number of reports declined from 19,261 in 2019 to 12,683 in 2020. We assess whether removing 2020 from the validation period changes the selected classification threshold. Result: the threshold changed from 0.144 to 0.145 and F1 from 0.303 to 0.302, so 2020 did not change the conclusion.
 - **RQ3 – Prediction limits and time window:** We compare alert counts and coverage using 95% and 99% prediction limits and examine the effect of excluding 2020. Result: [TBD].
-- **RQ3 – Availability of observations:** We examine how many airport-category pairs contain at least 12, 36 and 60 reports. Result: [TBD].
+- **RQ3 – Availability of observations:** We examine how many airport-category pairs contain at least 12, 36 and 60 reports. Result: 2,046, 1,101 and 820 pairs respectively in 2001–2018 (`sql/05_rq3_panel.sql`, PR #56).
 - **RQ1b – Variation in report counts:** We use negative binomial regression instead of Poisson regression only if the diagnostic checks indicate overdispersion, meaning the counts vary more than the Poisson model allows. Result: [TBD].
 
 ## 6.3 Limitations of the study
 
-**Nature of CADORS reports.** CADORS contains initial accounts of aviation occurrences. These reports may be incomplete and can be updated when additional information becomes available. Some category labels may therefore reflect information that was not known when the occurrence first took place.
+**Nature of CADORS reports.** CADORS contains initial accounts of aviation occurrences. Transport Canada describes CADORS data as preliminary and updated as required with additional information or corrections (Reid, 2021). These reports may be incomplete and may be updated when additional information becomes available. Some category labels may therefore reflect information that was not known when the occurrence first took place.
 
 **Use of a fixed dataset.** Our analysis is based on the CADORS files registered in `data/source_manifest.csv`. The dataset contains the latest available version of each report but does not preserve earlier versions. Although we split the data chronologically for modelling, our evaluation remains retrospective. We cannot fully recreate the information an analyst would have had at the original reporting date.
 
@@ -34,11 +34,11 @@ We included several additional checks to understand whether our findings depend 
 
 **Growth in reporting over time.** The total number of reports increased from 3,083 in 1993 to 23,383 in 2025 (finding F-08). These counts are influenced by changes in reporting activity and should not be interpreted as direct evidence that aviation safety has improved or declined.
 
-**Class imbalance.** Accident reports represent approximately 3% of the training reports and less than 2% of the test reports. Since accidents are uncommon, achieving high precision may be difficult. We interpret PR-AUC relative to the accident prevalence in the evaluation data rather than relying only on its theoretical maximum of 1.
+**Class imbalance.** Accident reports represent 3.34% of the training reports and 1.60% of the test reports. Since accidents are uncommon, achieving high precision may be difficult. We interpret PR-AUC relative to the accident prevalence in the evaluation data rather than relying only on its theoretical maximum of 1.
 
 **No verified anomaly labels for RQ3.** We do not have an independently verified list of which airport-category months were genuinely unusual. Therefore, we cannot directly determine the false alarm rate. Instead, we report prediction interval coverage, the number of alerts generated per month and findings from reviewing a sample of alerts.
 
-**Data file consistency.** [TBD, if still relevant: During the project, two of the five team data copies (`Occurrence_Category` and `Aircraft_Information`) did not match the registered checksums (PR #53). Document how this issue was resolved, or remove this paragraph if it is no longer relevant.]
+**Data file consistency.** Two of the five data files used by the team (`Occurrence_Category` and `Aircraft_Information`) do not match the registered checksums (PR #53). The team analysed the current copies, which differ from the registered ones by about 0.1% of rows. This is stated in each notebook; the results could change slightly if the registered files are recovered.
 
 ## 6.4 Practical implications and scope of the findings
 
@@ -47,3 +47,7 @@ Our analysis is designed to provide a better understanding of patterns within th
 However, these findings cannot establish the causes of accidents, measure accident risk per flight, rank airports or operators by safety, or provide real-time warnings. These distinctions are important because the dataset represents reported occurrences rather than all aviation activity.
 
 Overall, the project focuses on understanding historical reporting patterns and exploring how statistical models could support the review of aviation occurrence reports. The final conclusions about model performance and reliability will depend on the completed evaluations for each research question.
+
+## References
+
+Reid, S. (2021). The Civil Aviation Daily Occurrence Reporting System (CADORS). *Aviation Safety Letter*, Issue 2/2021. Transport Canada. https://tc.canada.ca/en/aviation/publications/aviation-safety-letter/issue-2-2021/civil-aviation-daily-occurrence-reporting-system-cadors

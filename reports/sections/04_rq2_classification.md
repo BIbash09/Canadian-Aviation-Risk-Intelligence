@@ -1,6 +1,6 @@
 # 4. RQ2: Which reports are recorded as accidents?
 
-*Draft: The sections marked [TBD] will be completed once `notebooks/04_rq2_classification.ipynb` (issue #40) has been run on the final dataset.*
+*Results from `notebooks/04_rq2_classification.ipynb` (issue #40), run once on 2026-11-25.*
 
 ## 4.1 Research objectives
 
@@ -15,7 +15,7 @@ Both questions focus on historical reporting patterns. Our aim is not to identif
 
 The target variable, `is_accident`, indicates whether a report is classified as an accident. Across all years, the dataset contains 10,026 accident reports and 397,142 incident reports. Accidents therefore account for approximately 2.5% of all reports, making class imbalance an important consideration in our analysis.
 
-We restricted the modelling dataset to Canadian reports from 2001 to 2025 that involved a single aircraft. Around 7% of reports involved multiple aircraft. Since each aircraft has its own characteristics but accident status is recorded at the report level, including these occurrences would require a potentially arbitrary choice of aircraft. We excluded them to maintain one row per report. Reports with no aircraft recorded (27.40%) were also excluded, because they have no aircraft characteristics to use.
+We restricted the modelling dataset to Canadian reports from 2001 to 2025 that involved a single aircraft. Around 7% of reports involved multiple aircraft. Since each aircraft has its own characteristics but accident status is recorded at the report level, including these occurrences would require a potentially arbitrary choice of aircraft. We excluded them to maintain one row per report. Reports with no aircraft recorded (27.40%, finding F-06) were also excluded, because they have no aircraft characteristics to use.
 
 Reports before 2001 were also excluded because reporting practices changed around 2000–2001, as documented in finding F-10 in `docs/data_quality_initial.md`.
 
@@ -31,9 +31,9 @@ We chose a chronological split rather than a random split because we wanted to a
 
 | Dataset | Number of reports | Number of accidents | Accident share |
 |---|---|---|---|
-| Training | [TBD] | [TBD] | [TBD] |
-| Validation | [TBD] | [TBD] | [TBD] |
-| Test | [TBD] | [TBD] | [TBD] |
+| Training | 151,580 | 5,063 | 3.34% |
+| Validation | 26,573 | 557 | 2.10% |
+| Test | 46,365 | 741 | 1.60% |
 
 The proportion of accident reports decreases over time. This change makes classification in the later years more challenging, particularly when trying to achieve good precision.
 
@@ -67,7 +67,7 @@ The classification threshold is selected by maximizing the F1 score on the valid
 
 ## 4.7 Evaluation metrics
 
-Accuracy alone is not a suitable measure for this dataset. A model that classifies every report as an incident could achieve approximately 97% accuracy without identifying a single accident. For this reason, we use the following measures on the test data:
+Accuracy alone is not a suitable measure for this dataset. A model that classifies every report as an incident could achieve about 97–98% accuracy without identifying a single accident. For this reason, we use the following measures on the test data:
 
 - **PR-AUC:** evaluates how well the model distinguishes accident reports from incidents across classification thresholds, relative to the baseline.
 - **Precision:** the proportion of reports predicted as accidents that are actually recorded as accidents.
@@ -84,7 +84,16 @@ We also assess the effect of the unusual decline in reporting during 2020 by sel
 
 Results source: `reports/tables/rq2_odds_ratios.csv`.
 
-[TBD: Present five to eight of the clearest associations with their odds ratios and 95% confidence intervals. Describe associations rather than causal effects and avoid interpreting unstable estimates.]
+Compared with aeroplanes, the cruise phase and commercial operators:
+
+- The "Ground handling" label had the highest odds of being recorded as an accident (odds ratio 37.4, 95% CI 22.9–61.1).
+- Gliders (11.9), ultralights (8.8) and helicopters (3.2) had higher odds than aeroplanes.
+- The roll-out (8.6), hover (8.3), landing (8.1) and takeoff (4.0) phases had higher odds than cruise.
+- Private operators (3.3) and the "Turbulence encounter" label (3.3) had about three times the odds.
+- The "ATM/CNS" (0.013) and "Airprox" (0.007) labels had much lower odds, as these are mostly incident-type reports.
+- "Runway Incursion" and the "other" groups for region and flight rule had almost no accidents, so their estimates are unstable and are not interpreted.
+
+These are associations in how reports were recorded, not causes of accidents.
 
 ### RQ2b: Classification performance (2022–2025)
 
@@ -92,15 +101,30 @@ Results source: `reports/tables/rq2_test_metrics.csv`.
 
 | Evaluation metric | Dummy baseline | Logistic regression |
 |---|---|---|
-| PR-AUC | [TBD] | [TBD] |
-| Precision | [TBD] | [TBD] |
-| Recall | [TBD] | [TBD] |
-| F1 score | [TBD] | [TBD] |
+| PR-AUC | 0.016 | 0.276 |
+| Precision | 0.000 | 0.341 |
+| Recall | 0.000 | 0.273 |
+| F1 score | 0.000 | 0.303 |
 
-[TBD: Include the confusion matrix, precision-recall curve (`reports/figures/rq2_pr_curve.png`), calibration plot (`reports/figures/rq2_calibration.png`) and sensitivity analysis excluding 2020 from threshold selection.]
+The baseline gives every report the training accident share (3.34%), which is below 0.5, so it never predicts an accident. Its PR-AUC therefore equals the test accident share.
+
+At the threshold selected on the validation years (0.144), the model flagged 592 of the 46,365 test reports:
+
+| | Predicted accident | Predicted incident |
+|---|---|---|
+| **Recorded accident** | 202 | 539 |
+| **Recorded incident** | 390 | 45,234 |
+
+![Precision–recall curve, test years 2022–2025](../figures/rq2_pr_curve.png)
+
+![Calibration, test years 2022–2025](../figures/rq2_calibration.png)
+
+The calibration curve stays close to the diagonal for most reports but sits above it for the highest-risk group: where the model predicts about 8%, about 11% were accidents, so it slightly underestimates these reports.
+
+When the threshold was selected again without 2020, it changed from 0.144 to 0.145 and F1 changed from 0.303 to 0.302, so the drop in reporting in 2020 did not affect the result.
 
 ## 4.9 Interpretation and practical implications
 
 The potential application of this model is to prioritize reports for review by ranking those more likely to be recorded as accidents. However, the model is not designed to predict accidents before they happen or explain why they occur.
 
-[TBD: Compare logistic regression with the baseline, explain the main findings and classification trade-offs in plain language, and discuss whether the results support this potential application. Confirm that the held-out test years were evaluated only once using the finalized model.]
+The model ranks accident reports well above chance: its PR-AUC (0.276) is about 17 times the baseline (0.016). This supports using it to sort new reports so that likely accident reports are reviewed first. However, at the selected threshold it still misses about three in four accidents, and about two in three flagged reports are incidents, so it should support an analyst's judgement rather than replace it. The test years were evaluated only once, after every choice had been fixed on the training and validation years.
