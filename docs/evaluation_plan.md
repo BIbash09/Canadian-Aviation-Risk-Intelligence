@@ -128,7 +128,7 @@ Later revisions may appear in a historical snapshot. Without historical versions
 | # | Item | Frozen choice |
 |---|---|---|
 | 1 | Unit and source | `analytics.rq3_panel` (`sql/05_rq3_panel.sql`): monthly reports per aerodrome × category, reports in Canada at a recorded aerodrome, 2001–2025. A month with no reports counts as 0 from the pair's first report (decision log, 2026-11-14). Reports without an aerodrome are outside RQ3. |
-| 2 | Eligible series | At least 12 reports in 2001–2018. The number of eligible pairs, and how many would pass at 36 and 60 reports, is recorded once the panel is built. |
+| 2 | Eligible series | At least 12 reports in 2001–2018. 2,046 pairs are eligible; 1,101 would pass at 36 reports and 820 at 60 (sql/05_rq3_panel.sql, check 4, run on 2026-11-21). Across the 11,857 series in the panel, 92.9% of the 2,567,460 months have no report. |
 | 3 | Benchmark | The mean of the same calendar month in the previous three years. |
 | 4 | Count model | Poisson with month-of-year effects and a trend; negative binomial only if the overdispersion check on the training months calls for it. |
 | 5 | Alert rule | A month is flagged when its count is above the upper prediction limit, never a confidence interval for the mean. The level (95% or 99%) is chosen on the tuning years. |
