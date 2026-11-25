@@ -1,0 +1,70 @@
+,odds_ratio,ci_low,ci_high,p_value,unstable
+label: Ground handling,37.423,22.904,61.146,0.0,False
+aircraft_category_Glider,11.927,8.188,17.374,0.0,False
+aircraft_category_other,9.829,5.21,18.542,0.0,False
+aircraft_category_Ultralight,8.792,7.187,10.756,0.0,False
+flight_phase_Roll Out,8.641,6.606,11.303,0.0,False
+flight_phase_Hover,8.344,5.69,12.236,0.0,False
+flight_phase_Landing,8.06,7.194,9.031,0.0,False
+flight_phase_Takeoff,3.985,3.518,4.515,0.0,False
+aircraft_category_Advanced Ultralight,3.93,3.152,4.899,0.0,False
+operator_type_Private,3.325,3.087,3.581,0.0,False
+label: Turbulence encounter,3.286,2.69,4.015,0.0,False
+aircraft_category_Helicopter,3.209,2.876,3.581,0.0,False
+flight_phase_Taxi,2.731,2.287,3.261,0.0,False
+flight_rule_Unknown,2.066,1.723,2.478,0.0,False
+label: Icing,1.901,1.228,2.944,0.004,False
+label: Fuel related,1.848,1.553,2.199,0.0,False
+label: Aerodrome,1.825,1.639,2.033,0.0,False
+label: System/component failure or malfunction [powerplant],1.686,1.532,1.856,0.0,False
+flight_phase_Unknown,1.628,1.4,1.892,0.0,False
+label: Wind shear or thunderstorm,1.625,1.094,2.414,0.016,False
+flight_phase_Climb,1.595,1.374,1.853,0.0,False
+day_or_night_Night,1.485,1.238,1.78,0.0,False
+flight_phase_Descent,1.458,1.126,1.887,0.004,False
+flight_phase_Approach,1.438,1.242,1.665,0.0,False
+aircraft_category_Unmanned Aircraft,1.345,0.531,3.408,0.532,False
+month_of_year_9,0.978,0.86,1.113,0.74,False
+month_of_year_10,0.939,0.813,1.084,0.389,False
+month_of_year_5,0.923,0.81,1.052,0.229,False
+month_of_year_6,0.921,0.814,1.042,0.192,False
+year_trend,0.92,0.91,0.929,0.0,False
+flight_phase_missing,0.915,0.325,2.579,0.867,False
+month_of_year_8,0.913,0.809,1.031,0.142,False
+tc_region_Ontario Region,0.876,0.801,0.958,0.004,False
+flight_rule_VFR,0.872,0.768,0.988,0.032,False
+tc_region_Quebec Region,0.809,0.735,0.89,0.0,False
+month_of_year_1,0.775,0.652,0.921,0.004,False
+month_of_year_3,0.769,0.655,0.903,0.001,False
+month_of_year_4,0.762,0.656,0.886,0.0,False
+tc_region_Pacific Region,0.737,0.669,0.813,0.0,False
+month_of_year_2,0.687,0.577,0.818,0.0,False
+month_of_year_11,0.68,0.573,0.806,0.0,False
+flight_rule_CVFR,0.637,0.143,2.836,0.554,False
+label: Fire/smoke (non-impact),0.634,0.468,0.859,0.003,False
+label: System/component failure or malfunction [non-powerplant],0.618,0.568,0.673,0.0,False
+month_of_year_12,0.589,0.488,0.711,0.0,False
+tc_region_Atlantic Region,0.546,0.47,0.634,0.0,False
+aircraft_category_missing,0.532,0.191,1.479,0.226,False
+flight_phase_Parked,0.503,0.404,0.627,0.0,False
+aircraft_category_Balloon,0.48,0.281,0.82,0.007,False
+day_or_night_missing,0.417,0.367,0.474,0.0,False
+label: Wildlife,0.408,0.15,1.109,0.079,False
+operator_type_State,0.378,0.287,0.499,0.0,False
+operator_type_missing,0.3,0.175,0.514,0.0,False
+label: Cabin safety events,0.26,0.059,1.152,0.076,False
+operator_type_Unknown,0.199,0.096,0.411,0.0,False
+label: Runway incursion - animal,0.157,0.086,0.286,0.0,False
+flight_rule_IFR,0.15,0.119,0.19,0.0,False
+label: External load related occurrences,0.145,0.058,0.358,0.0,False
+has_aerodrome,0.136,0.125,0.148,0.0,False
+label: Medical,0.084,0.051,0.136,0.0,False
+label: Security related,0.073,0.038,0.139,0.0,False
+label: Navigation Errors,0.068,0.042,0.113,0.0,False
+"label: Runway incursion - vehicle, aircraft or person",0.053,0.023,0.12,0.0,False
+label: Bird,0.036,0.024,0.054,0.0,False
+label: ATM/CNS,0.013,0.007,0.023,0.0,False
+label: Airprox/TCAS alert/loss of separation/(near) midair collisions,0.007,0.001,0.05,0.0,False
+label: Runway Incursion,0.0,0.0,inf,0.999,True
+tc_region_other,0.0,0.0,inf,1.0,True
+flight_rule_other,0.0,0.0,inf,1.0,True
