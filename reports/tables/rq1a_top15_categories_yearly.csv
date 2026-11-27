@@ -1,13 +1,17 @@
-year,category_label,category_reports,year_reports,share_of_year_pct
+year,category,category_reports,year_reports,share_of_year_pct
 1993,Other,777,3083,25.2
 1993,System/component failure or malfunction [non-powerplant],770,3083,24.98
 1993,System/component failure or malfunction [powerplant],599,3083,19.43
 1993,ATM/CNS,349,3083,11.32
 1993,Airprox/TCAS alert/loss of separation/(near) midair collisions,189,3083,6.13
 1993,Aerodrome,173,3083,5.61
+1993,"Runway incursion - vehicle, aircraft or person",111,3083,3.6
 1993,Bird,87,3083,2.82
 1993,Undershoot/overshoot,67,3083,2.17
+1993,Abrupt manoeuvre,57,3083,1.85
+1993,Turbulence encounter,48,3083,1.56
 1993,Medical,32,3083,1.04
+1993,Security related,31,3083,1.01
 1994,System/component failure or malfunction [non-powerplant],697,2971,23.46
 1994,Other,567,2971,19.08
 1994,System/component failure or malfunction [powerplant],566,2971,19.05
@@ -15,16 +19,24 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 1994,Airprox/TCAS alert/loss of separation/(near) midair collisions,192,2971,6.46
 1994,Aerodrome,117,2971,3.94
 1994,Bird,101,2971,3.4
+1994,"Runway incursion - vehicle, aircraft or person",99,2971,3.33
+1994,Abrupt manoeuvre,61,2971,2.05
 1994,Medical,41,2971,1.38
+1994,Turbulence encounter,38,2971,1.28
 1994,Undershoot/overshoot,15,2971,0.5
+1994,Security related,13,2971,0.44
 1995,System/component failure or malfunction [non-powerplant],737,3037,24.27
 1995,Other,676,3037,22.26
 1995,System/component failure or malfunction [powerplant],611,3037,20.12
 1995,ATM/CNS,301,3037,9.91
 1995,Airprox/TCAS alert/loss of separation/(near) midair collisions,233,3037,7.67
+1995,"Runway incursion - vehicle, aircraft or person",100,3037,3.29
 1995,Bird,95,3037,3.13
 1995,Aerodrome,82,3037,2.7
 1995,Medical,57,3037,1.88
+1995,Abrupt manoeuvre,47,3037,1.55
+1995,Turbulence encounter,39,3037,1.28
+1995,Security related,29,3037,0.95
 1995,Undershoot/overshoot,12,3037,0.4
 1995,Navigation Errors,2,3037,0.07
 1996,System/component failure or malfunction [non-powerplant],721,3123,23.09
@@ -34,7 +46,11 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 1996,Airprox/TCAS alert/loss of separation/(near) midair collisions,237,3123,7.59
 1996,Aerodrome,127,3123,4.07
 1996,Bird,116,3123,3.71
+1996,"Runway incursion - vehicle, aircraft or person",107,3123,3.43
 1996,Medical,81,3123,2.59
+1996,Abrupt manoeuvre,61,3123,1.95
+1996,Security related,26,3123,0.83
+1996,Turbulence encounter,24,3123,0.77
 1996,Undershoot/overshoot,7,3123,0.22
 1996,Navigation Errors,2,3123,0.06
 1997,System/component failure or malfunction [non-powerplant],887,3561,24.91
@@ -44,7 +60,11 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 1997,ATM/CNS,402,3561,11.29
 1997,Aerodrome,164,3561,4.61
 1997,Bird,156,3561,4.38
+1997,"Runway incursion - vehicle, aircraft or person",114,3561,3.2
 1997,Medical,110,3561,3.09
+1997,Abrupt manoeuvre,69,3561,1.94
+1997,Security related,31,3561,0.87
+1997,Turbulence encounter,29,3561,0.81
 1997,Undershoot/overshoot,6,3561,0.17
 1997,Navigation Errors,2,3561,0.06
 1998,Other,1342,4051,33.13
@@ -55,6 +75,10 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 1998,Bird,201,4051,4.96
 1998,Aerodrome,181,4051,4.47
 1998,Medical,146,4051,3.6
+1998,"Runway incursion - vehicle, aircraft or person",133,4051,3.28
+1998,Abrupt manoeuvre,77,4051,1.9
+1998,Turbulence encounter,38,4051,0.94
+1998,Security related,24,4051,0.59
 1998,Undershoot/overshoot,17,4051,0.42
 1998,Navigation Errors,2,4051,0.05
 1999,Other,1711,4412,38.78
@@ -65,6 +89,10 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 1999,Bird,220,4412,4.99
 1999,Aerodrome,208,4412,4.71
 1999,Medical,173,4412,3.92
+1999,"Runway incursion - vehicle, aircraft or person",168,4412,3.81
+1999,Abrupt manoeuvre,106,4412,2.4
+1999,Turbulence encounter,41,4412,0.93
+1999,Security related,26,4412,0.59
 1999,Undershoot/overshoot,17,4412,0.39
 1999,Navigation Errors,1,4412,0.02
 2000,Other,2228,4927,45.22
@@ -72,10 +100,14 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2000,Airprox/TCAS alert/loss of separation/(near) midair collisions,644,4927,13.07
 2000,System/component failure or malfunction [powerplant],630,4927,12.79
 2000,ATM/CNS,469,4927,9.52
+2000,"Runway incursion - vehicle, aircraft or person",257,4927,5.22
 2000,Bird,237,4927,4.81
 2000,Aerodrome,222,4927,4.51
 2000,Medical,220,4927,4.47
+2000,Abrupt manoeuvre,99,4927,2.01
 2000,Undershoot/overshoot,40,4927,0.81
+2000,Turbulence encounter,35,4927,0.71
+2000,Security related,31,4927,0.63
 2000,Navigation Errors,8,4927,0.16
 2001,Other,3116,6125,50.87
 2001,System/component failure or malfunction [non-powerplant],1261,6125,20.59
@@ -83,20 +115,30 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2001,Airprox/TCAS alert/loss of separation/(near) midair collisions,791,6125,12.91
 2001,System/component failure or malfunction [powerplant],691,6125,11.28
 2001,Aerodrome,453,6125,7.4
+2001,"Runway incursion - vehicle, aircraft or person",418,6125,6.82
 2001,Bird,399,6125,6.51
 2001,Medical,259,6125,4.23
+2001,Abrupt manoeuvre,252,6125,4.11
 2001,Undershoot/overshoot,250,6125,4.08
+2001,Security related,74,6125,1.21
 2001,Navigation Errors,61,6125,1.0
+2001,Turbulence encounter,59,6125,0.96
+2001,Runway Incursion,3,6125,0.05
 2002,Other,3529,7180,49.15
 2002,System/component failure or malfunction [non-powerplant],1334,7180,18.58
 2002,ATM/CNS,1286,7180,17.91
 2002,Airprox/TCAS alert/loss of separation/(near) midair collisions,814,7180,11.34
 2002,System/component failure or malfunction [powerplant],720,7180,10.03
 2002,Aerodrome,569,7180,7.92
+2002,"Runway incursion - vehicle, aircraft or person",483,7180,6.73
 2002,Bird,466,7180,6.49
 2002,Medical,289,7180,4.03
 2002,Undershoot/overshoot,257,7180,3.58
+2002,Abrupt manoeuvre,198,7180,2.76
 2002,Navigation Errors,120,7180,1.67
+2002,Security related,76,7180,1.06
+2002,Turbulence encounter,53,7180,0.74
+2002,Runway Incursion,1,7180,0.01
 2003,Other,3530,7155,49.34
 2003,System/component failure or malfunction [non-powerplant],1442,7155,20.15
 2003,ATM/CNS,1243,7155,17.37
@@ -104,9 +146,14 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2003,Airprox/TCAS alert/loss of separation/(near) midair collisions,684,7155,9.56
 2003,Aerodrome,631,7155,8.82
 2003,Bird,530,7155,7.41
+2003,"Runway incursion - vehicle, aircraft or person",416,7155,5.81
 2003,Undershoot/overshoot,314,7155,4.39
 2003,Medical,278,7155,3.89
+2003,Abrupt manoeuvre,220,7155,3.07
 2003,Navigation Errors,82,7155,1.15
+2003,Turbulence encounter,62,7155,0.87
+2003,Security related,56,7155,0.78
+2003,Runway Incursion,1,7155,0.01
 2004,Other,5036,9853,51.11
 2004,ATM/CNS,2391,9853,24.27
 2004,System/component failure or malfunction [non-powerplant],1652,9853,16.77
@@ -114,9 +161,13 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2004,Aerodrome,966,9853,9.8
 2004,System/component failure or malfunction [powerplant],705,9853,7.16
 2004,Bird,678,9853,6.88
+2004,"Runway incursion - vehicle, aircraft or person",386,9853,3.92
 2004,Medical,346,9853,3.51
 2004,Undershoot/overshoot,335,9853,3.4
+2004,Abrupt manoeuvre,268,9853,2.72
 2004,Navigation Errors,199,9853,2.02
+2004,Security related,85,9853,0.86
+2004,Turbulence encounter,64,9853,0.65
 2005,Other,5178,10840,47.77
 2005,ATM/CNS,3110,10840,28.69
 2005,System/component failure or malfunction [non-powerplant],1652,10840,15.24
@@ -126,7 +177,12 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2005,Bird,653,10840,6.02
 2005,Medical,415,10840,3.83
 2005,Undershoot/overshoot,396,10840,3.65
+2005,"Runway incursion - vehicle, aircraft or person",361,10840,3.33
+2005,Abrupt manoeuvre,272,10840,2.51
 2005,Navigation Errors,216,10840,1.99
+2005,Turbulence encounter,87,10840,0.8
+2005,Security related,70,10840,0.65
+2005,Runway Incursion,5,10840,0.05
 2006,Other,5711,11837,48.25
 2006,ATM/CNS,3031,11837,25.61
 2006,System/component failure or malfunction [non-powerplant],1884,11837,15.92
@@ -136,7 +192,11 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2006,System/component failure or malfunction [powerplant],749,11837,6.33
 2006,Medical,493,11837,4.16
 2006,Undershoot/overshoot,492,11837,4.16
+2006,"Runway incursion - vehicle, aircraft or person",398,11837,3.36
+2006,Abrupt manoeuvre,351,11837,2.97
 2006,Navigation Errors,269,11837,2.27
+2006,Turbulence encounter,116,11837,0.98
+2006,Security related,68,11837,0.57
 2007,Other,6378,13234,48.19
 2007,ATM/CNS,3891,13234,29.4
 2007,System/component failure or malfunction [non-powerplant],2150,13234,16.25
@@ -146,7 +206,11 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2007,Bird,793,13234,5.99
 2007,System/component failure or malfunction [powerplant],729,13234,5.51
 2007,Medical,516,13234,3.9
+2007,"Runway incursion - vehicle, aircraft or person",449,13234,3.39
+2007,Abrupt manoeuvre,417,13234,3.15
 2007,Navigation Errors,390,13234,2.95
+2007,Turbulence encounter,133,13234,1.0
+2007,Security related,84,13234,0.63
 2008,Other,6783,14564,46.57
 2008,ATM/CNS,4393,14564,30.16
 2008,System/component failure or malfunction [non-powerplant],2439,14564,16.75
@@ -156,7 +220,11 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2008,Bird,782,14564,5.37
 2008,System/component failure or malfunction [powerplant],737,14564,5.06
 2008,Medical,567,14564,3.89
+2008,"Runway incursion - vehicle, aircraft or person",550,14564,3.78
 2008,Navigation Errors,422,14564,2.9
+2008,Abrupt manoeuvre,413,14564,2.84
+2008,Security related,220,14564,1.51
+2008,Turbulence encounter,141,14564,0.97
 2009,Other,5840,12351,47.28
 2009,ATM/CNS,3865,12351,31.29
 2009,System/component failure or malfunction [non-powerplant],1923,12351,15.57
@@ -166,7 +234,11 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2009,Bird,746,12351,6.04
 2009,System/component failure or malfunction [powerplant],647,12351,5.24
 2009,Medical,514,12351,4.16
+2009,"Runway incursion - vehicle, aircraft or person",423,12351,3.42
 2009,Navigation Errors,355,12351,2.87
+2009,Abrupt manoeuvre,341,12351,2.76
+2009,Security related,222,12351,1.8
+2009,Turbulence encounter,150,12351,1.21
 2010,Other,5637,13851,40.7
 2010,ATM/CNS,4124,13851,29.77
 2010,System/component failure or malfunction [non-powerplant],1858,13851,13.41
@@ -177,6 +249,11 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2010,System/component failure or malfunction [powerplant],638,13851,4.61
 2010,Medical,503,13851,3.63
 2010,Navigation Errors,475,13851,3.43
+2010,Abrupt manoeuvre,382,13851,2.76
+2010,Security related,349,13851,2.52
+2010,"Runway incursion - vehicle, aircraft or person",347,13851,2.51
+2010,Turbulence encounter,195,13851,1.41
+2010,Runway Incursion,1,13851,0.01
 2011,Other,4927,14736,33.44
 2011,ATM/CNS,4309,14736,29.24
 2011,System/component failure or malfunction [non-powerplant],2210,14736,15.0
@@ -187,6 +264,10 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2011,Navigation Errors,658,14736,4.47
 2011,System/component failure or malfunction [powerplant],599,14736,4.06
 2011,Medical,519,14736,3.52
+2011,Abrupt manoeuvre,482,14736,3.27
+2011,"Runway incursion - vehicle, aircraft or person",458,14736,3.11
+2011,Security related,426,14736,2.89
+2011,Turbulence encounter,244,14736,1.66
 2012,Other,5031,15402,32.66
 2012,ATM/CNS,4499,15402,29.21
 2012,System/component failure or malfunction [non-powerplant],2083,15402,13.52
@@ -195,8 +276,12 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2012,Bird,1136,15402,7.38
 2012,Airprox/TCAS alert/loss of separation/(near) midair collisions,985,15402,6.4
 2012,Navigation Errors,666,15402,4.32
+2012,Abrupt manoeuvre,575,15402,3.73
 2012,System/component failure or malfunction [powerplant],567,15402,3.68
+2012,Security related,510,15402,3.31
 2012,Medical,504,15402,3.27
+2012,"Runway incursion - vehicle, aircraft or person",432,15402,2.8
+2012,Turbulence encounter,337,15402,2.19
 2013,Other,4560,15331,29.74
 2013,ATM/CNS,3385,15331,22.08
 2013,System/component failure or malfunction [non-powerplant],2221,15331,14.49
@@ -205,8 +290,13 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2013,Bird,1092,15331,7.12
 2013,Navigation Errors,919,15331,5.99
 2013,Airprox/TCAS alert/loss of separation/(near) midair collisions,659,15331,4.3
+2013,Security related,656,15331,4.28
+2013,Abrupt manoeuvre,536,15331,3.5
 2013,System/component failure or malfunction [powerplant],534,15331,3.48
 2013,Medical,529,15331,3.45
+2013,"Runway incursion - vehicle, aircraft or person",376,15331,2.45
+2013,Turbulence encounter,243,15331,1.59
+2013,Runway Incursion,52,15331,0.34
 2014,Other,4357,14256,30.56
 2014,ATM/CNS,2616,14256,18.35
 2014,System/component failure or malfunction [non-powerplant],2094,14256,14.69
@@ -214,9 +304,13 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2014,Aerodrome,1705,14256,11.96
 2014,Bird,1036,14256,7.27
 2014,Navigation Errors,1035,14256,7.26
+2014,Security related,662,14256,4.64
 2014,System/component failure or malfunction [powerplant],561,14256,3.94
 2014,Medical,508,14256,3.56
 2014,Airprox/TCAS alert/loss of separation/(near) midair collisions,467,14256,3.28
+2014,Abrupt manoeuvre,413,14256,2.9
+2014,Runway Incursion,387,14256,2.71
+2014,Turbulence encounter,195,14256,1.37
 2015,Other,5098,14791,34.47
 2015,ATM/CNS,2334,14791,15.78
 2015,System/component failure or malfunction [non-powerplant],1997,14791,13.5
@@ -224,9 +318,13 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2015,Aerodrome,1632,14791,11.03
 2015,Navigation Errors,1132,14791,7.65
 2015,Bird,1000,14791,6.76
+2015,Security related,863,14791,5.83
 2015,Medical,486,14791,3.29
 2015,Airprox/TCAS alert/loss of separation/(near) midair collisions,475,14791,3.21
 2015,System/component failure or malfunction [powerplant],471,14791,3.18
+2015,Runway Incursion,318,14791,2.15
+2015,Abrupt manoeuvre,309,14791,2.09
+2015,Turbulence encounter,215,14791,1.45
 2016,Other,4940,14868,33.23
 2016,ATM/CNS,2897,14868,19.48
 2016,Undershoot/overshoot,1920,14868,12.91
@@ -234,9 +332,13 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2016,Aerodrome,1467,14868,9.87
 2016,Navigation Errors,1238,14868,8.33
 2016,Bird,1047,14868,7.04
+2016,Security related,704,14868,4.74
 2016,Airprox/TCAS alert/loss of separation/(near) midair collisions,655,14868,4.41
 2016,Medical,532,14868,3.58
 2016,System/component failure or malfunction [powerplant],489,14868,3.29
+2016,Runway Incursion,313,14868,2.11
+2016,Abrupt manoeuvre,267,14868,1.8
+2016,Turbulence encounter,199,14868,1.34
 2017,Other,5153,17477,29.48
 2017,ATM/CNS,4197,17477,24.01
 2017,Undershoot/overshoot,2139,17477,12.24
@@ -246,7 +348,11 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2017,Bird,1016,17477,5.81
 2017,Airprox/TCAS alert/loss of separation/(near) midair collisions,619,17477,3.54
 2017,Medical,597,17477,3.42
+2017,Security related,533,17477,3.05
 2017,System/component failure or malfunction [powerplant],439,17477,2.51
+2017,Runway Incursion,392,17477,2.24
+2017,Abrupt manoeuvre,346,17477,1.98
+2017,Turbulence encounter,228,17477,1.3
 2018,Other,5471,17775,30.78
 2018,ATM/CNS,3984,17775,22.41
 2018,Undershoot/overshoot,2323,17775,13.07
@@ -256,7 +362,11 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2018,Bird,947,17775,5.33
 2018,Airprox/TCAS alert/loss of separation/(near) midair collisions,708,17775,3.98
 2018,Medical,694,17775,3.9
+2018,Runway Incursion,500,17775,2.81
 2018,System/component failure or malfunction [powerplant],446,17775,2.51
+2018,Abrupt manoeuvre,416,17775,2.34
+2018,Security related,388,17775,2.18
+2018,Turbulence encounter,366,17775,2.06
 2019,Other,5517,19261,28.64
 2019,ATM/CNS,4281,19261,22.23
 2019,Aerodrome,2325,19261,12.07
@@ -264,9 +374,13 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2019,Undershoot/overshoot,2302,19261,11.95
 2019,System/component failure or malfunction [non-powerplant],2133,19261,11.07
 2019,Bird,1079,19261,5.6
+2019,Runway Incursion,752,19261,3.9
 2019,Airprox/TCAS alert/loss of separation/(near) midair collisions,734,19261,3.81
 2019,Medical,629,19261,3.27
 2019,System/component failure or malfunction [powerplant],497,19261,2.58
+2019,Abrupt manoeuvre,482,19261,2.5
+2019,Security related,404,19261,2.1
+2019,Turbulence encounter,332,19261,1.72
 2020,ATM/CNS,4442,12683,35.02
 2020,Other,3322,12683,26.19
 2020,System/component failure or malfunction [non-powerplant],1503,12683,11.85
@@ -274,9 +388,13 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2020,Navigation Errors,1152,12683,9.08
 2020,Undershoot/overshoot,1039,12683,8.19
 2020,Bird,484,12683,3.82
+2020,Runway Incursion,431,12683,3.4
+2020,Security related,345,12683,2.72
 2020,System/component failure or malfunction [powerplant],344,12683,2.71
 2020,Airprox/TCAS alert/loss of separation/(near) midair collisions,332,12683,2.62
+2020,Abrupt manoeuvre,304,12683,2.4
 2020,Medical,198,12683,1.56
+2020,Turbulence encounter,101,12683,0.8
 2021,ATM/CNS,5423,14949,36.28
 2021,Other,3903,14949,26.11
 2021,System/component failure or malfunction [non-powerplant],1689,14949,11.3
@@ -284,9 +402,13 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2021,Navigation Errors,1311,14949,8.77
 2021,Undershoot/overshoot,995,14949,6.66
 2021,Bird,635,14949,4.25
+2021,Runway Incursion,492,14949,3.29
 2021,Airprox/TCAS alert/loss of separation/(near) midair collisions,481,14949,3.22
+2021,Security related,473,14949,3.16
 2021,System/component failure or malfunction [powerplant],439,14949,2.94
+2021,Abrupt manoeuvre,354,14949,2.37
 2021,Medical,238,14949,1.59
+2021,Turbulence encounter,121,14949,0.81
 2022,ATM/CNS,6425,18702,34.35
 2022,Other,4722,18702,25.25
 2022,Aerodrome,2031,18702,10.86
@@ -296,7 +418,11 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2022,Bird,885,18702,4.73
 2022,Airprox/TCAS alert/loss of separation/(near) midair collisions,591,18702,3.16
 2022,Medical,535,18702,2.86
+2022,Security related,531,18702,2.84
+2022,Runway Incursion,530,18702,2.83
 2022,System/component failure or malfunction [powerplant],465,18702,2.49
+2022,Abrupt manoeuvre,441,18702,2.36
+2022,Turbulence encounter,278,18702,1.49
 2023,ATM/CNS,6616,21208,31.2
 2023,Other,5334,21208,25.15
 2023,Undershoot/overshoot,2220,21208,10.47
@@ -305,8 +431,12 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2023,Navigation Errors,1895,21208,8.94
 2023,Bird,998,21208,4.71
 2023,Medical,822,21208,3.88
+2023,Security related,748,21208,3.53
 2023,Airprox/TCAS alert/loss of separation/(near) midair collisions,696,21208,3.28
+2023,Runway Incursion,587,21208,2.77
+2023,Abrupt manoeuvre,523,21208,2.47
 2023,System/component failure or malfunction [powerplant],469,21208,2.21
+2023,Turbulence encounter,338,21208,1.59
 2024,ATM/CNS,7882,23214,33.95
 2024,Other,5951,23214,25.64
 2024,Aerodrome,2392,23214,10.3
@@ -314,16 +444,24 @@ year,category_label,category_reports,year_reports,share_of_year_pct
 2024,System/component failure or malfunction [non-powerplant],2281,23214,9.83
 2024,Navigation Errors,1870,23214,8.06
 2024,Bird,967,23214,4.17
+2024,Security related,916,23214,3.95
 2024,Medical,845,23214,3.64
 2024,Airprox/TCAS alert/loss of separation/(near) midair collisions,721,23214,3.11
+2024,Runway Incursion,611,23214,2.63
+2024,Abrupt manoeuvre,549,23214,2.36
 2024,System/component failure or malfunction [powerplant],476,23214,2.05
-2025,Other,7581,23383,32.42
-2025,ATM/CNS,7567,23383,32.36
-2025,Aerodrome,2526,23383,10.8
+2024,Turbulence encounter,321,23214,1.38
+2025,Other,7585,23383,32.44
+2025,ATM/CNS,7568,23383,32.37
+2025,Aerodrome,2528,23383,10.81
 2025,System/component failure or malfunction [non-powerplant],2413,23383,10.32
-2025,Navigation Errors,1955,23383,8.36
+2025,Navigation Errors,1956,23383,8.37
 2025,Undershoot/overshoot,1377,23383,5.89
 2025,Bird,979,23383,4.19
 2025,Airprox/TCAS alert/loss of separation/(near) midair collisions,880,23383,3.76
 2025,Medical,815,23383,3.49
-2025,System/component failure or malfunction [powerplant],427,23383,1.83
+2025,Security related,736,23383,3.15
+2025,Runway Incursion,631,23383,2.7
+2025,Abrupt manoeuvre,518,23383,2.22
+2025,System/component failure or malfunction [powerplant],428,23383,1.83
+2025,Turbulence encounter,308,23383,1.32
