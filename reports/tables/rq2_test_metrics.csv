@@ -1,4 +1,4 @@
 model,test_prevalence,PR_AUC,precision,recall,F1,Brier,TP,FP,FN,TN
-dummy baseline,0.016,0.016,0.0,0.0,0.0,0.016,0,0,741,45624
-logistic regression,0.016,0.2756,0.3412,0.2726,0.3031,0.0135,202,390,539,45234
-logistic regression (threshold without 2020),0.016,0.2756,0.3436,0.2699,0.3023,0.0135,200,382,541,45242
+dummy baseline,0.016,0.016,0.0,0.0,0.0,0.016,0,0,741,45628
+logistic regression,0.016,0.2756,0.3412,0.2726,0.3031,0.0135,202,390,539,45238
+logistic regression (threshold without 2020),0.016,0.2756,0.3436,0.2699,0.3023,0.0135,200,382,541,45246
