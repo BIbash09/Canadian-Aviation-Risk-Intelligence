@@ -1,0 +1,22 @@
+label,train_reports,train_accident_%
+ATM/CNS,15770,0.08
+Airprox/TCAS alert/loss of separation/(near) midair collisions,6012,0.02
+Navigation Errors,9867,0.16
+Aerodrome,13688,4.3
+"Runway incursion - vehicle, aircraft or person",2703,0.22
+Runway Incursion,986,0.0
+Bird,14335,0.17
+Wildlife,750,0.53
+Runway incursion - animal,1602,0.69
+Turbulence encounter,1663,11.73
+Wind shear or thunderstorm,1173,2.98
+Icing,462,5.84
+System/component failure or malfunction [non-powerplant],32054,2.98
+System/component failure or malfunction [powerplant],10480,8.33
+Fuel related,2734,7.32
+Fire/smoke (non-impact),2407,2.08
+Medical,7834,0.22
+Security related,5345,0.19
+Cabin safety events,226,0.88
+Ground handling,150,21.33
+External load related occurrences,104,5.77
