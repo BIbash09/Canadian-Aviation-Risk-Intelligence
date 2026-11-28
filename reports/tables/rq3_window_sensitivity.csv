@@ -1,0 +1,5 @@
+training_window,period,level,series_months,coverage_pct,alerts,alerts_per_month,max_alerts_in_a_month,mean_abs_error
+all earlier months,tuning,99%,73656,99.01,732,20.3,37,0.692
+all earlier months,test,99%,98208,98.71,1268,26.4,45,0.713
+last 5 years,tuning,99%,73656,98.8,886,24.6,46,0.593
+last 5 years,test,99%,98208,98.08,1884,39.2,76,0.633
