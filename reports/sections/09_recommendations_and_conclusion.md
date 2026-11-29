@@ -19,7 +19,7 @@ For **RQ1**, we found clear patterns over time. Reports went from 3,083 in 1993 
 
 For **RQ2**, we found that some things go together with a report being recorded as an accident, like the "Ground handling" label, gliders, ultralights and helicopters, the landing and roll-out phases, and private operators. Our logistic regression model ranked accident reports much better than the baseline on later years it had never seen. But it isn't accurate enough to work alone. It's most useful for deciding which reports to read first.
 
-For **RQ3**, our monitoring model flagged about 26 airport and category months a month in 2022–2025, much fewer than the simple seasonal method (about 159). Since we don't have a list of confirmed problems, we can't tell how many flags are real, so the flags are just prompts for a person to check.
+For **RQ3**, our monitoring model flagged about 26 airport and category months a month in 2022–2025, far fewer than the simple seasonal method (about 159). Since we don't have a list of confirmed problems, we can't tell how many flags are real, so the flags are just prompts for a person to check.
 
 The biggest limit of our project is that we only had reports, not flight numbers. So we can describe how reporting changed, but we can't say if flying got safer or riskier, or compare how risky airports, aircraft or operators are.
 
@@ -28,4 +28,4 @@ The biggest limit of our project is that we only had reports, not flight numbers
 - Add flight numbers (for example, aircraft movement data), so report counts can be turned into rates.
 - Test the RQ2 model on new years as they come in, and only try other models if this simple one stops working well.
 - Include the reports with more than one aircraft, which we left out of RQ2.
-- Check a sample of RQ3 flags by hand, to see how many of them point to real changes.
+- Read the report texts behind a larger sample of RQ3 flags, to see how many of them point to real changes.
