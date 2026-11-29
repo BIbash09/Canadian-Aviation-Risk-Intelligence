@@ -23,7 +23,11 @@ The registered snapshot is loaded into PostgreSQL in three layers, and every lay
    pip install psycopg2-binary
    createdb cadors
    ```
-3. **Copy the five registered CSV files, unchanged, into `data/raw/`.** The loader refuses to run if a file's SHA-256 differs from `data/source_manifest.csv`.
+3. **Get the registered snapshot.** Nobody in the team still has the registered copies of `CADORS_Aircraft_Information.csv` and `CADORS_Occurrence_Category.csv`, so the snapshot is shared as a copy of a database that was loaded from the registered files (decision log, 2026-11-26). Download `cadors_2026-10-15.zip` from the team's Drive folder, unzip it, and restore it into an empty `cadors` database:
+```bash
+   psql -d cadors -f cadors_2026-10-15.sql
+```
+   This gives the `staging`, `core` and `analytics` tables, so step 4 is not needed; running `sql/01` to `sql/05` afterwards rebuilds `core` and `analytics` from `staging` with the same results. Anyone who has all five registered CSV files can instead copy them unchanged into `data/raw/` and run step 4; the loader refuses any file whose SHA-256 differs from `data/source_manifest.csv`.
 4. **From the repository root, run:**
    ```bash
    python scripts/load_staging.py
