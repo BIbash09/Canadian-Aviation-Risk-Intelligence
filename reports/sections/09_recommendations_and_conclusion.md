@@ -15,7 +15,7 @@ In the memo, each recommendation says which result it comes from and what its li
 
 In this project we used Transport Canada's CADORS reports to answer three questions about aviation reports in Canada.
 
-For **RQ1**, we found clear patterns over time. Reports went from 3,083 in 1993 to 23,383 in 2025, and the way reports were written down changed around 2000–2001. There are also more reports in the summer months. [RQ1b: one sentence from #65]
+For **RQ1**, we found clear patterns over time. Reports went from 3,083 in 1993 to 23,383 in 2025, and the way reports were written down changed around 2000–2001. There are also more reports in the summer months. Our RQ1b model showed that Bird reports peak in late summer even after accounting for airport and year, with about 14 times more reports in August than in January (95% CI 12.3 to 16.1).
 
 For **RQ2**, we found that some things go together with a report being recorded as an accident, like the "Ground handling" label, gliders, ultralights and helicopters, the landing and roll-out phases, and private operators. Our logistic regression model ranked accident reports much better than the baseline on later years it had never seen. But it isn't accurate enough to work alone. It's most useful for deciding which reports to read first.
 

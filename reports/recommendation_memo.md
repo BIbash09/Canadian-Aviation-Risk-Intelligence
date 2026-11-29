@@ -9,7 +9,7 @@ We looked at 394,191 CADORS reports from 1993 to 2025. Our data is a snapshot we
 
 ## 2. What we found
 
-- **RQ1 (patterns):** People file more reports in the summer. July and August had the most reports (10.82% and 10.79%), and February had the fewest (6.59%). [RQ1b result from #65]
+- **RQ1 (patterns):** People file more reports in the summer. July and August had the most reports (10.82% and 10.79%), and February had the fewest (6.59%). Our RQ1b model shows this is not just because some airports are busier: even after accounting for airport and year, there were about 14 times more Bird reports in August than in January.
 - **RQ2 (finding accidents):** On the test years 2022–2025, our model did much better than the simple baseline (PR-AUC 0.276 vs 0.016). With the cut-off we picked on the validation years, it flagged 592 of 46,369 reports, and 202 of them were real accidents. But it only caught about 1 in 4 accidents (recall 0.27).
 - **RQ3 (unusual months):** We watched 2,046 airport and category pairs. In 2022–2025, the model flagged 1,268 months, which is about 26 a month (never more than 45). The simple seasonal method would flag about 159 a month. 137 pairs were flagged 3 or more times, so those look like real changes, not one-time spikes.
 
