@@ -1,6 +1,6 @@
 # 4. RQ2: Which reports are recorded as accidents?
 
-*Results from `notebooks/04_rq2_classification.ipynb` (issue #40), run once on 2026-11-25.*
+*Results from `notebooks/04_rq2_classification.ipynb` (issue #40), first run on 2026-11-25 and rerun on the shared database on 2026-11-26 (PR #63).*
 
 ## 4.1 Research objectives
 
@@ -119,7 +119,7 @@ At the threshold selected on the validation years (0.144), the model flagged 592
 
 ![Calibration, test years 2022–2025](../figures/rq2_calibration.png)
 
-The calibration curve stays close to the diagonal for most reports but sits above it for the highest-risk group: where the model predicts about 8%, about 11% were accidents, so it slightly underestimates these reports.
+The calibration curve stays close to the diagonal for most reports but sits above it for the highest-scored group: where the model predicts about 8%, about 11% were accidents, so it slightly underestimates these reports.
 
 When the threshold was selected again without 2020, it changed from 0.144 to 0.145 and F1 changed from 0.303 to 0.302, so the drop in reporting in 2020 did not affect the result.
 

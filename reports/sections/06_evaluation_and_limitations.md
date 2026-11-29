@@ -37,7 +37,7 @@ We included several additional checks to understand whether our findings depend 
 
 **No verified anomaly labels for RQ3.** We do not have an independently verified list of which airport-category months were genuinely unusual. Therefore, we cannot directly determine the false alarm rate. Instead, we report prediction interval coverage, the number of alerts generated per month and findings from reviewing a sample of alerts.
 
-**Data file consistency.** At first, two of our five data files (`Occurrence_Category` and `Aircraft_Information`) did not match the registered checksums (PR #53). To fix this, the team switched to a shared copy of the database built from the registered files (decision log, 2026-11-26). I reran the RQ2 notebook on it (PR #63). Only 4 more incident reports were added to the test years, and all the RQ2 results stayed the same.
+**Data file consistency.** At first, two of our five data files (`Occurrence_Category` and `Aircraft_Information`) did not match the registered checksums (PR #53). To fix this, the team switched to a shared copy of the database built from the registered files (decision log, 2026-11-26). We reran the RQ2 notebook on it (PR #63). Only 4 more incident reports were added to the test years, and all the RQ2 results stayed the same.
 
 ## 6.4 Practical implications and scope of the findings
 
@@ -45,7 +45,7 @@ Our analysis is designed to provide a better understanding of patterns within th
 
 However, these findings cannot establish the causes of accidents, measure accident risk per flight, rank airports or operators by safety, or provide real-time warnings. These distinctions are important because the dataset represents reported occurrences rather than all aviation activity.
 
-Overall, the project focuses on understanding historical reporting patterns and exploring how statistical models could support the review of aviation occurrence reports. The final conclusions about model performance and reliability will depend on the completed evaluations for each research question.
+Overall, the project focuses on understanding historical reporting patterns and exploring how statistical models could support the review of aviation occurrence reports. These conclusions are limited to the 2026-10-15 snapshot and to reported occurrences.
 
 ## References
 
