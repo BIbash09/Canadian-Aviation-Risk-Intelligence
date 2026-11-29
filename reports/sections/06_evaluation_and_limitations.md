@@ -38,7 +38,7 @@ We included several additional checks to understand whether our findings depend 
 
 **No verified anomaly labels for RQ3.** We do not have an independently verified list of which airport-category months were genuinely unusual. Therefore, we cannot directly determine the false alarm rate. Instead, we report prediction interval coverage, the number of alerts generated per month and findings from reviewing a sample of alerts.
 
-**Data file consistency.** Two of the five data files used by the team (`Occurrence_Category` and `Aircraft_Information`) do not match the registered checksums (PR #53). The team analysed the current copies, which differ from the registered ones by about 0.1% of rows. This is stated in each notebook; the results could change slightly if the registered files are recovered.
+**Data file consistency.** At first, two of our five data files (`Occurrence_Category` and `Aircraft_Information`) did not match the registered checksums (PR #53). To fix this, the team switched to a shared copy of the database built from the registered files (decision log, 2026-11-26). I reran the RQ2 notebook on it (PR #63). Only 4 more incident reports were added to the test years, and all the RQ2 results stayed the same.
 
 ## 6.4 Practical implications and scope of the findings
 

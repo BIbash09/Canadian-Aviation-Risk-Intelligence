@@ -33,7 +33,7 @@ We chose a chronological split rather than a random split because we wanted to a
 |---|---|---|---|
 | Training | 151,580 | 5,063 | 3.34% |
 | Validation | 26,573 | 557 | 2.10% |
-| Test | 46,365 | 741 | 1.60% |
+| Test | 46,369 | 741 | 1.60% |
 
 The proportion of accident reports decreases over time. This change makes classification in the later years more challenging, particularly when trying to achieve good precision.
 
@@ -108,12 +108,12 @@ Results source: `reports/tables/rq2_test_metrics.csv`.
 
 The baseline gives every report the training accident share (3.34%), which is below 0.5, so it never predicts an accident. Its PR-AUC therefore equals the test accident share.
 
-At the threshold selected on the validation years (0.144), the model flagged 592 of the 46,365 test reports:
+At the threshold selected on the validation years (0.144), the model flagged 592 of the 46,369 test reports:
 
 | | Predicted accident | Predicted incident |
 |---|---|---|
 | **Recorded accident** | 202 | 539 |
-| **Recorded incident** | 390 | 45,234 |
+| **Recorded incident** | 390 | 45,238 |
 
 ![Precision–recall curve, test years 2022–2025](../figures/rq2_pr_curve.png)
 
