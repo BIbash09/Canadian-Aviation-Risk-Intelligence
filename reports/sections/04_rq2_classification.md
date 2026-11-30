@@ -1,6 +1,6 @@
 # 4. RQ2: Which reports are recorded as accidents?
 
-*Results from `notebooks/04_rq2_classification.ipynb` (issue #40), run once on 2026-11-25.*
+*Results from `notebooks/04_rq2_classification.ipynb` (issue #40), first run on 2026-11-25 and rerun on the shared database on 2026-11-26 (PR #63).*
 
 ## 4.1 Research objectives
 
@@ -33,7 +33,7 @@ We chose a chronological split rather than a random split because we wanted to a
 |---|---|---|---|
 | Training | 151,580 | 5,063 | 3.34% |
 | Validation | 26,573 | 557 | 2.10% |
-| Test | 46,365 | 741 | 1.60% |
+| Test | 46,369 | 741 | 1.60% |
 
 The proportion of accident reports decreases over time. This change makes classification in the later years more challenging, particularly when trying to achieve good precision.
 
@@ -108,18 +108,18 @@ Results source: `reports/tables/rq2_test_metrics.csv`.
 
 The baseline gives every report the training accident share (3.34%), which is below 0.5, so it never predicts an accident. Its PR-AUC therefore equals the test accident share.
 
-At the threshold selected on the validation years (0.144), the model flagged 592 of the 46,365 test reports:
+At the threshold selected on the validation years (0.144), the model flagged 592 of the 46,369 test reports:
 
 | | Predicted accident | Predicted incident |
 |---|---|---|
 | **Recorded accident** | 202 | 539 |
-| **Recorded incident** | 390 | 45,234 |
+| **Recorded incident** | 390 | 45,238 |
 
 ![Precision–recall curve, test years 2022–2025](../figures/rq2_pr_curve.png)
 
 ![Calibration, test years 2022–2025](../figures/rq2_calibration.png)
 
-The calibration curve stays close to the diagonal for most reports but sits above it for the highest-risk group: where the model predicts about 8%, about 11% were accidents, so it slightly underestimates these reports.
+The calibration curve stays close to the diagonal for most reports but sits above it for the highest-scored group: where the model predicts about 8%, about 11% were accidents, so it slightly underestimates these reports.
 
 When the threshold was selected again without 2020, it changed from 0.144 to 0.145 and F1 changed from 0.303 to 0.302, so the drop in reporting in 2020 did not affect the result.
 
