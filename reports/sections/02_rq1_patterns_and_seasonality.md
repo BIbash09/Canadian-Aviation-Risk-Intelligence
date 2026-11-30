@@ -1,6 +1,6 @@
-﻿# 2. Historical Reporting Patterns and Seasonality (RQ1)
+﻿# 3. Historical Reporting Patterns and Seasonality (RQ1)
 
-## 2.1 Analytical Methods and Rationale
+## 3.1 Analytical Methods and Rationale
 
 To characterize multi-decade patterns in Civil Aviation Daily Occurrence Reporting System (CADORS) records (**Research Question 1**), the analysis combines descriptive exploratory aggregation (**RQ1a**, `notebooks/02_eda_rq1a.ipynb`) with a fixed-effects count regression model (**RQ1b**, `notebooks/03_rq1b_seasonality.ipynb`). All queries read directly from the reconciled PostgreSQL tables (`analytics.occurrence` and `core.occurrence_category` for RQ1a; `analytics.rq3_panel` for RQ1b) built from the registered 2026-10-15 CADORS snapshot (`407,168` total reports).
 
@@ -8,17 +8,17 @@ To characterize multi-decade patterns in Civil Aviation Daily Occurrence Reporti
 2. **Category Co-Occurrence Analysis (`RQ1a`):** Because CADORS occurrences can carry multiple category labels, pairwise co-occurrence is quantified using **support** (share of all `1993–2025` reports carrying both labels) and **lift** (the ratio of observed joint frequency to the frequency expected under statistical independence, $\text{Lift}(A,B) = P(A \cap B) / [P(A)P(B)]$). Filtering to pairs with at least `100` co-occurring reports and $\text{Lift} > 1.0$ prevents low-count noise from inflating association rankings.
 3. **Seasonal Count Regression Model (`RQ1b`):** To isolate within-year seasonality in `Bird` reports (`2001–2025`, `59,319` aerodrome-month panel cells) from long-term reporting growth and aerodrome-level differences, we specify a log-linear generalized linear model (GLM) with categorical fixed effects for month of year, aerodrome (`aerodrome_id`), and year:
    $$\log\mathbb{E}[\text{Reports}_{i,y,m}] = \beta_0 + \gamma_m + \alpha_i + \delta_y$$
-   where January ($m = 1$) serves as the reference month so $\exp(\gamma_m)$ represents the **ratio of expected reported counts in month $m$ relative to January**. A baseline Poisson fit yielded a Pearson dispersion ratio of $\chi^2 / \text{df} = 1.376$ (exceeding our `1.2` threshold), indicating mild overdispersion relative to the Poisson variance assumption. Consequently, a **Negative Binomial GLM** ($\alpha = 1.0693$, calibrated from excess Pearson dispersion) is used as the primary specification, accompanied by a joint likelihood-ratio test of the 11 month indicators and two sensitivity checks: (a) excluding `2020` to test sensitivity to pandemic-era reporting shifts, and (b) aggregating to a national monthly series without aerodrome fixed effects (fitted with its own dispersion parameter).
+   where January ($m = 1$) serves as the reference month so $\exp(\gamma_m)$ represents the **ratio of expected reported counts in month $m$ relative to January**. A baseline Poisson fit yielded a Pearson $\chi^2 / \text{df}$ dispersion ratio of `1.376` (exceeding our `1.2` threshold), indicating mild overdispersion relative to the Poisson variance assumption. Consequently, a **Negative Binomial GLM** ($\alpha = 1.0693$, calibrated from excess Pearson dispersion) is used as the primary specification, accompanied by a joint likelihood-ratio test of the 11 month indicators and two sensitivity checks: (a) excluding `2020` to test sensitivity to pandemic-era reporting shifts, and (b) aggregating to a national monthly series without aerodrome fixed effects (fitted with its own dispersion parameter).
 
 ---
 
-## 2.2 Long-Term Reporting Volume and Accident Share (`RQ1a`)
+## 3.2 Long-Term Reporting Volume and Accident Share (`RQ1a`)
 
 Across the `33` complete calendar years from `1993` through `2025`, CADORS logged **`394,191` reports** (`23,383` in `2025`), of which **`9,967` (`2.53%`)** were classified as accidents (`rq1a_yearly_reports.csv`). As shown in **Figure 1** (`reports/figures/rq1a_yearly_reports.png`) and **Figure 2** (`reports/figures/rq1a_monthly_series.png`), annual and monthly reporting volume rose substantially across four reporting periods:
 
 * **Pre-2000 Baseline (`1993–1999`):** Annual volume averaged **`3,463` reports/year** (ranging from `2,971` in `1994` to `4,412` in `1999`), while accident-classified reports totaled **`2,750`** (`393`/year), representing **`11.35%`** of all reports during this period.
 * **2000–2001 Reporting Transition (`2000–2001`):** Following administrative reporting expansions in `2000` (`4,927` reports) and `2001` (`6,125` reports), two-year volume reached `11,052` reports (`856` accidents, **`7.75%`**).
-* **Post-Transition Expansion (`2002–2019`):** Annual volume grew steadily from `7,180` reports in `2002` to `19,261` reports in `2019` (`244,762` reports total; `5,211` accidents, **`2.13%`**). Because routine operational reporting expanded while accident counts remained relatively stable (`290`/year), the annual accident share declined from `4.72%` (`2002`) to `1.24%` (`2019`).
+* **Post-Transition Expansion (`2002–2019`):** Annual volume grew steadily from `7,180` reports in `2002` to `19,261` reports in `2019` (`244,762` reports total; `5,211` accidents, **`2.13%`**). Because non-accident reports grew substantially while annual accident counts remained between `205` and `390` per year (`rq1a_yearly_reports.csv`), the annual accident share declined from `4.72%` (`2002`) to `1.24%` (`2019`).
 * **2020 Contraction and Recent Volume (`2020–2025`):** Reported volume dropped to `12,683` reports in `2020` before rebounding to a series high of **`23,383` reports in `2025`** (`207` accidents, or **`0.89%`**), bringing `2020–2025` to `114,139` reports (`1,150` accidents, **`1.01%`**). Partial `2026` data in the snapshot accounts for `12,969` reports (`55` accidents, `0.42%`).
 
 | Period | Complete Years | Total Reports | Mean Reports / Year | Accident Reports | Accident Share (%) |
@@ -29,11 +29,11 @@ Across the `33` complete calendar years from `1993` through `2025`, CADORS logge
 | **2020–2025 (Recent)** | 6 | 114,139 | 19,023 | 1,150 | 1.01% |
 | **All Complete Years (`1993–2025`)** | **33** | **394,191** | **11,945** | **9,967** | **2.53%** |
 
-*Table 1: Summary of CADORS reporting volume and accident-classified share across reporting periods (`1993–2025`), derived from `reports/tables/rq1a_yearly_reports.csv`.*
+*Table 3.1: Summary of CADORS reporting volume and accident-classified share across reporting periods (`1993–2025`), derived from `reports/tables/rq1a_yearly_reports.csv`.*
 
 ---
 
-## 2.3 Calendar-Month Profile, Regional Distribution, and Category Co-Occurrence (`RQ1a`)
+## 3.3 Calendar-Month Profile, Regional Distribution, and Category Co-Occurrence (`RQ1a`)
 
 ### Calendar-Month Reporting Profile
 Aggregating all `394,191` reports (`1993–2025`) by calendar month reveals a pronounced mid-year reporting peak (**Figure 3**, `reports/figures/rq1a_calendar_month.png`; `rq1a_calendar_month.csv`). Monthly volume is lowest in **February** (`25,963` reports, **`6.59%`**) and **January** (`27,553` reports, **`6.99%`**), climbs through spring, and peaks in **July** (`42,668` reports, **`10.82%`**) and **August** (`42,527` reports, **`10.79%`**)—roughly `1.64` times the February total.
@@ -52,7 +52,7 @@ Evaluating pairwise co-occurrence across all `1993–2025` reports (`rq1a_catego
 
 ---
 
-## 2.4 Seasonal Count Model for Bird Reports (`RQ1b`)
+## 3.4 Seasonal Count Model for Bird Reports (`RQ1b`)
 
 ### Primary Negative Binomial Estimates
 Across `2001–2025`, the aerodrome-month panel (`analytics.rq3_panel`) contains `59,319` `Bird` observations. In the primary Negative Binomial GLM ($\alpha = 1.0693$) controlling for aerodrome and year fixed effects (`reports/tables/rq1b_month_effects.csv`; **Figure 7**, `reports/figures/rq1b_month_effects.png`), the 11 calendar-month indicators are jointly highly significant ($\chi^2(11) = \mathbf{5,610.67}$, $p < 10^{-300}$).
@@ -77,19 +77,19 @@ Expected `Bird` report counts relative to **January** (`1.00`) remain near basel
 | **Nov** | 2.9034 | [2.5036, 3.3669] | 3.66e-45 | 3.0327 | 2.4713 |
 | **Dec** | 1.5375 | [1.3101, 1.8044] | 1.39e-07 | 1.5839 | 1.4735 |
 
-*Table 2: Estimated monthly ratios of expected `Bird` reports relative to January (`2001–2025`), comparing the primary Negative Binomial fixed-effects model against sensitivity specifications (`reports/tables/rq1b_month_effects.csv`).*
+*Table 3.2: Estimated monthly ratios of expected `Bird` reports relative to January (`2001–2025`), comparing the primary Negative Binomial fixed-effects model against sensitivity specifications (`reports/tables/rq1b_month_effects.csv`).*
 
 ### Diagnostics and Sensitivity Checks
-Residual diagnostics (**Figure 8**, `reports/figures/rq1b_residual_diagnostics.png`) confirm that switching from Poisson to Negative Binomial ($\alpha = 1.0693$) accommodates right-skewed count dispersion across aerodrome-month cells, with deviance residuals centered around zero and expected upper-tail skew at major hubs. Both sensitivity checks corroborate the seasonal shape (**Table 2**; **Figure 7**):
+Residual diagnostics (**Figure 8**, `reports/figures/rq1b_residual_diagnostics.png`) confirm that switching from Poisson to Negative Binomial ($\alpha = 1.0693$) accommodates right-skewed count dispersion across aerodrome-month cells, with deviance residuals centered around zero and expected upper-tail skew at major hubs. Both sensitivity checks corroborate the seasonal shape (**Table 3.2**; **Figure 7**):
 1. **Excluding `2020`:** Dropping the pandemic year yields nearly identical month ratios and a slightly higher August peak (`14.69`), confirming that `2020` anomalies do not drive the seasonal curve.
 2. **National Monthly Series (No Aerodrome Fixed Effects):** Fitting the aggregated national monthly series with its own dispersion parameter preserves the exact July–September peak structure (August ratio = **`9.80`**, 95% CI `[8.38, 11.46]`, $p = 1.45 \times 10^{-180}$), confirming that the late-summer seasonal concentration holds both within individual aerodromes and nationally.
 
 ---
 
-## 2.5 Limitations and Scope of Interpretation
+## 3.5 Limitations and Scope of Interpretation
 
 1. **Reporting Volume vs. Flight Risk:** CADORS captures reported occurrences without an exposure denominator (such as aircraft movements, flight hours, or seasonal wildlife density). Higher counts in summer months, specific regions, or major aerodromes reflect **reporting volume** and cannot be interpreted as per-flight probability or safety risk.
-2. **Administrative Reporting Shifts:** The sharp increase in annual reports after `2000–2001` and the accompanying drop in accident share (`11.35%` pre-2000 vs. `1.01%` in `2020–2025`) reflect broadened reporting practices for routine occurrences rather than a proportional shift in underlying aviation hazards.
+2. **The 2000–2001 Reporting Change:** The sharp increase in annual reports after `2000–2001` and the accompanying drop in accident share (`11.35%` pre-2000 vs. `1.01%` in `2020–2025`, `rq1a_yearly_reports.csv`) reflect the 2000–2001 reporting change rather than a proportional shift in underlying aviation hazards.
 3. **Aerodrome Linkage Coverage:** Because `22.78%` of `1993–2025` reports lack an aerodrome identifier (and `analytics.rq3_panel` is restricted to Canadian aerodrome-linked occurrences from `2001–2025`), en-route or unlinked wildlife occurrences are excluded from the RQ1b fixed-effects panel.
 4. **Multi-Label Category Coding:** Category assignments depend on Transport Canada coding conventions, including high usage of the generic `Other` label (`34.34%` of reports), which can absorb occurrences that might otherwise split across specific operational categories.
 
