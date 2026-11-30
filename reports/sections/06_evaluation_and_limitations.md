@@ -1,6 +1,5 @@
 # 6. Evaluation and limitations
 
-*Draft: Results marked [TBD] will be completed using the merged notebooks for RQ1 (issues #38 and #39), RQ2 (#40) and RQ3 (#41).*
 
 ## 6.1 Evaluation approach
 
@@ -9,18 +8,18 @@ Before fitting the models, we documented our evaluation choices in `docs/evaluat
 | Research question | Method | Evaluation approach | Uncertainty or results to report |
 |---|---|---|---|
 | RQ1a: Reporting patterns by year, month, region and category | Counts and proportions | Check that each breakdown adds up to the total number of reports | Not required for complete counts of the observed dataset |
-| RQ1b: Seasonal patterns in bird occurrences after accounting for airport differences | Poisson regression, or negative binomial regression if overdispersion is detected | Assess model fit and residuals | Monthly effects with 95% confidence intervals: [TBD] |
+| RQ1b: Seasonal patterns in bird occurrences after accounting for airport differences | Poisson regression, or negative binomial regression if overdispersion is detected | Assess model fit and residuals | Month ratios vs January with 95% CIs: August about 14 times January (12.3 to 16.1), September about 10 times (8.7 to 11.5); February is not different from January (section 3) |
 | RQ2: Accident report classification | Logistic regression compared with a dummy baseline | Chronological split; evaluate the 2022–2025 test period once | Odds ratios with 95% confidence intervals; test PR-AUC 0.276 vs 0.016 for the baseline, F1 0.303 (section 4) |
-| RQ3: Unusual airport-category months | Seasonal benchmark and count model with prediction limits | Predict each year using only earlier months | Prediction interval coverage and number of alerts per month: [TBD] |
+| RQ3: Unusual airport-category months | Seasonal benchmark and count model with prediction limits | Predict each year using only earlier months | In the 2022–2025 test years, the 99% limit held for 98.71% of months, with about 26 alerts a month (at most 45); the seasonal benchmark gave about 159 a month |
 
 ## 6.2 Sensitivity analysis and additional checks
 
 We included several additional checks to understand whether our findings depend heavily on particular years, model assumptions or the amount of available data.
 
 - **RQ2 – Impact of 2020:** The number of reports declined from 19,261 in 2019 to 12,683 in 2020. We assess whether removing 2020 from the validation period changes the selected classification threshold. Result: the threshold changed from 0.144 to 0.145 and F1 from 0.303 to 0.302, so 2020 did not change the conclusion.
-- **RQ3 – Prediction limits and time window:** We compare alert counts and coverage using 95% and 99% prediction limits and examine the effect of excluding 2020. Result: [TBD].
+- **RQ3 – Prediction limits and time window:** We compare alert counts and coverage using 95% and 99% prediction limits and examine the effect of excluding 2020. Result: on 2019–2021, the 95% limit gave about 51 alerts a month and the 99% limit about 20, so we chose 99% (coverage 99.01%). Without 2020 we would still choose 99% (about 24 a month). Training only on the last 5 years instead of all earlier months gave more alerts in the test years (about 39 a month instead of 26), so we kept all earlier months.
 - **RQ3 – Availability of observations:** We examine how many airport-category pairs contain at least 12, 36 and 60 reports. Result: 2,046, 1,101 and 820 pairs respectively in 2001–2018 (`sql/05_rq3_panel.sql`, PR #56).
-- **RQ1b – Variation in report counts:** We use negative binomial regression instead of Poisson regression only if the diagnostic checks indicate overdispersion, meaning the counts vary more than the Poisson model allows. Result: [TBD].
+- **RQ1b – Variation in report counts:** We use negative binomial regression instead of Poisson regression only if the diagnostic checks indicate overdispersion, meaning the counts vary more than the Poisson model allows. Result: the Poisson model showed some overdispersion (Pearson chi2/df = 1.376, above our 1.2 cut-off), so we used negative binomial (alpha about 1.07). Leaving out 2020 gave almost the same month ratios (August about 14.7 times January).
 
 ## 6.3 Limitations of the study
 
@@ -38,7 +37,7 @@ We included several additional checks to understand whether our findings depend 
 
 **No verified anomaly labels for RQ3.** We do not have an independently verified list of which airport-category months were genuinely unusual. Therefore, we cannot directly determine the false alarm rate. Instead, we report prediction interval coverage, the number of alerts generated per month and findings from reviewing a sample of alerts.
 
-**Data file consistency.** Two of the five data files used by the team (`Occurrence_Category` and `Aircraft_Information`) do not match the registered checksums (PR #53). The team analysed the current copies, which differ from the registered ones by about 0.1% of rows. This is stated in each notebook; the results could change slightly if the registered files are recovered.
+**Data file consistency.** At first, two of our five data files (`Occurrence_Category` and `Aircraft_Information`) did not match the registered checksums (PR #53). To fix this, the team switched to a shared copy of the database built from the registered files (decision log, 2026-11-26). We reran the RQ2 notebook on it (PR #63). Only 4 more incident reports were added to the test years, and all the RQ2 results stayed the same.
 
 ## 6.4 Practical implications and scope of the findings
 
@@ -46,7 +45,7 @@ Our analysis is designed to provide a better understanding of patterns within th
 
 However, these findings cannot establish the causes of accidents, measure accident risk per flight, rank airports or operators by safety, or provide real-time warnings. These distinctions are important because the dataset represents reported occurrences rather than all aviation activity.
 
-Overall, the project focuses on understanding historical reporting patterns and exploring how statistical models could support the review of aviation occurrence reports. The final conclusions about model performance and reliability will depend on the completed evaluations for each research question.
+Overall, the project focuses on understanding historical reporting patterns and exploring how statistical models could support the review of aviation occurrence reports. These conclusions are limited to the 2026-10-15 snapshot and to reported occurrences.
 
 ## References
 

@@ -1,0 +1,4 @@
+size_band,series,series_months,alerts,mean_reports,pct_months_flagged
+12-35 reports,945,45360,308,0.12,0.68
+36-59 reports,281,13488,189,0.33,1.4
+60+ reports,820,39360,771,1.76,1.96
