@@ -1,0 +1,218 @@
+year,category,series,trend,dispersion,alpha,no_reports,converged
+2019,ATM/CNS,251,True,2.11,0.883,False,True
+2019,Abnormal runway contact,34,True,1.02,0.0,False,True
+2019,Abrupt manoeuvre,90,True,1.18,0.0,False,True
+2019,Aerodrome,169,True,1.54,0.487,False,True
+2019,Airprox/TCAS alert/loss of separation/(near) midair collisions,110,True,1.29,0.0,False,True
+2019,Bird,102,True,1.47,0.0,False,True
+2019,Cabin safety events,3,True,1.08,0.0,False,True
+2019,Collision with obstacle(s) during take-off or landing whilst airborne.,12,True,1.04,0.0,False,True
+2019,Evacuation,7,True,1.09,0.0,False,True
+2019,Fire/smoke (non-impact),36,True,1.04,0.0,False,True
+2019,Fuel related,44,True,1.05,0.0,False,True
+2019,Ground collision,4,True,1.47,0.0,False,True
+2019,Ground handling,3,True,1.22,0.0,False,True
+2019,Icing,5,True,0.93,0.0,False,True
+2019,Loss of control - ground,37,True,1.02,0.0,False,True
+2019,Loss of control - inflight,1,True,0.74,0.0,False,True
+2019,Medical,37,True,1.18,0.0,False,True
+2019,Navigation Errors,71,True,1.47,0.0,False,True
+2019,Other,314,True,1.5,0.0,False,True
+2019,Runway Incursion,44,True,1.31,0.0,False,True
+2019,Runway excursion,39,True,1.01,0.0,False,True
+2019,Runway incursion - animal,54,True,2.09,5.691,False,True
+2019,"Runway incursion - vehicle, aircraft or person",92,True,1.36,0.0,False,True
+2019,Security related,35,True,1.45,0.0,False,True
+2019,System/component failure or malfunction [non-powerplant],147,True,1.25,0.0,False,True
+2019,System/component failure or malfunction [powerplant],117,True,1.08,0.0,False,True
+2019,Turbulence encounter,16,True,1.69,0.678,False,True
+2019,Undershoot/overshoot,116,True,1.88,0.219,False,True
+2019,Unknown or undetermined,2,True,0.8,0.0,False,True
+2019,Wildlife,33,True,1.79,1.087,False,True
+2019,Wind shear or thunderstorm,21,True,1.98,2.224,False,True
+2020,ATM/CNS,251,True,2.19,0.935,False,True
+2020,Abnormal runway contact,34,True,1.02,0.0,False,True
+2020,Abrupt manoeuvre,90,True,1.18,0.0,False,True
+2020,Aerodrome,169,True,1.6,0.484,False,True
+2020,Airprox/TCAS alert/loss of separation/(near) midair collisions,110,True,1.3,0.0,False,True
+2020,Bird,102,True,1.48,0.0,False,True
+2020,Cabin safety events,3,True,1.11,0.0,False,True
+2020,Collision with obstacle(s) during take-off or landing whilst airborne.,12,True,1.03,0.0,False,True
+2020,Evacuation,7,True,1.08,0.0,False,True
+2020,Fire/smoke (non-impact),36,True,1.04,0.0,False,True
+2020,Fuel related,44,True,1.05,0.0,False,True
+2020,Ground collision,4,True,1.33,0.0,False,True
+2020,Ground handling,3,True,1.13,0.0,False,True
+2020,Icing,5,True,0.92,0.0,False,True
+2020,Loss of control - ground,37,True,1.03,0.0,False,True
+2020,Loss of control - inflight,1,True,0.73,0.0,False,True
+2020,Medical,37,True,1.19,0.0,False,True
+2020,Navigation Errors,71,True,1.6,0.726,False,True
+2020,Other,314,True,1.5,0.0,False,True
+2020,Runway Incursion,44,True,1.39,0.0,False,True
+2020,Runway excursion,39,True,1.03,0.0,False,True
+2020,Runway incursion - animal,54,True,2.05,5.792,False,True
+2020,"Runway incursion - vehicle, aircraft or person",92,True,1.34,0.0,False,True
+2020,Security related,35,True,1.45,0.0,False,True
+2020,System/component failure or malfunction [non-powerplant],147,True,1.26,0.0,False,True
+2020,System/component failure or malfunction [powerplant],117,True,1.08,0.0,False,True
+2020,Turbulence encounter,16,True,1.75,0.63,False,True
+2020,Undershoot/overshoot,116,True,1.9,0.209,False,True
+2020,Unknown or undetermined,2,True,0.78,0.0,False,True
+2020,Wildlife,33,True,1.8,1.191,False,True
+2020,Wind shear or thunderstorm,21,True,2.08,2.188,False,True
+2021,ATM/CNS,251,True,2.28,0.995,False,True
+2021,Abnormal runway contact,34,True,1.02,0.0,False,True
+2021,Abrupt manoeuvre,90,True,1.19,0.0,False,True
+2021,Aerodrome,169,True,1.6,0.55,False,True
+2021,Airprox/TCAS alert/loss of separation/(near) midair collisions,110,True,1.3,0.0,False,True
+2021,Bird,102,True,1.51,0.393,False,True
+2021,Cabin safety events,3,True,1.13,0.0,False,True
+2021,Collision with obstacle(s) during take-off or landing whilst airborne.,12,True,1.02,0.0,False,True
+2021,Evacuation,7,True,1.07,0.0,False,True
+2021,Fire/smoke (non-impact),36,True,1.03,0.0,False,True
+2021,Fuel related,44,True,1.05,0.0,False,True
+2021,Ground collision,4,True,1.29,0.0,False,True
+2021,Ground handling,3,True,1.06,0.0,False,True
+2021,Icing,5,True,0.91,0.0,False,True
+2021,Loss of control - ground,37,True,1.03,0.0,False,True
+2021,Loss of control - inflight,1,True,0.72,0.0,False,True
+2021,Medical,37,True,1.21,0.0,False,True
+2021,Navigation Errors,71,True,1.64,0.981,False,True
+2021,Other,314,True,1.49,0.0,False,True
+2021,Runway Incursion,44,True,1.41,0.0,False,True
+2021,Runway excursion,39,True,1.03,0.0,False,True
+2021,Runway incursion - animal,54,True,2.01,5.843,False,True
+2021,"Runway incursion - vehicle, aircraft or person",92,True,1.31,0.0,False,True
+2021,Security related,35,True,1.48,0.0,False,True
+2021,System/component failure or malfunction [non-powerplant],147,True,1.27,0.0,False,True
+2021,System/component failure or malfunction [powerplant],117,True,1.09,0.0,False,True
+2021,Turbulence encounter,16,True,1.75,0.87,False,True
+2021,Undershoot/overshoot,116,True,1.89,0.353,False,True
+2021,Unknown or undetermined,2,True,0.88,0.0,False,True
+2021,Wildlife,33,True,1.74,1.168,False,True
+2021,Wind shear or thunderstorm,21,True,2.07,2.299,False,True
+2022,ATM/CNS,251,True,2.34,0.987,False,True
+2022,Abnormal runway contact,34,True,1.02,0.0,False,True
+2022,Abrupt manoeuvre,90,True,1.19,0.0,False,True
+2022,Aerodrome,169,True,1.6,0.587,False,True
+2022,Airprox/TCAS alert/loss of separation/(near) midair collisions,110,True,1.3,0.0,False,True
+2022,Bird,102,True,1.51,0.418,False,True
+2022,Cabin safety events,3,True,1.17,0.0,False,True
+2022,Collision with obstacle(s) during take-off or landing whilst airborne.,12,True,1.01,0.0,False,True
+2022,Evacuation,7,True,1.06,0.0,False,True
+2022,Fire/smoke (non-impact),36,True,1.03,0.0,False,True
+2022,Fuel related,44,True,1.05,0.0,False,True
+2022,Ground collision,4,True,1.28,0.0,False,True
+2022,Ground handling,3,True,1.04,0.0,False,True
+2022,Icing,5,True,0.91,0.0,False,True
+2022,Loss of control - ground,37,True,1.02,0.0,False,True
+2022,Loss of control - inflight,1,True,0.7,0.0,False,True
+2022,Medical,37,True,1.22,0.0,False,True
+2022,Navigation Errors,71,True,1.66,1.093,False,True
+2022,Other,314,True,1.51,0.455,False,True
+2022,Runway Incursion,44,True,1.42,0.0,False,True
+2022,Runway excursion,39,True,1.04,0.0,False,True
+2022,Runway incursion - animal,54,True,1.97,5.862,False,True
+2022,"Runway incursion - vehicle, aircraft or person",92,True,1.27,0.0,False,True
+2022,Security related,35,True,1.49,0.0,False,True
+2022,System/component failure or malfunction [non-powerplant],147,True,1.28,0.0,False,True
+2022,System/component failure or malfunction [powerplant],117,True,1.09,0.0,False,True
+2022,Turbulence encounter,16,True,1.75,1.039,False,True
+2022,Undershoot/overshoot,116,True,1.87,0.457,False,True
+2022,Unknown or undetermined,2,True,0.9,0.0,False,True
+2022,Wildlife,33,True,1.68,1.186,False,True
+2022,Wind shear or thunderstorm,21,True,2.05,2.428,False,True
+2023,ATM/CNS,251,True,2.43,0.964,False,True
+2023,Abnormal runway contact,34,True,1.02,0.0,False,True
+2023,Abrupt manoeuvre,90,True,1.2,0.0,False,True
+2023,Aerodrome,169,True,1.62,0.59,False,True
+2023,Airprox/TCAS alert/loss of separation/(near) midair collisions,110,True,1.29,0.0,False,True
+2023,Bird,102,True,1.52,0.424,False,True
+2023,Cabin safety events,3,True,1.18,0.0,False,True
+2023,Collision with obstacle(s) during take-off or landing whilst airborne.,12,True,1.01,0.0,False,True
+2023,Evacuation,7,True,1.04,0.0,False,True
+2023,Fire/smoke (non-impact),36,True,1.03,0.0,False,True
+2023,Fuel related,44,True,1.06,0.0,False,True
+2023,Ground collision,4,True,1.23,0.0,False,True
+2023,Ground handling,3,True,1.04,0.0,False,True
+2023,Icing,5,True,0.9,0.0,False,True
+2023,Loss of control - ground,37,True,1.03,0.0,False,True
+2023,Loss of control - inflight,1,True,0.68,0.0,False,True
+2023,Medical,37,True,1.24,0.0,False,True
+2023,Navigation Errors,71,True,1.68,1.101,False,True
+2023,Other,314,True,1.51,0.459,False,True
+2023,Runway Incursion,44,True,1.42,0.0,False,True
+2023,Runway excursion,39,True,1.04,0.0,False,True
+2023,Runway incursion - animal,54,True,1.92,5.86,False,True
+2023,"Runway incursion - vehicle, aircraft or person",92,True,1.24,0.0,False,True
+2023,Security related,35,True,1.5,0.0,False,True
+2023,System/component failure or malfunction [non-powerplant],147,True,1.27,0.0,False,True
+2023,System/component failure or malfunction [powerplant],117,True,1.09,0.0,False,True
+2023,Turbulence encounter,16,True,1.78,0.992,False,True
+2023,Undershoot/overshoot,116,True,1.86,0.431,False,True
+2023,Unknown or undetermined,2,True,0.96,0.0,False,True
+2023,Wildlife,33,True,1.65,1.236,False,True
+2023,Wind shear or thunderstorm,21,True,2.13,2.173,False,True
+2024,ATM/CNS,251,True,2.51,0.915,False,True
+2024,Abnormal runway contact,34,True,1.03,0.0,False,True
+2024,Abrupt manoeuvre,90,True,1.2,0.0,False,True
+2024,Aerodrome,169,True,1.64,0.563,False,True
+2024,Airprox/TCAS alert/loss of separation/(near) midair collisions,110,True,1.29,0.0,False,True
+2024,Bird,102,True,1.52,0.426,False,True
+2024,Cabin safety events,3,True,1.14,0.0,False,True
+2024,Collision with obstacle(s) during take-off or landing whilst airborne.,12,True,1.01,0.0,False,True
+2024,Evacuation,7,True,1.07,0.0,False,True
+2024,Fire/smoke (non-impact),36,True,1.03,0.0,False,True
+2024,Fuel related,44,True,1.07,0.0,False,True
+2024,Ground collision,4,True,1.24,0.0,False,True
+2024,Ground handling,3,True,1.06,0.0,False,True
+2024,Icing,5,True,0.89,0.0,False,True
+2024,Loss of control - ground,37,True,1.02,0.0,False,True
+2024,Loss of control - inflight,1,True,0.89,0.0,False,True
+2024,Medical,37,True,1.25,0.0,False,True
+2024,Navigation Errors,71,True,1.7,1.015,False,True
+2024,Other,314,True,1.5,0.459,False,True
+2024,Runway Incursion,44,True,1.42,0.0,False,True
+2024,Runway excursion,39,True,1.04,0.0,False,True
+2024,Runway incursion - animal,54,True,1.87,5.846,False,True
+2024,"Runway incursion - vehicle, aircraft or person",92,True,1.2,0.0,False,True
+2024,Security related,35,True,1.51,0.741,False,True
+2024,System/component failure or malfunction [non-powerplant],147,True,1.28,0.0,False,True
+2024,System/component failure or malfunction [powerplant],117,True,1.09,0.0,False,True
+2024,Turbulence encounter,16,True,1.81,0.876,False,True
+2024,Undershoot/overshoot,116,True,1.86,0.402,False,True
+2024,Unknown or undetermined,2,True,1.03,0.0,False,True
+2024,Wildlife,33,True,1.69,1.326,False,True
+2024,Wind shear or thunderstorm,21,True,2.11,2.202,False,True
+2025,ATM/CNS,251,True,2.65,0.857,False,True
+2025,Abnormal runway contact,34,True,1.03,0.0,False,True
+2025,Abrupt manoeuvre,90,True,1.21,0.0,False,True
+2025,Aerodrome,169,True,1.65,0.529,False,True
+2025,Airprox/TCAS alert/loss of separation/(near) midair collisions,110,True,1.3,0.0,False,True
+2025,Bird,102,True,1.51,0.422,False,True
+2025,Cabin safety events,3,True,1.16,0.0,False,True
+2025,Collision with obstacle(s) during take-off or landing whilst airborne.,12,True,1.08,0.0,False,True
+2025,Evacuation,7,True,1.07,0.0,False,True
+2025,Fire/smoke (non-impact),36,True,1.04,0.0,False,True
+2025,Fuel related,44,True,1.07,0.0,False,True
+2025,Ground collision,4,True,1.22,0.0,False,True
+2025,Ground handling,3,True,1.06,0.0,False,True
+2025,Icing,5,True,0.89,0.0,False,True
+2025,Loss of control - ground,37,True,1.02,0.0,False,True
+2025,Loss of control - inflight,1,True,0.89,0.0,False,True
+2025,Medical,37,True,1.24,0.0,False,True
+2025,Navigation Errors,71,True,1.72,0.959,False,True
+2025,Other,314,True,1.51,0.456,False,True
+2025,Runway Incursion,44,True,1.42,0.0,False,True
+2025,Runway excursion,39,True,1.04,0.0,False,True
+2025,Runway incursion - animal,54,True,1.82,5.825,False,True
+2025,"Runway incursion - vehicle, aircraft or person",92,True,1.17,0.0,False,True
+2025,Security related,35,True,1.5,0.0,False,True
+2025,System/component failure or malfunction [non-powerplant],147,True,1.28,0.0,False,True
+2025,System/component failure or malfunction [powerplant],117,True,1.1,0.0,False,True
+2025,Turbulence encounter,16,True,1.82,0.832,False,True
+2025,Undershoot/overshoot,116,True,1.86,0.368,False,True
+2025,Unknown or undetermined,2,True,1.12,0.0,False,True
+2025,Wildlife,33,True,1.68,1.376,False,True
+2025,Wind shear or thunderstorm,21,True,2.13,2.091,False,True
