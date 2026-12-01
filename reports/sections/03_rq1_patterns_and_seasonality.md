@@ -18,15 +18,15 @@ Across the `33` complete calendar years from `1993` through `2025`, CADORS logge
 
 * **Pre-2000 Baseline (`1993–1999`):** Annual volume averaged **`3,463` reports/year** (ranging from `2,971` in `1994` to `4,412` in `1999`), while accident-classified reports totaled **`2,750`** (`393`/year), representing **`11.35%`** of all reports during this period.
 * **2000–2001 Reporting Transition (`2000–2001`):** Following administrative reporting expansions in `2000` (`4,927` reports) and `2001` (`6,125` reports), two-year volume reached `11,052` reports (`856` accidents, **`7.75%`**).
-* **Post-Transition Expansion (`2002–2019`):** Annual volume grew steadily from `7,180` reports in `2002` to `19,261` reports in `2019` (`244,762` reports total; `5,211` accidents, **`2.13%`**). Because non-accident reports grew substantially while annual accident counts remained between `205` and `390` per year (`rq1a_yearly_reports.csv`), the annual accident share declined from `4.72%` (`2002`) to `1.24%` (`2019`).
-* **2020 Contraction and Recent Volume (`2020–2025`):** Reported volume dropped to `12,683` reports in `2020` before rebounding to a series high of **`23,383` reports in `2025`** (`207` accidents, or **`0.89%`**), bringing `2020–2025` to `114,139` reports (`1,150` accidents, **`1.01%`**). Partial `2026` data in the snapshot accounts for `12,969` reports (`55` accidents, `0.42%`).
+* **Post-Transition Expansion (`2002–2019`):** Annual volume grew steadily from `7,180` reports in `2002` to `19,261` reports in `2019` (`244,762` reports total; `5,219` accidents, **`2.13%`**). Because non-accident reports grew substantially while annual accident counts remained between `205` and `390` per year (`rq1a_yearly_reports.csv`), the annual accident share declined from `4.72%` (`2002`) to `1.24%` (`2019`).
+* **2020 Contraction and Recent Volume (`2020–2025`):** Reported volume dropped to `12,683` reports in `2020` before rebounding to a series high of **`23,383` reports in `2025`** (`207` accidents, or **`0.89%`**), bringing `2020–2025` to `114,139` reports (`1,142` accidents, **`1.00%`**). Partial `2026` data in the snapshot accounts for `12,969` reports (`55` accidents, `0.42%`).
 
 | Period | Complete Years | Total Reports | Mean Reports / Year | Accident Reports | Accident Share (%) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **1993–1999 (Pre-Transition)** | 7 | 24,238 | 3,463 | 2,750 | 11.35% |
 | **2000–2001 (Transition)** | 2 | 11,052 | 5,526 | 856 | 7.75% |
-| **2002–2019 (Expansion)** | 18 | 244,762 | 13,598 | 5,211 | 2.13% |
-| **2020–2025 (Recent)** | 6 | 114,139 | 19,023 | 1,150 | 1.01% |
+| **2002–2019 (Expansion)** | 18 | 244,762 | 13,598 | 5,219 | 2.13% |
+| **2020–2025 (Recent)** | 6 | 114,139 | 19,023 | 1,142 | 1.00% |
 | **All Complete Years (`1993–2025`)** | **33** | **394,191** | **11,945** | **9,967** | **2.53%** |
 
 *Table 3.1: Summary of CADORS reporting volume and accident-classified share across reporting periods (`1993–2025`), derived from `reports/tables/rq1a_yearly_reports.csv`.*
@@ -89,7 +89,7 @@ Residual diagnostics (**Figure 8**, `reports/figures/rq1b_residual_diagnostics.p
 ## 3.5 Limitations and Scope of Interpretation
 
 1. **Reporting Volume vs. Flight Risk:** CADORS captures reported occurrences without an exposure denominator (such as aircraft movements, flight hours, or seasonal wildlife density). Higher counts in summer months, specific regions, or major aerodromes reflect **reporting volume** and cannot be interpreted as per-flight probability or safety risk.
-2. **The 2000–2001 Reporting Change:** The sharp increase in annual reports after `2000–2001` and the accompanying drop in accident share (`11.35%` pre-2000 vs. `1.01%` in `2020–2025`, `rq1a_yearly_reports.csv`) reflect the 2000–2001 reporting change rather than a proportional shift in underlying aviation hazards.
+2. **The 2000–2001 Reporting Change:** The sharp increase in annual reports after `2000–2001` and the accompanying drop in accident share (`11.35%` pre-2000 vs. `1.00%` in `2020–2025`, `rq1a_yearly_reports.csv`) reflect the 2000–2001 reporting change rather than a proportional shift in underlying aviation hazards.
 3. **Aerodrome Linkage Coverage:** Because `22.78%` of `1993–2025` reports lack an aerodrome identifier (and `analytics.rq3_panel` is restricted to Canadian aerodrome-linked occurrences from `2001–2025`), en-route or unlinked wildlife occurrences are excluded from the RQ1b fixed-effects panel.
 4. **Multi-Label Category Coding:** Category assignments depend on Transport Canada coding conventions, including high usage of the generic `Other` label (`34.34%` of reports), which can absorb occurrences that might otherwise split across specific operational categories.
 
