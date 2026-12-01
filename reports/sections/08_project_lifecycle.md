@@ -2,7 +2,7 @@
 
 ## 8.1 Process
 
-We followed the Cross-Industry Standard Process for Data Mining (CRISP-DM), including its deployment phase (Schröer et al., 2021). The project ran in eight one-week sprints from October 12 to December 4, 2026. Each phase had a lead: problem definition (all members), data collection and preparation (Bibash), exploratory analysis (Bishal), modelling (Milan), interpretation and visualization (Atish), and the final report and presentation (all members).
+We followed the Cross-Industry Standard Process for Data Mining (CRISP-DM), including its deployment phase (Schröer et al., 2021). The project followed the eight weekly milestones of the proposal timeline (October 12 to December 4, 2026) and was run in two recorded sprints (`agile/sprint_01` and `agile/sprint_02`). Each phase had a lead: problem definition (all members), data collection and preparation (Bibash), exploratory analysis (Bishal), modelling (Milan), interpretation and visualization (Atish), and the final report and presentation (all members).
 
 ## 8.2 Tools and working rules
 
@@ -32,7 +32,7 @@ The decision log (`agile/decision_log.md`) records each choice with its date, re
 
 - **Methods:** following instructor feedback on scope (decision of 2026-10-16), we prioritized count analysis, interpretable classification and monitoring. The proposal's gradient boosting, k-means, association rules and forecasting with MASE were replaced by a negative binomial seasonality model, category co-occurrence by lift, logistic regression against a dummy baseline, and monitoring with 99% prediction limits against a seasonal benchmark. These methods kept every result interpretable and testable within the term.
 - **Rates:** flight-movement data were not added (decision of 2026-11-15), so all results describe reports, not rates.
-- **Data sharing:** the team moved from local CSV files to one shared database copy (decision of 2026-11-26), and the RQ2 notebook was rerun on it (PR #63); the results did not change.
+- **Data sharing:** the team moved from local CSV files to one shared database copy (decision of 2026-11-26), and the RQ2 notebook was rerun on it (PR #63); the test set gained four incident reports (46,365 to 46,369) and the reported metrics did not change.
 - **Dashboard:** four pages instead of the proposed five (feedback F5), showing counts, never risk (feedback F1).
 
 ## 8.5 What went well and what we would change
