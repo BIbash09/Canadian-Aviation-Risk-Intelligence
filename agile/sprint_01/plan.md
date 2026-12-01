@@ -57,18 +57,20 @@ These planning IDs now link to live GitHub issues #1-#8. No task is marked compl
   3. Seasonality series: the occurrence category "Bird".
   4. RQ2: keep the design merged in PR #18; the labels "Low altitude operations" and "Unknown or undetermined" are open, and Milan decides them by Nov 15.
   5. RQ3: a month with no reports counts as 0, starting from the airport–category pair's first report.
-- Reviewer feedback:
+- Reviewer feedback: none recorded. No reviewer comments were written down at the Nov 14 meeting; decisions are in `agile/decision_log.md`.
 - Sprint 2 carryover: restore the working profiling notebook (#3); movement data (#5); RQ2 label decision and evaluation freeze record (#4); professor checkpoint (#8).
 
 ## Exit checklist
 
-- [ ] Team agrees on the scope and three principal research questions.
-- [ ] Repository is accessible to the connected owner account; issues #1-#8 exist.
-- [ ] All members have access and the native Project board is configured.
-- [ ] All four members can clone and work on a branch.
-- [ ] Python setup is verified and a reviewed lockfile is available.
-- [ ] Actual source files, metadata and manifest are available, or failures are documented.
-- [ ] Initial profiling and candidate relationships have evidence.
-- [ ] Classification and denominator feasibility questions are recorded.
-- [ ] A genuine teammate review has occurred.
-- [ ] Remaining tasks have an honest carryover plan.
+Ticked on 2026-12-01 with the evidence in brackets. A box without evidence stays unticked.
+
+- [x] Team agrees on the scope and three principal research questions ([#1](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/1); review meeting Nov 14; decisions agreed by all four members in [PR #27](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/27), Nov 16).
+- [x] Repository is accessible to the connected owner account; issues #1-#8 exist ([PR #9](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/9), Oct 17).
+- [x] All members have access and the native Project board is configured ([#7](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/7), Nov 16).
+- [x] All four members can clone and work on a branch (branch pull requests by Bibash [PR #11](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/11), Oct 23; Bishal [PR #10](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/10), Oct 24; Atish [PR #27](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/27), Nov 14; Milan [PR #57](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/57), Nov 22).
+- [x] Python setup is verified and a reviewed lockfile is available ([#6](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/6), [PR #29](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/29), Nov 21).
+- [x] Actual source files, metadata and manifest are available, or failures are documented ([#2](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/2), [PR #11](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/11), Oct 24).
+- [x] Initial profiling and candidate relationships have evidence ([#3](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/3), [PR #16](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/16), Oct 31; notebook restored in [PR #26](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/26), Nov 15).
+- [x] Classification and denominator feasibility questions are recorded ([#4](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/4), [PR #18](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/18), Nov 3; [#5](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/5), movement data dropped by the decision of Nov 15, [PR #28](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/28), Nov 17).
+- [x] A genuine teammate review has occurred (review meeting Nov 14 with all four members; [PR #27](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/27) reviewed and merged by Milan, Nov 16).
+- [x] Remaining tasks have an honest carryover plan ([Sprint 2 plan](../sprint_02/plan.md), [PR #52](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/52), Nov 19).
