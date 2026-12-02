@@ -6,7 +6,7 @@ Patterns, accident-status classification, and unusual reporting levels in Canada
 
 ## Project status
 
-Status as of **December 1, 2026**. GitHub issues and pull requests are authoritative; this table points to them.
+Status as of **December 2, 2026**. GitHub issues and pull requests are authoritative; this table points to them.
 
 | Area | Status | Evidence |
 | --- | --- | --- |
@@ -21,17 +21,17 @@ Status as of **December 1, 2026**. GitHub issues and pull requests are authorita
 | Scope documents updated to the fixed dataset | Done | [#34](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/34); [PR #55](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/55) |
 | RQ2 context labels and evaluation freeze | Done | [#35](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/35); [PR #57](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/57) |
 | RQ1a exploratory analysis | Done | [#38](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/38); [PR #54](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/54), [PR #61](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/61) |
-| RQ1b Bird seasonality model | Done | [#39](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/39); [PR #62](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/62), [PR #65](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/65) |
+| RQ1b Bird seasonality model | Done | [#39](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/39); [PR #62](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/62), [PR #65](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/65), [PR #75](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/75) |
 | RQ2 accident-status classification | Done; rerun on the shared database | [#40](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/40); [PR #58](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/58), [PR #63](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/63) |
 | RQ3 monitoring model | Done | [#41](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/41); [PR #67](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/67) |
 | Power BI dashboard (four pages, reconciled with SQL) | Done | [#42](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/42); [PR #68](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/68) |
-| Report sections 3, 4, 6 and 9 | Merged | [#44](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/44), [#45](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/45); [PR #59](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/59), [PR #65](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/65), [PR #71](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/71), [PR #64](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/64) |
-| Report sections 2 and 5 | In review | [#43](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/43) |
-| Report sections 1, 7 and 8 | In review | [#46](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/46) |
+| Report sections 3, 4, 6 and 9 | Merged | [#44](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/44), [#45](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/45); [PR #59](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/59), [PR #65](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/65), [PR #71](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/71), [PR #64](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/64), [PR #72](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/72) |
+| Report sections 2 and 5 | Merged | [#43](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/43); [PR #72](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/72) |
+| Report sections 1, 7 and 8 | Merged | [#46](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/46); [PR #73](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/73) |
 | Recommendation memo | Done | [#47](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/47); [PR #64](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/64) |
 | Status documents | This pull request | [#37](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/37) |
-| Reproducibility check from a fresh clone | Pending | [#48](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/48) |
-| Final report | In progress | [#49](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/49) |
+| Reproducibility check from a fresh clone | Done | [#48](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/48); [PR #75](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/75) |
+| Final report | In review | [#49](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/49); [PR #76](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/pull/76) |
 | Presentation slides | Pending | [#50](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/50) |
 | Close Sprint 2 and release v1.0 | Pending | [#51](https://github.com/BIbash09/Canadian-Aviation-Risk-Intelligence/issues/51) |
 
